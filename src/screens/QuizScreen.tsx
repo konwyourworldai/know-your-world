@@ -5,7 +5,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { WorldMap, type WorldMapHandle, type CapitalMark, type MapLabel } from '../map/WorldMap';
 import { useWorld } from '../map/world';
 import { countryColour } from '../map/colors';
-import { getEntity, getRegion, acceptedCapitals, neighbourCountries } from '../data';
+import { getEntity, getRegion, acceptedCapitals, flagUrl } from '../data';
 import { href } from '../lib/router';
 import { scopeEntityIds, scopeName, type Scope } from '../learn/scope';
 import { useProgress } from '../storage/ProgressContext';
@@ -223,12 +223,14 @@ export function QuizScreen({ scope, topic: initialTopic }: { scope: Scope; topic
             </>
           ) : sel ? (
             <>
-              <div className="label">{sel.kind === 'territory' ? sel.statusLabel : getRegion(sel.region).name}</div>
-              <div className="question">{sel.name}</div>
-              <div className="feedback">
-                Capital: {acceptedCapitals(sel).map((c) => c.name).join(' / ') || '—'}
-                {sel.kind === 'country' ? ` · ${neighbourCountries(sel).length} neighbours` : ''}
+              <div className="sel-head">
+                <img className="flag" src={flagUrl(sel)} alt={`Flag of ${sel.name}`} />
+                <div className="grow">
+                  <div className="label">{sel.kind === 'territory' ? sel.statusLabel : getRegion(sel.region).name}</div>
+                  <div className="question">{sel.name}</div>
+                </div>
               </div>
+              <div className="feedback">Capital: {acceptedCapitals(sel).map((c) => c.name).join(' / ') || '—'}</div>
             </>
           ) : (
             <>

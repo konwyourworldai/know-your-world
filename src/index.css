@@ -202,3 +202,6 @@ button.pill { border: 0; color: var(--text); font: inherit; cursor: pointer; min
 .worldmap .land.missed, .worldmap .dot.missed { fill: #c4513f; }
 .question-card { flex: 1; background: var(--card); border-radius: 16px; padding: 10px 14px; display: grid; gap: 6px; box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35); }
 .question-card .question { font-family: Oswald, sans-serif; font-weight: 700; text-transform: uppercase; font-size: 1.45rem; line-height: 1.05; color: var(--gold); }
+.sel-head { display: flex; align-items: center; gap: 12px; }
+.sel-head .flag { width: 64px; }
+.sel-head .grow { min-width: 0; }
