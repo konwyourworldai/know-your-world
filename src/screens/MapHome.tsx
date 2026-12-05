@@ -5,6 +5,8 @@ import { WorldMap, type WorldMapHandle } from '../map/WorldMap';
 import { useWorld } from '../map/world';
 import { REGIONS, regionEntities } from '../data';
 import { href } from '../lib/router';
+import { useProgress } from '../storage/ProgressContext';
+import { scopeEntityIds, scopeKey, type Scope } from '../learn/scope';
 
 const CONTINENTS = ['Europe', 'Asia', 'Africa', 'Americas', 'Oceania'] as const;
 type Continent = (typeof CONTINENTS)[number];
@@ -31,6 +33,7 @@ export function MapHome({ continent }: { continent?: string }) {
   const [regionId, setRegionId] = useState<string | null>(null);
   const regions = useMemo(() => (cont ? REGIONS.filter((r) => r.continent === cont) : []), [cont]);
   const region = regions.find((r) => r.id === regionId) ?? null;
+  const { progress } = useProgress();
 
   // Zoom whenever the continent changes (also via the browser's back button).
   useEffect(() => {
@@ -84,7 +87,8 @@ export function MapHome({ continent }: { continent?: string }) {
         {cont && !region && (
           <>
             <h2>{cont}</h2>
-            <p className="muted small">Tap a region on the map, or here:</p>
+            <LearnButton scope={{ kind: 'continent', id: cont }} progress={progress} label={`Learn all of ${cont}`} />
+            <p className="muted small">Or learn one region – tap it on the map, or here:</p>
             <div className="pill-list">
               {regions.map((r) => (
                 <button key={r.id} type="button" className="pill big" onClick={() => setRegionId(r.id)}>{r.name}</button>
@@ -102,7 +106,7 @@ export function MapHome({ continent }: { continent?: string }) {
               </div>
               <button type="button" className="close" onClick={() => setRegionId(null)} aria-label="Close">×</button>
             </div>
-            <a className="btn" href={href('cards', region.id)}>Start studying</a>
+            <LearnButton scope={{ kind: 'region', id: region.id }} progress={progress} label="Learn this region" />
             <a className="btn secondary" href={href('region', region.id)}>Country list</a>
           </>
         )}
@@ -116,4 +120,20 @@ function summary(regionId: string) {
   const c = ents.filter((e) => e.kind === 'country').length;
   const t = ents.length - c;
   return `${c} ${c === 1 ? 'country' : 'countries'}${t ? ` · ${t} ${t === 1 ? 'territory' : 'territories'}` : ''}`;
+}
+
+/** Learn button showing how far you got: "Learn all of Europe" / "Continue · 12 of 53". */
+function LearnButton({ scope, progress, label }: { scope: Scope; progress: ReturnType<typeof useProgress>['progress']; label: string }) {
+  const ids = scopeEntityIds(scope);
+  const rec = progress.lessons[scopeKey(scope)];
+  const learned = ids.filter((id) => progress.learned[id]).length;
+  const resuming = rec && !rec.completedAt && rec.pos > 0;
+  return (
+    <div className="stack" style={{ gap: 6 }}>
+      <a className="btn" href={href('learn', scope.kind, scope.id)}>
+        {resuming ? `Continue · ${rec.pos + 1} of ${ids.length}` : rec?.completedAt ? 'Learn again' : label}
+      </a>
+      <div className="muted small">{learned} of {ids.length} learned{rec?.completedAt ? ' · completed ✓' : ''}</div>
+    </div>
+  );
 }

@@ -153,3 +153,16 @@ button.pill { border: 0; color: var(--text); font: inherit; cursor: pointer; min
   display: inline-flex; align-items: center; border-radius: 999px; background: var(--card); color: var(--gold);
   font-family: Oswald, sans-serif; text-transform: uppercase; text-decoration: none; letter-spacing: 0.05em;
 }
+.progress { flex: 1; height: 12px; border-radius: 6px; background: var(--land); overflow: hidden; }
+.progress span { display: block; height: 100%; background: var(--gold); border-radius: 6px; transition: width 0.3s; }
+.nowrap { white-space: nowrap; }
+.big-capital .capital-name { font-family: Oswald, sans-serif; font-size: 1.7rem; font-weight: 700; color: var(--gold); line-height: 1.1; text-transform: uppercase; }
+.center-screen { min-height: 70dvh; align-content: center; text-align: center; justify-items: center; }
+/* learning run fits one phone screen: globe takes the space that is left */
+.learn-screen { height: calc(100dvh - 65px - env(safe-area-inset-bottom, 0px)); display: flex; flex-direction: column; padding-bottom: 12px; }
+.learn-screen .globe-wrap { flex: 1 0 42%; min-height: 150px; height: auto; margin: 4px 0; }
+.learn-screen .card-scroller { flex: 0 1 auto; min-height: 0; }
+.learn-screen .study-card .card { max-height: 100%; overflow-y: auto; }
+.learn-screen .card-scroller .study-card { display: flex; flex-direction: column; }
+.learn-screen .card-nav { margin-top: 12px; }
+.app-main.fixed { min-height: 0; padding-bottom: 0; }

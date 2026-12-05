@@ -11,7 +11,7 @@ export function RegionScreen({ id }: { id: string }) {
         <span className="chip">{region.continent} · {region.name}</span>
       </div>
       <h1>{region.name}</h1>
-      <a className="btn" href={href('cards', id)}>Study cards</a>
+      <a className="btn" href={href('learn', 'region', id)}>Learn this region</a>
       {ents.map((e) => (
         <a key={e.id} className="row" href={href('country', e.id)}>
           <img className="flag" src={flagUrl(e)} alt="" loading="lazy" />

@@ -11,7 +11,8 @@
 - Content: 197 countries + all inhabited territories (46). Territories labelled e.g. "Greenland – autonomous territory of Denmark".
 - Territories are NOT counted as neighbouring *countries*; they are shown as "also borders territories".
 - Answers: English only, plus alternative names (aliases) and small typos.
-- Daily goal: ~10–15 min = 2 new lessons/day, max ~60 reviews/day (configurable later). Lessons of ~5 countries.
+- Daily goal: ~10–15 min, max ~60 reviews/day (configurable later).
+- **Learning flow (owner, changed 2026-12-05):** app starts on the world map → tap a continent → its regions are shown → learn a whole continent OR one region. Learning = one run through ALL its countries (map, flag, capital, borders), just Next/swipe, NO questions during learning, position saved (src/screens/LearnScreen.tsx). Quizzing comes later and separately, in pub-quiz style, over learned countries (progress.learned). No 5-country lessons.
 - Region split approved (data/regions.json): Greece/Cyprus in Southern Europe, Turkey in Middle East, Afghanistan in South Asia, Egypt/Sudan in North Africa.
 - Fact decisions (all 18 approved 2026-12-05, see data/review/decisions.json): e.g. only official capital accepted for multi-capital countries (Sucre, Kotte, Pretoria; Eswatini: both Mbabane and Lobamba); capital questions also for HK (City of Victoria), TK, BQ, EH; 'Congo'/'Virgin Islands' accepted for either (sharedAliases). Owner: disputed facts make good pub-quiz trivia → facts.trivia, shown as "Did you know?".
 - Fact disputes: every difference with a source must be in `data/review/decisions.json`; never guess — ask the owner.
@@ -26,7 +27,7 @@
 
 ## Phases
 1. ✅ Setup, data, content check, decisions approved
-2. ✅ Map + study: cards (src/screens/CardsScreen.tsx, globe src/map/GlobeView.tsx) and Explore (src/map/WorldMap.tsx: dots + nearest-tap for small countries)
-3. Quiz + FSRS spaced repetition + region tests
+2. ✅ Map + study: start map (src/screens/MapHome.tsx), learning runs (LearnScreen + GlobeView), Explore (src/map/WorldMap.tsx: dots + nearest-tap for small countries). Progress in IndexedDB via src/storage (KeyValueStore interface).
+3. Pub-quiz style quiz over learned countries (typed answers: src/lib/answer.ts ready; FSRS wrapper src/learn/srs.ts ready; src/learn/plan.ts = earlier question-plan idea, may be reused for quiz) + daily review + continent/region tests
 4. Streak, XP, progress, backup/restore
 5. PWA offline + install + sharing

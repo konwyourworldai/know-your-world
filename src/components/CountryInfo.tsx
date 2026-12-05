@@ -6,10 +6,12 @@ interface Props {
   /** Called when a neighbour is tapped. */
   onPick?(id: string): void;
   showTrivia?: boolean;
+  /** Leave out the capital block (when the caller shows it itself). */
+  hideCapitals?: boolean;
 }
 
 /** Capital(s), land borders and "Did you know?" facts for one country or territory. */
-export function CountryInfo({ entity: e, onPick, showTrivia = true }: Props) {
+export function CountryInfo({ entity: e, onPick, showTrivia = true, hideCapitals = false }: Props) {
   const caps = acceptedCapitals(e);
   const otherCaps = e.capitals.filter((c) => !c.accepted);
   const nc = neighbourCountries(e);
@@ -22,7 +24,7 @@ export function CountryInfo({ entity: e, onPick, showTrivia = true }: Props) {
     );
   return (
     <div className="stack">
-      <div>
+      <div hidden={hideCapitals}>
         <div className="label">{caps.length > 1 ? 'Capitals' : 'Capital'}</div>
         {caps.length === 0 && <div className="muted">No capital</div>}
         {caps.map((c) => (
@@ -30,6 +32,8 @@ export function CountryInfo({ entity: e, onPick, showTrivia = true }: Props) {
             {c.name} {caps.length > 1 && <span className="muted small">({c.role})</span>}
           </div>
         ))}
+      </div>
+      <div hidden={otherCaps.length === 0}>
         {otherCaps.map((c) => (
           <div key={c.name} className="muted small">
             {c.role[0].toUpperCase() + c.role.slice(1)}: {c.name}
