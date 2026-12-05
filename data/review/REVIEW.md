@@ -7,14 +7,14 @@ Bronnen opgehaald op 2026-12-05: Wikidata, CIA World Factbook, mledoze/countries
 - 197 landen en 46 territoria
 - Structuurfouten (naam/hoofdstad/vlag/kaart/regio/symmetrie): **0**
 - Lastige gevallen: **30/30** kloppen
-- Verschillen met bronnen: **28**, waarvan 0 nog zonder beslissing
-- Beslissingen: 0 goedgekeurd, 18 wachten op jou
+- Verschillen met bronnen: **27**, waarvan 0 nog zonder beslissing
+- Beslissingen: 18 goedgekeurd, 0 wachten op jou
 
 ## Beslissingen
 
 ### Grenzen
 
-**1. Westelijke Sahara: is het een apart gebied tussen Marokko en Mauritanië?** ⏳ wacht op jou
+**1. Westelijke Sahara: is het een apart gebied tussen Marokko en Mauritanië?** ✅ gekozen: A
 
 Marokko bestuurt het grootste deel van de Westelijke Sahara, maar de VN erkent dat niet. Het CIA Factbook laat Marokko daarom aan Mauritanië grenzen. Wikidata, mledoze en de kaart zien de Westelijke Sahara als apart gebied.
 
@@ -27,7 +27,7 @@ Marokko bestuurt het grootste deel van de Westelijke Sahara, maar de VN erkent d
 
 </details>
 
-**2. Canada en Denemarken/Groenland: telt de landgrens op Hans Island (sinds 2022)?** ⏳ wacht op jou
+**2. Canada en Denemarken/Groenland: telt de landgrens op Hans Island (sinds 2022)?** ✅ gekozen: A
 
 Sinds juni 2022 is het eilandje Hans Island verdeeld tussen Canada en Groenland (Denemarken). Het CIA Factbook telt het mee als grens tussen Canada en Denemarken. De kaartbron en mledoze zijn nog niet bijgewerkt. Veel pubquizzen zeggen nog 'Canada grenst alleen aan de VS'.
 
@@ -42,7 +42,7 @@ Sinds juni 2022 is het eilandje Hans Island verdeeld tussen Canada en Groenland 
 
 </details>
 
-**3. Grenzen Zambia en Botswana aan elkaar?** ⏳ wacht op jou
+**3. Grenzen Zambia en Botswana aan elkaar?** ✅ gekozen: A
 
 Ja: bij Kazungula raken ze elkaar over ongeveer 150 meter (er ligt zelfs een brug). Het Factbook en mledoze zeggen ja. De vereenvoudigde kaartvorm mist dit kleine stukje. Dit is een klassieke pubquizvraag.
 
@@ -55,7 +55,7 @@ Ja: bij Kazungula raken ze elkaar over ongeveer 150 meter (er ligt zelfs een bru
 
 </details>
 
-**4. Heeft Sri Lanka een landgrens met India?** ⏳ wacht op jou
+**4. Heeft Sri Lanka een landgrens met India?** ✅ gekozen: A
 
 Nee, Sri Lanka is een eiland. Alleen mledoze zegt 'ja'. Dat lijkt een fout in die bron, mogelijk door de zandbanken van Adam's Bridge.
 
@@ -68,7 +68,7 @@ Nee, Sri Lanka is een eiland. Alleen mledoze zegt 'ja'. Dat lijkt een fout in di
 
 </details>
 
-**5. Grenzen Hongkong en Macau aan China?** ⏳ wacht op jou
+**5. Grenzen Hongkong en Macau aan China?** ✅ gekozen: A
 
 Ja. Het Factbook heeft voor deze twee geen grensgegevens, en de kaartvorm van Macau mist het grensstukje. Hongkong en Macau tellen als territorium, dus China houdt 14 buurlanden.
 
@@ -82,7 +82,7 @@ Ja. Het Factbook heeft voor deze twee geen grensgegevens, en de kaartvorm van Ma
 
 </details>
 
-**6. Grenst Cuba aan de Verenigde Staten (via de marinebasis Guantánamo Bay)?** ⏳ wacht op jou
+**6. Grenst Cuba aan de Verenigde Staten (via de marinebasis Guantánamo Bay)?** ✅ gekozen: A
 
 Het Factbook noemt de grens met de Amerikaanse basis. De basis ligt op Cubaans grondgebied dat de VS huurt. In pubquizzen heeft Cuba geen buurlanden.
 
@@ -97,7 +97,7 @@ Het Factbook noemt de grens met de Amerikaanse basis. De basis ligt op Cubaans g
 
 ### Hoofdsteden
 
-**7. Landen met meerdere hoofdsteden: welke namen tellen als goed antwoord?** ⏳ wacht op jou
+**7. Landen met meerdere hoofdsteden: welke namen tellen als goed antwoord?** ✅ gekozen: B
 
 Bolivia: Sucre (grondwet) en La Paz (regering). Eswatini: Mbabane (bestuur) en Lobamba (koninklijk en parlement). Sri Lanka: Sri Jayawardenepura Kotte (officieel) en Colombo (regering en handel). Zuid-Afrika: Pretoria, Kaapstad en Bloemfontein. mledoze noemt telkens maar één van de twee.
 
@@ -106,13 +106,14 @@ Bolivia: Sucre (grondwet) en La Paz (regering). Eswatini: Mbabane (bestuur) en L
 
 <details><summary>Verschillen in de bronnen</summary>
 
-- Bolivia: the app accepts "La Paz", but mledoze/countries does not list it
-- Eswatini: the app accepts "Mbabane", but mledoze/countries does not list it
-- Sri Lanka: the app accepts "Sri Jayawardenepura Kotte", but mledoze/countries does not list it
+- Bolivia: Wikidata lists "La Paz" as capital; the app shows it as "seat of government" and does not accept it; CIA World Factbook lists "La Paz" as capital; the app shows it as "seat of government" and does not accept it
+- Eswatini: Wikidata lists "Mbabane" as capital; the app shows it as "administrative capital" and does not accept it; CIA World Factbook lists "Mbabane" as capital; the app shows it as "administrative capital" and does not accept it
+- South Africa: Wikidata lists "Bloemfontein" as capital; the app shows it as "judicial capital" and does not accept it; Wikidata lists "Cape Town" as capital; the app shows it as "legislative capital" and does not accept it; mledoze/countries lists "Bloemfontein" as capital; the app shows it as "judicial capital" and does not accept it; mledoze/countries lists "Cape Town" as capital; the app shows it as "legislative capital" and does not accept it; CIA World Factbook lists "Cape Town" as capital; the app shows it as "legislative capital" and does not accept it; CIA World Factbook lists "Bloemfontein" as capital; the app shows it as "judicial capital" and does not accept it
+- Sri Lanka: Wikidata lists "Colombo" as capital; the app shows it as "executive and commercial capital" and does not accept it; mledoze/countries lists "Colombo" as capital; the app shows it as "executive and commercial capital" and does not accept it; the app accepts "Sri Jayawardenepura Kotte", but mledoze/countries does not list it; CIA World Factbook lists "Colombo" as capital; the app shows it as "executive and commercial capital" and does not accept it
 
 </details>
 
-**8. Steden die regeringszetel of 'economische hoofdstad' zijn: goedkeuren als antwoord?** ⏳ wacht op jou
+**8. Steden die regeringszetel of 'economische hoofdstad' zijn: goedkeuren als antwoord?** ✅ gekozen: A
 
 Benin: Porto-Novo is de hoofdstad, de regering zit in Cotonou. Ivoorkust: Yamoussoukro is de hoofdstad, Abidjan is de economische hoofdstad. Maleisië: Kuala Lumpur is de hoofdstad, Putrajaya het bestuurscentrum. Burundi: Gitega is sinds 2019 de hoofdstad, Bujumbura was het vroeger. Jemen: Sanaa is de hoofdstad, Aden de tijdelijke regeringszetel. Nederland: Amsterdam is de hoofdstad, Den Haag de regeringszetel. Sommige bronnen noemen die tweede stad ook.
 
@@ -129,7 +130,7 @@ Benin: Porto-Novo is de hoofdstad, de regering zit in Cotonou. Ivoorkust: Yamous
 
 </details>
 
-**9. Indonesië: Jakarta of Nusantara?** ⏳ wacht op jou
+**9. Indonesië: Jakarta of Nusantara?** ✅ gekozen: A
 
 Indonesië bouwt een nieuwe hoofdstad, Nusantara. Volgens de wet blijft Jakarta hoofdstad tot de president de verhuizing per besluit officieel maakt. Wikidata heeft Jakarta als 'beëindigd' gemarkeerd, maar noemt Nusantara nog niet. mledoze en het Factbook zeggen Jakarta.
 
@@ -143,7 +144,7 @@ Indonesië bouwt een nieuwe hoofdstad, Nusantara. Volgens de wet blijft Jakarta 
 
 </details>
 
-**10. Equatoriaal-Guinea: Ciudad de la Paz of Malabo?** ⏳ wacht op jou
+**10. Equatoriaal-Guinea: Ciudad de la Paz of Malabo?** ✅ gekozen: A
 
 Equatoriaal-Guinea heeft de hoofdstad verplaatst van Malabo (op het eiland Bioko) naar de nieuwe stad Ciudad de la Paz op het vasteland. Wikidata en mledoze zeggen Ciudad de la Paz. Het Factbook (oudere stand) zegt Malabo. Veel quizzen en atlassen gebruiken nog Malabo.
 
@@ -153,11 +154,11 @@ Equatoriaal-Guinea heeft de hoofdstad verplaatst van Malabo (op het eiland Bioko
 
 <details><summary>Verschillen in de bronnen</summary>
 
-- Equatorial Guinea: the app accepts "Malabo", but Wikidata does not list it; the app accepts "Malabo", but mledoze/countries does not list it; the app accepts "Ciudad de la Paz", but CIA World Factbook does not list it
+- Equatorial Guinea: CIA World Factbook lists "Malabo" as capital; the app shows it as "former capital (still used in many atlases)" and does not accept it; the app accepts "Ciudad de la Paz", but CIA World Factbook does not list it
 
 </details>
 
-**11. Myanmar: alleen Naypyidaw, of ook Yangon (Rangoon)?** ⏳ wacht op jou
+**11. Myanmar: alleen Naypyidaw, of ook Yangon (Rangoon)?** ✅ gekozen: A
 
 Naypyidaw is sinds 2006 de hoofdstad. Het Factbook noemt Rangoon (Yangon), omdat de Amerikaanse regering dat officieel blijft doen. Wikidata en mledoze zeggen Naypyidaw.
 
@@ -170,7 +171,7 @@ Naypyidaw is sinds 2006 de hoofdstad. Het Factbook noemt Rangoon (Yangon), omdat
 
 </details>
 
-**12. Palestina: Oost-Jeruzalem en/of Ramallah?** ⏳ wacht op jou
+**12. Palestina: Oost-Jeruzalem en/of Ramallah?** ✅ gekozen: A
 
 Palestina noemt Oost-Jeruzalem als hoofdstad. Het bestuur zit feitelijk in Ramallah. Wikidata noemt beide, mledoze alleen Ramallah. Het Factbook heeft geen hoofdstad, omdat het de Westelijke Jordaanoever en Gaza apart beschrijft.
 
@@ -184,7 +185,7 @@ Palestina noemt Oost-Jeruzalem als hoofdstad. Het bestuur zit feitelijk in Ramal
 
 </details>
 
-**13. Montserrat: Plymouth en/of Brades?** ⏳ wacht op jou
+**13. Montserrat: Plymouth en/of Brades?** ✅ gekozen: A
 
 Plymouth is officieel nog steeds de hoofdstad, maar ligt sinds de vulkaanuitbarsting van 1995 verlaten onder de as. Het bestuur zit nu in Brades. Wikidata noemt beide, mledoze en het Factbook alleen Plymouth.
 
@@ -197,7 +198,7 @@ Plymouth is officieel nog steeds de hoofdstad, maar ligt sinds de vulkaanuitbars
 
 </details>
 
-**14. Svalbard: Longyearbyen als hoofdstad?** ⏳ wacht op jou
+**14. Svalbard: Longyearbyen als hoofdstad?** ✅ gekozen: A
 
 Longyearbyen is het bestuurscentrum. mledoze en het Factbook noemen het als hoofdstad. Wikidata heeft er geen hoofdstad-gegeven voor.
 
@@ -210,7 +211,7 @@ Longyearbyen is het bestuurscentrum. mledoze en het Factbook noemen het als hoof
 
 </details>
 
-**15. Territoria zonder duidelijke hoofdstad: geen hoofdstadvragen?** ⏳ wacht op jou
+**15. Territoria zonder duidelijke hoofdstad: geen hoofdstadvragen?** ✅ gekozen: B
 
 Hongkong en Macau zijn zelf steden (mledoze noemt voor Hongkong de oude wijknaam 'City of Victoria'). Tokelau heeft geen hoofdstad: het bestuur rouleert tussen de drie atollen (mledoze noemt Fakaofo). Caribisch Nederland bestaat uit drie eilanden met elk een eigen hoofdplaats: Kralendijk, The Bottom en Oranjestad. Westelijke Sahara: Laayoune is de grootste stad, maar wordt door Marokko bestuurd.
 
@@ -219,32 +220,25 @@ Hongkong en Macau zijn zelf steden (mledoze noemt voor Hongkong de oude wijknaam
 
 <details><summary>Verschillen in de bronnen</summary>
 
-- Caribbean Netherlands: mledoze/countries lists "Kralendijk", which is not in the app; mledoze/countries lists "Oranjestad", which is not in the app; mledoze/countries lists "The Bottom", which is not in the app
-- Hong Kong: mledoze/countries lists "City of Victoria", which is not in the app
-- Tokelau: mledoze/countries lists "Fakaofo", which is not in the app
-- Western Sahara: mledoze/countries lists "El Aaiún" as capital; the app shows it as "largest city (administered by Morocco)" and does not accept it
+- Caribbean Netherlands: the app accepts "Kralendijk", but Wikidata does not list it; the app accepts "The Bottom", but Wikidata does not list it; the app accepts "Oranjestad", but Wikidata does not list it; Wikidata lists no capital
+- Hong Kong: the app accepts "City of Victoria", but Wikidata does not list it; Wikidata lists no capital; the app accepts "City of Victoria", but CIA World Factbook does not list it; CIA World Factbook lists no capital
+- Tokelau: the app accepts "Fakaofo", but Wikidata does not list it; Wikidata lists no capital; the app accepts "Fakaofo", but CIA World Factbook does not list it; CIA World Factbook lists no capital
+- Western Sahara: the app accepts "Laayoune", but Wikidata does not list it; Wikidata lists no capital; the app accepts "Laayoune", but CIA World Factbook does not list it; CIA World Factbook lists no capital
 
 </details>
 
 ### Namen
 
-**16. Dubbelzinnige namen: 'Congo' en 'Virgin Islands' niet goedkeuren?** ⏳ wacht op jou
+**16. Dubbelzinnige namen: 'Congo' en 'Virgin Islands' niet goedkeuren?** ✅ gekozen: B
 
-'Congo' kan Congo-Brazzaville of DR Congo zijn. 'Virgin Islands' kan de Amerikaanse of de Britse Maagdeneilanden zijn. Als je zo'n naam intypt, zegt de app 'Which one? Be more specific'.
+'Congo' kan Congo-Brazzaville of DR Congo zijn. 'Virgin Islands' kan de Amerikaanse of de Britse Maagdeneilanden zijn. Als je zo'n naam intypt, zegt de app 'Which one? Be more specific'. Gekozen: de korte naam telt als goed voor het land dat gevraagd wordt (sharedAliases).
 
 - **A**: Niet goedkeuren, de app vraagt om een preciezere naam. _(voorstel)_
 - **B**: Goedkeuren voor het land dat gevraagd wordt.
 
-<details><summary>Verschillen in de bronnen</summary>
-
-- mledoze/countries calls Republic of the Congo "Congo", which is not accepted as an answer
-- CIA World Factbook calls US Virgin Islands "Virgin Islands", which is not accepted as an answer
-
-</details>
-
 ### Betwiste gebieden (bronnen zijn het eens, ter info)
 
-**17. Hoe tekenen we betwiste gebieden op de kaart?** ⏳ wacht op jou
+**17. Hoe tekenen we betwiste gebieden op de kaart?** ✅ gekozen: A
 
 Noord-Cyprus en de Britse basissen hoorden bij Cyprus. Somaliland bij Somalië. Kosovo, Taiwan en Palestina zijn landen (zoals je vroeg). De Krim bij Oekraïne en de Golan bij Syrië, zoals de VN dat doen. Siachen (India/Pakistan) en Bir Tawil (Egypte/Soedan) blijven grijs.
 
@@ -253,7 +247,7 @@ Noord-Cyprus en de Britse basissen hoorden bij Cyprus. Somaliland bij Somalië. 
 
 ### Valkuilen (bronnen zijn het eens, ter info)
 
-**18. Akkoord met deze 'strikvragen' volgens de bronnen?** ⏳ wacht op jou
+**18. Akkoord met deze 'strikvragen' volgens de bronnen?** ✅ gekozen: A
 
 Spanje grenst aan Marokko (via Ceuta en Melilla) en aan Gibraltar (VK). Frankrijk grenst in Europa aan 8 landen. Via Frans-Guyana grenst het ook aan Brazilië en Suriname: de app toont dat als 'via French Guiana'. Brazilië heeft 9 buurlanden plus Frans-Guyana (veel quizzen zeggen 10). Sint Maarten en Saint-Martin grenzen aan elkaar (Nederland–Frankrijk op één eiland). De VS grenzen alleen aan Canada en Mexico. Israël: hoofdstad Jeruzalem (internationaal beperkt erkend; Tel Aviv geldt niet als goed antwoord). Kingston is de hoofdstad van Jamaica én van Norfolk Island.
 
@@ -279,8 +273,8 @@ Spanje grenst aan Marokko (via Ceuta en Melilla) en aan Gibraltar (VK). Frankrij
 - ✅ Australia: capital Canberra (not Sydney)
 - ✅ Sri Lanka: Sri Jayawardenepura Kotte is a capital
 - ✅ Ivory Coast: capital Yamoussoukro (Abidjan not accepted)
-- ✅ Bolivia: Sucre and La Paz
-- ✅ South Africa: Pretoria, Cape Town and Bloemfontein
+- ✅ Bolivia: Sucre (La Paz shown as seat of government)
+- ✅ South Africa: Pretoria (Cape Town and Bloemfontein shown)
 - ✅ Netherlands: capital Amsterdam (The Hague is the seat of government)
 - ✅ Turkey: capital Ankara (not Istanbul)
 - ✅ Canada: capital Ottawa

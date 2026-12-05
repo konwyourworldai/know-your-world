@@ -26,6 +26,8 @@ export interface EntityFacts {
   highestPoint?: { name: string; elevationM: number };
   longestRivers?: { name: string; lengthKm?: number }[];
   subdivisions?: Subdivision[];
+  /** "Did you know?" facts, often about disputed or surprising points. */
+  trivia?: string[];
   [key: string]: unknown;
 }
 
@@ -38,6 +40,8 @@ export interface Entity {
   name: string;
   /** Other accepted names, e.g. "Czech Republic" for Czechia. */
   aliases: string[];
+  /** Short names shared by two entities (e.g. "Congo"), accepted for whichever is asked. */
+  sharedAliases?: string[];
   region: string;
   /** Empty for territories without a capital (e.g. Hong Kong). */
   capitals: Capital[];

@@ -64,8 +64,9 @@ export function structuralErrors({ master, map }) {
   // Every accepted name must point to exactly one entity.
   const owner = new Map();
   for (const e of ents) {
-    for (const n of [e.name, ...e.aliases]) {
+    for (const n of [e.name, ...e.aliases, ...(e.sharedAliases ?? [])]) {
       const k = norm(n);
+      if ((e.sharedAliases ?? []).includes(n)) continue; // allowed to be shared (owner decision)
       if (owner.has(k) && owner.get(k) !== e.id) errors.push(`name "${n}" is used by both ${owner.get(k)} and ${e.id}`);
       owner.set(k, e.id);
     }
@@ -76,7 +77,7 @@ export function structuralErrors({ master, map }) {
 }
 
 /** Entities that intentionally have no capital (pending/approved in decisions). */
-export const NO_CAPITAL = new Set(['HK', 'MO', 'TK', 'BQ', 'EH']);
+export const NO_CAPITAL = new Set(['MO']);
 
 function factbookCapitalNames(text) {
   if (!text) return [];
@@ -132,7 +133,7 @@ export function differences({ master, sources }) {
 
   // Names: each source's main name must be an accepted answer.
   for (const e of ents) {
-    const accepted = new Set([e.name, ...e.aliases].map(norm));
+    const accepted = new Set([e.name, ...e.aliases, ...(e.sharedAliases ?? [])].map(norm));
     const srcNames = {
       M: sources.mledoze[e.id]?.common,
       W: sources.wikidata[e.id]?.label,
@@ -216,8 +217,8 @@ export const TRICKY_CASES = [
   { text: 'Australia: capital Canberra (not Sydney)', check: (d) => same(acc(d.AU), ['Canberra']) },
   { text: 'Sri Lanka: Sri Jayawardenepura Kotte is a capital', check: (d) => acc(d.LK).includes('Sri Jayawardenepura Kotte') },
   { text: 'Ivory Coast: capital Yamoussoukro (Abidjan not accepted)', check: (d) => same(acc(d.CI), ['Yamoussoukro']) },
-  { text: 'Bolivia: Sucre and La Paz', check: (d) => same(acc(d.BO), ['La Paz', 'Sucre']) },
-  { text: 'South Africa: Pretoria, Cape Town and Bloemfontein', check: (d) => same(acc(d.ZA), ['Bloemfontein', 'Cape Town', 'Pretoria']) },
+  { text: 'Bolivia: Sucre (La Paz shown as seat of government)', check: (d) => same(acc(d.BO), ['Sucre']) && d.BO.capitals.some((c) => c.name === 'La Paz') },
+  { text: 'South Africa: Pretoria (Cape Town and Bloemfontein shown)', check: (d) => same(acc(d.ZA), ['Pretoria']) && d.ZA.capitals.length === 3 },
   { text: 'Netherlands: capital Amsterdam (The Hague is the seat of government)', check: (d) => same(acc(d.NL), ['Amsterdam']) },
   { text: 'Turkey: capital Ankara (not Istanbul)', check: (d) => same(acc(d.TR), ['Ankara']) },
   { text: 'Canada: capital Ottawa', check: (d) => same(acc(d.CA), ['Ottawa']) },

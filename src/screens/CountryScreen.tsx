@@ -57,6 +57,12 @@ export function CountryScreen({ id }: { id: string }) {
           )}
         </div>
       </div>
+      {e.facts.trivia?.map((t) => (
+        <div key={t} className="card">
+          <div className="label">Did you know?</div>
+          <div>{t}</div>
+        </div>
+      ))}
     </div>
   );
 }

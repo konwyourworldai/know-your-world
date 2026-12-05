@@ -12,18 +12,19 @@
 - Answers: English only, plus alternative names (aliases) and small typos.
 - Daily goal: ~10–15 min = 2 new lessons/day, max ~60 reviews/day (configurable later). Lessons of ~5 countries.
 - Region split approved (data/regions.json): Greece/Cyprus in Southern Europe, Turkey in Middle East, Afghanistan in South Asia, Egypt/Sudan in North Africa.
+- Fact decisions (all 18 approved 2026-12-05, see data/review/decisions.json): e.g. only official capital accepted for multi-capital countries (Sucre, Lobamba, Kotte, Pretoria); capital questions also for HK (City of Victoria), TK, BQ, EH; 'Congo'/'Virgin Islands' accepted for either (sharedAliases). Owner: disputed facts make good pub-quiz trivia → facts.trivia, shown as "Did you know?".
 - Fact disputes: every difference with a source must be in `data/review/decisions.json`; never guess — ask the owner.
 
 ## Tech
 - Vite + React + TypeScript; Vitest. Hash router (`src/lib/router.ts`) so GitHub Pages/offline work.
 - Map: Natural Earth 10m map units → `scripts/build-map.mjs` → `public/data/world.topo.json` (d3-geo).
-- Data pipeline: `scripts/fetch-sources.mjs` (snapshots) → `scripts/seed-countries.mjs` (ONE-TIME seed, needs --force; data/countries.json is now hand-maintained) → content check `scripts/lib/content-check.mjs` (tests/content.test.ts) → `scripts/content-report.mjs`.
+- Data pipeline: `scripts/fetch-sources.mjs` (snapshots) → `scripts/seed-countries.mjs` (generates data/countries.json; ALL curation incl. the owner's decisions lives in its tables, so edit the script and re-run with --force rather than hand-editing the JSON) → content check `scripts/lib/content-check.mjs` (tests/content.test.ts) → `scripts/content-report.mjs`.
 - Node fetch needs `NODE_USE_ENV_PROXY=1` in the cloud container.
 - Storage (phase 4): IndexedDB behind a storage interface so accounts/sync can be added later.
 - Deploy: `.github/workflows/deploy.yml` → GitHub Pages on push to main.
 
 ## Phases
-1. ✅/⏳ Setup, data, content check (waiting for owner's fact decisions)
+1. ✅ Setup, data, content check, decisions approved
 2. Map + study (cards, explore)
 3. Quiz + FSRS spaced repetition + region tests
 4. Streak, XP, progress, backup/restore
