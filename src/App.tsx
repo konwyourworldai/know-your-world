@@ -2,8 +2,7 @@ import { useRoute } from './lib/router';
 import { MapHome } from './screens/MapHome';
 import { RegionScreen } from './screens/RegionScreen';
 import { CountryScreen } from './screens/CountryScreen';
-import { LearnScreen } from './screens/LearnScreen';
-import { DoneScreen } from './screens/DoneScreen';
+import { StudyScreen } from './screens/StudyScreen';
 import { ProgressProvider } from './storage/ProgressContext';
 import type { Scope } from './learn/scope';
 import { ExploreScreen } from './screens/ExploreScreen';
@@ -16,8 +15,7 @@ export default function App() {
   let tab = 'learn';
   if (page === 'region' && id) screen = <RegionScreen id={id} />;
   else if (page === 'country' && id) screen = <CountryScreen id={id} />;
-  else if (page === 'learn' && scope) screen = <LearnScreen key={id + sub} scope={scope} />;
-  else if (page === 'done' && scope) screen = <DoneScreen scope={scope} />;
+  else if (page === 'learn' && scope) screen = <StudyScreen key={id + sub} scope={scope} />;
   else if (page === 'explore') {
     screen = <ExploreScreen />;
     tab = 'explore';
@@ -25,7 +23,7 @@ export default function App() {
   else screen = <MapHome />;
   return (
     <ProgressProvider>
-      <main className={page === 'learn' ? 'app-main fixed' : 'app-main'}>{screen}</main>
+      <main className="app-main">{screen}</main>
       <TabBar active={tab} />
     </ProgressProvider>
   );

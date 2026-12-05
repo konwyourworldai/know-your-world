@@ -14,11 +14,13 @@ export interface Progress {
   lessons: Record<string, LessonRecord>; // key: scopeKey, e.g. "continent:Europe"
   /** When each country/territory was first learned (shown in a learning run). Quizzes use these. */
   learned: Record<string, string>;
+  /** Per country: ids of quiz sessions in which its location was right at first try (mastery rule). */
+  mastery: Record<string, string[]>;
   srs: Record<string, StoredCard>; // key: itemId, e.g. "FR:capital"
   xp: number;
 }
 
-export const emptyProgress = (): Progress => ({ version: 1, lessons: {}, learned: {}, srs: {}, xp: 0 });
+export const emptyProgress = (): Progress => ({ version: 1, lessons: {}, learned: {}, mastery: {}, srs: {}, xp: 0 });
 
 const KEY = 'progress-v1';
 

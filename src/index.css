@@ -166,3 +166,20 @@ button.pill { border: 0; color: var(--text); font: inherit; cursor: pointer; min
 .learn-screen .card-scroller .study-card { display: flex; flex-direction: column; }
 .learn-screen .card-nav { margin-top: 12px; }
 .app-main.fixed { min-height: 0; padding-bottom: 0; }
+.map-label { fill: var(--text); stroke: rgba(30, 42, 34, 0.85); paint-order: stroke; font-family: Inter, sans-serif; font-weight: 600; pointer-events: none; dominant-baseline: middle; }
+.capital circle { fill: var(--gold); stroke: var(--bg); stroke-width: 0.5; vector-effect: non-scaling-stroke; pointer-events: none; }
+.capital text { fill: var(--gold); stroke: rgba(30, 42, 34, 0.85); paint-order: stroke; font-family: Inter, sans-serif; pointer-events: none; }
+.worldmap .land.mastered { fill: #a5843f; }
+.worldmap .land.inscope { fill: #46604c; }
+.worldmap .land.dim { fill: #2c3c31; }
+.worldmap .land.right, .worldmap .dot.right { fill: #6fbf73; }
+.worldmap .land.wrong, .worldmap .dot.wrong { fill: #d0604a; }
+.worldmap .land.reveal, .worldmap .dot.reveal { fill: var(--gold); animation: pulse 0.5s ease-in-out 3; }
+@keyframes pulse { 50% { fill-opacity: 0.45; } }
+@media (prefers-reduced-motion: reduce) { .worldmap .land.reveal, .worldmap .dot.reveal { animation: none; } }
+.study-top { position: absolute; top: calc(10px + env(safe-area-inset-top, 0px)); left: 12px; right: 12px; display: flex; gap: 10px; align-items: flex-start; pointer-events: none; }
+.study-top > * { pointer-events: auto; }
+.study .map-back { position: static; width: 44px; justify-content: center; padding: 0; font-size: 1.5rem; flex: none; }
+.chip.on-map { background: var(--card); margin-top: 8px; }
+.question-card { flex: 1; background: var(--card); border-radius: 16px; padding: 10px 14px; display: grid; gap: 6px; box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35); }
+.question-card .question { font-family: Oswald, sans-serif; font-weight: 700; text-transform: uppercase; font-size: 1.6rem; line-height: 1.05; color: var(--gold); }

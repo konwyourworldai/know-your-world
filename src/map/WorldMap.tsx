@@ -13,7 +13,21 @@ export interface WorldMapHandle {
   zoomTo(id: string): void;
   /** Zoom to a lon/lat box: [west, south, east, north]. */
   zoomToBox(box: [number, number, number, number], bottomInset?: number): void;
+  /** Zoom to fit a set of countries (space reserved top/bottom for overlays). */
+  zoomToIds(ids: string[], insets?: { top?: number; bottom?: number }): void;
   reset(): void;
+}
+
+export interface MapLabel {
+  id: string;
+  text: string;
+  /** Always write the name, whatever the zoom (e.g. to reveal a missed country). */
+  always?: boolean;
+}
+export interface CapitalMark {
+  id: string; // entity id
+  name: string;
+  coord: [number, number];
 }
 
 interface Props {
@@ -28,13 +42,21 @@ interface Props {
   fillOf?(id: string): string | undefined;
   /** Show dots for countries too small to see (default true). */
   showDots?: boolean;
+  /** Extra CSS class per country (e.g. "mastered", "right", "wrong", "reveal", "dim"). */
+  classOf?(id: string): string | undefined;
+  /** Country names written on the map (shown once there is room at the current zoom). */
+  labels?: MapLabel[];
+  /** Capitals drawn as gold dots, with their name when zoomed in far enough. */
+  capitals?: CapitalMark[];
 }
 
 const SMALL_PX = 7; // shapes smaller than this on screen get a dot
 const HIT_PX = 22; // tap radius for dots (44px diameter)
 const MAX_ZOOM = 80;
+const LABEL_PX = 26; // a country needs this many pixels before its name is written on it
+const CAPITAL_LABEL_PX = 70;
 
-export function WorldMap({ world, selected, related = [], onSelect, handle, highlight, fillOf, showDots = true }: Props) {
+export function WorldMap({ world, selected, related = [], onSelect, handle, highlight, fillOf, showDots = true, classOf, labels, capitals }: Props) {
   const [ref, { width, height }] = useSize<HTMLDivElement>();
   const svgRef = useRef<SVGSVGElement>(null);
   const zoomRef = useRef<ZoomBehavior<SVGSVGElement, unknown> | null>(null);
@@ -110,6 +132,26 @@ export function WorldMap({ world, selected, related = [], onSelect, handle, high
       const next = zoomIdentity.translate(width / 2, visH / 2).scale(Math.max(1, k)).translate(-(x0 + x1) / 2, -(y0 + y1) / 2);
       select(svg).transition().duration(700).call(zoomRef.current.transform, next);
     },
+    zoomToIds(ids, { top = 0, bottom = 0 } = {}) {
+      const svg = svgRef.current;
+      if (!geo || !svg || !zoomRef.current || ids.length === 0) return;
+      const fullW = geo.extent[1][0] - geo.extent[0][0];
+      let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
+      for (const id of ids) {
+        const it = geo.byId.get(id);
+        if (!it) continue;
+        // Shapes spanning the date line (e.g. Russia, Fiji, Kiribati) would cover the whole map: use the main landmass.
+        const b: [[number, number], [number, number]] =
+          it.bounds[1][0] - it.bounds[0][0] > fullW * 0.5 ? [[it.anchor[0] - 10, it.anchor[1] - 10], [it.anchor[0] + 10, it.anchor[1] + 10]] : it.bounds;
+        x0 = Math.min(x0, b[0][0]); y0 = Math.min(y0, b[0][1]); x1 = Math.max(x1, b[1][0]); y1 = Math.max(y1, b[1][1]);
+      }
+      const visH = height - top - bottom;
+      const w = Math.max(x1 - x0, 12);
+      const h = Math.max(y1 - y0, 12);
+      const k = Math.min(MAX_ZOOM, 0.9 / Math.max(w / width, h / visH));
+      const next = zoomIdentity.translate(width / 2, top + visH / 2).scale(Math.max(1, k)).translate(-(x0 + x1) / 2, -(y0 + y1) / 2);
+      select(svg).transition().duration(700).call(zoomRef.current.transform, next);
+    },
     reset() {
       if (svgRef.current && zoomRef.current) select(svgRef.current).transition().duration(500).call(zoomRef.current.transform, zoomIdentity);
     },
@@ -151,8 +193,8 @@ export function WorldMap({ world, selected, related = [], onSelect, handle, high
                 key={i.id}
                 d={i.d}
                 data-id={i.id}
-                className={`land ${i.id === selected || highlight?.has(i.id) ? 'focus' : rel.has(i.id) ? 'related' : ''}`}
-                style={fillOf && !(i.id === selected || highlight?.has(i.id)) ? { fill: fillOf(i.id) } : undefined}
+                className={`land ${i.id === selected || highlight?.has(i.id) ? 'focus' : rel.has(i.id) ? 'related' : ''} ${classOf?.(i.id) ?? ''}`}
+                style={fillOf && !classOf?.(i.id) && !(i.id === selected || highlight?.has(i.id)) ? { fill: fillOf(i.id) } : undefined}
               />
             ))}
             {dots.map((d) => (
@@ -161,9 +203,44 @@ export function WorldMap({ world, selected, related = [], onSelect, handle, high
                 cx={d.anchor[0]}
                 cy={d.anchor[1]}
                 r={(d.id === selected ? 5 : 3) / t.k}
-                className={`dot ${d.id === selected || highlight?.has(d.id) ? 'focus' : ''}`}
+                className={`dot ${d.id === selected || highlight?.has(d.id) ? 'focus' : ''} ${classOf?.(d.id) ?? ''}`}
               />
             ))}
+            {capitals?.map((c) => {
+              const it = geo.byId.get(c.id);
+              const pt = geo.projection(c.coord);
+              if (!it || !pt) return null;
+              const showName = it.size * t.k >= CAPITAL_LABEL_PX;
+              return (
+                <g key={c.id + c.name} className="capital">
+                  <circle cx={pt[0]} cy={pt[1]} r={2.6 / t.k} />
+                  {showName && (
+                    <text x={pt[0] + 4 / t.k} y={pt[1] + 3.5 / t.k} fontSize={10 / t.k} strokeWidth={3 / t.k}>{c.name}</text>
+                  )}
+                </g>
+              );
+            })}
+            {labels?.map((l) => {
+              const it = geo.byId.get(l.id);
+              if (!it) return null;
+              const px = it.size * t.k;
+              const small = px < SMALL_PX;
+              // big enough to hold its name, or a tiny country drawn as a dot once zoomed in a little
+              if (!l.always && px < LABEL_PX && !(small && t.k >= 3)) return null;
+              return (
+                <text
+                  key={l.id}
+                  className="map-label"
+                  x={it.anchor[0] + (small ? 5 / t.k : 0)}
+                  y={it.anchor[1] - (small ? 4 / t.k : 0)}
+                  textAnchor={small ? 'start' : 'middle'}
+                  fontSize={11.5 / t.k}
+                  strokeWidth={3 / t.k}
+                >
+                  {l.text}
+                </text>
+              );
+            })}
           </g>
         </svg>
       )}

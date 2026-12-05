@@ -6,7 +6,8 @@ import { useWorld } from '../map/world';
 import { REGIONS, regionEntities } from '../data';
 import { href } from '../lib/router';
 import { useProgress } from '../storage/ProgressContext';
-import { scopeEntityIds, scopeKey, type Scope } from '../learn/scope';
+import { scopeEntityIds, type Scope } from '../learn/scope';
+import { isMastered } from '../learn/tapQuiz';
 
 const CONTINENTS = ['Europe', 'Asia', 'Africa', 'Americas', 'Oceania'] as const;
 type Continent = (typeof CONTINENTS)[number];
@@ -28,12 +29,12 @@ const regionOf = new Map(REGIONS.flatMap((r) => r.members.map((m) => [m, r])));
 
 export function MapHome({ continent }: { continent?: string }) {
   const { world, error } = useWorld();
+  const { progress } = useProgress();
   const mapRef = useRef<WorldMapHandle>(null);
   const cont = CONTINENTS.find((c) => c === continent) ?? null;
   const [regionId, setRegionId] = useState<string | null>(null);
   const regions = useMemo(() => (cont ? REGIONS.filter((r) => r.continent === cont) : []), [cont]);
   const region = regions.find((r) => r.id === regionId) ?? null;
-  const { progress } = useProgress();
 
   // Zoom whenever the continent changes (also via the browser's back button).
   useEffect(() => {
@@ -48,9 +49,10 @@ export function MapHome({ continent }: { continent?: string }) {
     const shade = new Map(regions.map((r, i) => [r.id, REGION_FILLS[i % REGION_FILLS.length]]));
     return (id: string) => {
       const r = regionOf.get(id);
+      if (r && r.continent === cont && isMastered(progress.mastery[id])) return '#a5843f';
       return r && r.continent === cont ? shade.get(r.id) : '#2c3c31';
     };
-  }, [cont, regions]);
+  }, [cont, regions, progress.mastery]);
 
   const highlight = useMemo(() => new Set(region ? region.members : []), [region]);
 
@@ -122,18 +124,14 @@ function summary(regionId: string) {
   return `${c} ${c === 1 ? 'country' : 'countries'}${t ? ` · ${t} ${t === 1 ? 'territory' : 'territories'}` : ''}`;
 }
 
-/** Learn button showing how far you got: "Learn all of Europe" / "Continue · 12 of 53". */
+/** Learn button with how many countries of the scope are gold (mastered). */
 function LearnButton({ scope, progress, label }: { scope: Scope; progress: ReturnType<typeof useProgress>['progress']; label: string }) {
   const ids = scopeEntityIds(scope);
-  const rec = progress.lessons[scopeKey(scope)];
-  const learned = ids.filter((id) => progress.learned[id]).length;
-  const resuming = rec && !rec.completedAt && rec.pos > 0;
+  const gold = ids.filter((id) => isMastered(progress.mastery[id])).length;
   return (
     <div className="stack" style={{ gap: 6 }}>
-      <a className="btn" href={href('learn', scope.kind, scope.id)}>
-        {resuming ? `Continue · ${rec.pos + 1} of ${ids.length}` : rec?.completedAt ? 'Learn again' : label}
-      </a>
-      <div className="muted small">{learned} of {ids.length} learned{rec?.completedAt ? ' · completed ✓' : ''}</div>
+      <a className="btn" href={href('learn', scope.kind, scope.id)}>{label}</a>
+      <div className="muted small">{gold} of {ids.length} gold</div>
     </div>
   );
 }
