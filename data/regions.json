@@ -1,0 +1,394 @@
+{
+ "regions": [
+  {
+   "id": "western-europe",
+   "name": "Western Europe",
+   "continent": "Europe",
+   "members": [
+    "GB",
+    "IE",
+    "FR",
+    "BE",
+    "NL",
+    "LU",
+    "DE",
+    "AT",
+    "CH",
+    "LI",
+    "MC",
+    "JE",
+    "GG",
+    "IM"
+   ]
+  },
+  {
+   "id": "northern-europe",
+   "name": "Northern Europe",
+   "continent": "Europe",
+   "members": [
+    "NO",
+    "SE",
+    "FI",
+    "DK",
+    "IS",
+    "EE",
+    "LV",
+    "LT",
+    "FO",
+    "AX",
+    "SJ"
+   ]
+  },
+  {
+   "id": "southern-europe",
+   "name": "Southern Europe",
+   "continent": "Europe",
+   "members": [
+    "PT",
+    "ES",
+    "AD",
+    "IT",
+    "SM",
+    "VA",
+    "MT",
+    "GR",
+    "CY",
+    "GI"
+   ]
+  },
+  {
+   "id": "eastern-europe",
+   "name": "Eastern Europe",
+   "continent": "Europe",
+   "members": [
+    "PL",
+    "CZ",
+    "SK",
+    "HU",
+    "RO",
+    "MD",
+    "UA",
+    "BY",
+    "RU"
+   ]
+  },
+  {
+   "id": "balkans",
+   "name": "Balkans",
+   "continent": "Europe",
+   "members": [
+    "SI",
+    "HR",
+    "BA",
+    "RS",
+    "ME",
+    "XK",
+    "MK",
+    "AL",
+    "BG"
+   ]
+  },
+  {
+   "id": "middle-east",
+   "name": "Middle East",
+   "continent": "Asia",
+   "members": [
+    "TR",
+    "SY",
+    "LB",
+    "IL",
+    "PS",
+    "JO",
+    "IQ",
+    "IR",
+    "SA",
+    "KW",
+    "BH",
+    "QA",
+    "AE",
+    "OM",
+    "YE"
+   ]
+  },
+  {
+   "id": "caucasus-central-asia",
+   "name": "Caucasus & Central Asia",
+   "continent": "Asia",
+   "members": [
+    "GE",
+    "AM",
+    "AZ",
+    "KZ",
+    "UZ",
+    "TM",
+    "KG",
+    "TJ"
+   ]
+  },
+  {
+   "id": "south-asia",
+   "name": "South Asia",
+   "continent": "Asia",
+   "members": [
+    "AF",
+    "PK",
+    "IN",
+    "NP",
+    "BT",
+    "BD",
+    "LK",
+    "MV"
+   ]
+  },
+  {
+   "id": "east-asia",
+   "name": "East Asia",
+   "continent": "Asia",
+   "members": [
+    "CN",
+    "MN",
+    "KP",
+    "KR",
+    "JP",
+    "TW",
+    "HK",
+    "MO"
+   ]
+  },
+  {
+   "id": "southeast-asia",
+   "name": "Southeast Asia",
+   "continent": "Asia",
+   "members": [
+    "MM",
+    "TH",
+    "LA",
+    "KH",
+    "VN",
+    "MY",
+    "SG",
+    "BN",
+    "ID",
+    "PH",
+    "TL",
+    "CX",
+    "CC"
+   ]
+  },
+  {
+   "id": "north-africa",
+   "name": "North Africa",
+   "continent": "Africa",
+   "members": [
+    "MA",
+    "DZ",
+    "TN",
+    "LY",
+    "EG",
+    "SD",
+    "EH"
+   ]
+  },
+  {
+   "id": "west-africa",
+   "name": "West Africa",
+   "continent": "Africa",
+   "members": [
+    "MR",
+    "SN",
+    "GM",
+    "GW",
+    "GN",
+    "SL",
+    "LR",
+    "CI",
+    "ML",
+    "BF",
+    "GH",
+    "TG",
+    "BJ",
+    "NE",
+    "NG",
+    "CV",
+    "SH"
+   ]
+  },
+  {
+   "id": "central-africa",
+   "name": "Central Africa",
+   "continent": "Africa",
+   "members": [
+    "TD",
+    "CF",
+    "CM",
+    "GQ",
+    "GA",
+    "CG",
+    "CD",
+    "ST"
+   ]
+  },
+  {
+   "id": "east-africa",
+   "name": "East Africa",
+   "continent": "Africa",
+   "members": [
+    "ER",
+    "ET",
+    "DJ",
+    "SO",
+    "KE",
+    "UG",
+    "RW",
+    "BI",
+    "TZ",
+    "SS",
+    "SC",
+    "KM",
+    "MG",
+    "MU",
+    "RE",
+    "YT"
+   ]
+  },
+  {
+   "id": "southern-africa",
+   "name": "Southern Africa",
+   "continent": "Africa",
+   "members": [
+    "AO",
+    "ZM",
+    "MW",
+    "MZ",
+    "ZW",
+    "BW",
+    "NA",
+    "ZA",
+    "LS",
+    "SZ"
+   ]
+  },
+  {
+   "id": "north-america",
+   "name": "North America",
+   "continent": "Americas",
+   "members": [
+    "CA",
+    "US",
+    "MX",
+    "GL",
+    "BM",
+    "PM"
+   ]
+  },
+  {
+   "id": "central-america",
+   "name": "Central America",
+   "continent": "Americas",
+   "members": [
+    "GT",
+    "BZ",
+    "HN",
+    "SV",
+    "NI",
+    "CR",
+    "PA"
+   ]
+  },
+  {
+   "id": "caribbean",
+   "name": "Caribbean",
+   "continent": "Americas",
+   "members": [
+    "CU",
+    "JM",
+    "HT",
+    "DO",
+    "BS",
+    "BB",
+    "TT",
+    "GD",
+    "LC",
+    "VC",
+    "AG",
+    "KN",
+    "DM",
+    "PR",
+    "VI",
+    "VG",
+    "AI",
+    "MS",
+    "KY",
+    "TC",
+    "AW",
+    "CW",
+    "SX",
+    "BQ",
+    "GP",
+    "MQ",
+    "BL",
+    "MF"
+   ]
+  },
+  {
+   "id": "south-america",
+   "name": "South America",
+   "continent": "Americas",
+   "members": [
+    "BR",
+    "AR",
+    "CL",
+    "PE",
+    "CO",
+    "VE",
+    "EC",
+    "BO",
+    "PY",
+    "UY",
+    "GY",
+    "SR",
+    "GF",
+    "FK"
+   ]
+  },
+  {
+   "id": "australia-new-zealand",
+   "name": "Australia & New Zealand",
+   "continent": "Oceania",
+   "members": [
+    "AU",
+    "NZ",
+    "NF"
+   ]
+  },
+  {
+   "id": "pacific-islands",
+   "name": "Pacific Islands",
+   "continent": "Oceania",
+   "members": [
+    "PG",
+    "FJ",
+    "SB",
+    "VU",
+    "WS",
+    "TO",
+    "KI",
+    "TV",
+    "NR",
+    "MH",
+    "FM",
+    "PW",
+    "NC",
+    "PF",
+    "WF",
+    "GU",
+    "MP",
+    "AS",
+    "CK",
+    "NU",
+    "TK",
+    "PN"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,3337 @@
+{
+ "GB": [
+  {
+   "fips": "uk",
+   "shortName": "United Kingdom",
+   "longName": "United Kingdom of Great Britain and Northern Ireland; note - the island of Great Britain includes England, Scotland, and Wales",
+   "localShortName": null,
+   "abbreviation": "UK",
+   "former": null,
+   "capital": "London",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "499 km",
+   "borderCountries": "Ireland 499 km"
+  }
+ ],
+ "IE": [
+  {
+   "fips": "ei",
+   "shortName": "Ireland",
+   "longName": "none",
+   "localShortName": "Eire",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Dublin",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "490 km",
+   "borderCountries": "UK 499 km"
+  }
+ ],
+ "FR": [
+  {
+   "fips": "fr",
+   "shortName": "France",
+   "longName": "French Republic",
+   "localShortName": "France",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Paris",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "3,956 km",
+   "borderCountries": "Andorra 55 km; Belgium 556 km; Germany 418 km; Italy 476 km; Luxembourg 69 km; Monaco 6 km; Spain 646 km; Switzerland 525 km"
+  }
+ ],
+ "BE": [
+  {
+   "fips": "be",
+   "shortName": "Belgium",
+   "longName": "Kingdom of Belgium",
+   "localShortName": "Belgique/Belgie/Belgien",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Brussels",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "1,297 km",
+   "borderCountries": "France 556 km; Germany 133 km; Luxembourg 130 km; Netherlands 478 km"
+  }
+ ],
+ "NL": [
+  {
+   "fips": "nl",
+   "shortName": "Netherlands",
+   "longName": "Kingdom of the Netherlands",
+   "localShortName": "Nederland",
+   "abbreviation": "NL",
+   "former": null,
+   "capital": "Amsterdam",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "1,053 km",
+   "borderCountries": "Belgium 478 km; Germany 575 km"
+  }
+ ],
+ "LU": [
+  {
+   "fips": "lu",
+   "shortName": "Luxembourg",
+   "longName": "Grand Duchy of Luxembourg",
+   "localShortName": "Luxembourg",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Luxembourg",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "327 km",
+   "borderCountries": "Belgium 130 km; France 69 km; Germany 128 km"
+  }
+ ],
+ "DE": [
+  {
+   "fips": "gm",
+   "shortName": "Germany",
+   "longName": "Federal Republic of Germany",
+   "localShortName": "Deutschland",
+   "abbreviation": null,
+   "former": "German Reich",
+   "capital": "Berlin",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "3,694 km",
+   "borderCountries": "Austria 801 km; Belgium 133 km; Czechia 704 km; Denmark 140 km; France 418 km; Luxembourg 128 km; Netherlands 575 km; Poland 447 km; Switzerland 348 km"
+  }
+ ],
+ "AT": [
+  {
+   "fips": "au",
+   "shortName": "Austria",
+   "longName": "Republic of Austria",
+   "localShortName": "Oesterreich",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Vienna",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "2,524 km",
+   "borderCountries": "Czech Republic 402 km; Germany 801 km; Hungary 321 km; Italy 404 km; Liechtenstein 34 km; Slovakia 105 km; Slovenia 299 km; Switzerland 158 km"
+  }
+ ],
+ "CH": [
+  {
+   "fips": "sz",
+   "shortName": "Switzerland",
+   "longName": "Swiss Confederation",
+   "localShortName": "Schweiz (German)/ Suisse (French)/ Svizzera (Italian)/ Svizra (Romansh)",
+   "abbreviation": "CH",
+   "former": null,
+   "capital": "Bern",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "1,770 km",
+   "borderCountries": "Austria 158 km; France 525 km; Italy 698 km; Liechtenstein 41 km; Germany 348 km"
+  }
+ ],
+ "LI": [
+  {
+   "fips": "ls",
+   "shortName": "Liechtenstein",
+   "longName": "Principality of Liechtenstein",
+   "localShortName": "Liechtenstein",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Vaduz",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "75 km",
+   "borderCountries": "Austria 34 km; Switzerland 41 km"
+  }
+ ],
+ "MC": [
+  {
+   "fips": "mn",
+   "shortName": "Monaco",
+   "longName": "Principality of Monaco",
+   "localShortName": "Monaco",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Monaco",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "6 km",
+   "borderCountries": "France 6 km"
+  }
+ ],
+ "JE": [
+  {
+   "fips": "je",
+   "shortName": "Jersey",
+   "longName": "Bailiwick of Jersey",
+   "localShortName": null,
+   "abbreviation": null,
+   "former": "Norman Isles",
+   "capital": "Saint Helier",
+   "dependencyStatus": "British crown dependency",
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "GG": [
+  {
+   "fips": "gk",
+   "shortName": "Guernsey",
+   "longName": "Bailiwick of Guernsey",
+   "localShortName": null,
+   "abbreviation": null,
+   "former": "Norman Isles",
+   "capital": "Saint Peter Port",
+   "dependencyStatus": "British crown dependency",
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "IM": [
+  {
+   "fips": "im",
+   "shortName": "Isle of Man",
+   "longName": "none",
+   "localShortName": null,
+   "abbreviation": "I.O.M.",
+   "former": null,
+   "capital": "Douglas",
+   "dependencyStatus": "British crown dependency",
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "NO": [
+  {
+   "fips": "no",
+   "shortName": "Norway",
+   "longName": "Kingdom of Norway",
+   "localShortName": "Norge",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Oslo",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "2,566 km",
+   "borderCountries": "Finland 709 km; Sweden 1,666 km; Russia 191 km"
+  }
+ ],
+ "SE": [
+  {
+   "fips": "sw",
+   "shortName": "Sweden",
+   "longName": "Kingdom of Sweden",
+   "localShortName": "Sverige",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Stockholm",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "2,211 km",
+   "borderCountries": "Finland 545 km; Norway 1,666 km"
+  }
+ ],
+ "FI": [
+  {
+   "fips": "fi",
+   "shortName": "Finland",
+   "longName": "Republic of Finland",
+   "localShortName": "Suomi (Finnish)/ Finland (Swedish)",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Helsinki",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "2,563 km",
+   "borderCountries": "Norway 709 km; Sweden 545 km; Russia 1,309 km"
+  }
+ ],
+ "DK": [
+  {
+   "fips": "da",
+   "shortName": "Denmark",
+   "longName": "Kingdom of Denmark",
+   "localShortName": "Danmark",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Copenhagen",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "141 km",
+   "borderCountries": "Germany 140 km; Canada 1.3 km"
+  }
+ ],
+ "IS": [
+  {
+   "fips": "ic",
+   "shortName": "Iceland",
+   "longName": "none",
+   "localShortName": "Island",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Reykjavik",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "EE": [
+  {
+   "fips": "en",
+   "shortName": "Estonia",
+   "longName": "Republic of Estonia",
+   "localShortName": "Eesti",
+   "abbreviation": null,
+   "former": "Estonian Soviet Socialist Republic (while occupied by the USSR)",
+   "capital": "Tallinn",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "657 km",
+   "borderCountries": "Latvia 333 km; Russia 324 km"
+  }
+ ],
+ "LV": [
+  {
+   "fips": "lg",
+   "shortName": "Latvia",
+   "longName": "Republic of Latvia",
+   "localShortName": "Latvija",
+   "abbreviation": null,
+   "former": "Latvian Soviet Socialist Republic (while occupied by the USSR)",
+   "capital": "Riga",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "1,370 km",
+   "borderCountries": "Belarus 161 km; Estonia 333 km; Lithuania 544 km; Russia 332 km"
+  }
+ ],
+ "LT": [
+  {
+   "fips": "lh",
+   "shortName": "Lithuania",
+   "longName": "Republic of Lithuania",
+   "localShortName": "Lietuva",
+   "abbreviation": null,
+   "former": "Lithuanian Soviet Socialist Republic (while occupied by the USSR)",
+   "capital": "Vilnius",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "1,545 km",
+   "borderCountries": "Belarus 640 km; Latvia 544 km; Poland 100 km; Russia (Kaliningrad) 261 km"
+  }
+ ],
+ "FO": [
+  {
+   "fips": "fo",
+   "shortName": "Faroe Islands",
+   "longName": "none",
+   "localShortName": "Foroyar",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Torshavn",
+   "dependencyStatus": "part of the Kingdom of Denmark; self-governing overseas administrative division of Denmark since 1948",
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "AX": [],
+ "SJ": [
+  {
+   "fips": "sv",
+   "shortName": "Svalbard (sometimes referred to as Spitsbergen, the largest island in the archipelago)",
+   "longName": "none",
+   "localShortName": null,
+   "abbreviation": null,
+   "former": null,
+   "capital": "Longyearbyen",
+   "dependencyStatus": "territory of Norway; administered by the Polar Department of the Ministry of Justice, through a governor (<em>sysselmann</em>) residing in Longyearbyen, Spitsbergen; by treaty (9 February 1920), sovereignty was awarded to Norway",
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  },
+  {
+   "fips": "jn",
+   "shortName": "Jan Mayen",
+   "longName": "none",
+   "localShortName": null,
+   "abbreviation": null,
+   "former": null,
+   "capital": null,
+   "dependencyStatus": "territory of Norway; since 1994, administered from Oslo through the county governor (<em>fylkesmann</em>) of Nordland; however, authority has been delegated to a station commander of the Norwegian Defense Communication Service; in 2010, Norway designated the majority of Jan Mayen as a nature reserve",
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "PT": [
+  {
+   "fips": "po",
+   "shortName": "Portugal",
+   "longName": "Portuguese Republic",
+   "localShortName": "Portugal",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Lisbon",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "1,224 km",
+   "borderCountries": "Spain 1,224 km"
+  }
+ ],
+ "ES": [
+  {
+   "fips": "sp",
+   "shortName": "Spain",
+   "longName": "Kingdom of Spain",
+   "localShortName": "Espa&ntilde;a",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Madrid",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "1,952.7 km",
+   "borderCountries": "Andorra 63 km; France 646 km; Gibraltar 1.2 km; Portugal 1,224 km; Morocco (Ceuta) 8 km and Morocco (Melilla) 10.5 km"
+  }
+ ],
+ "AD": [
+  {
+   "fips": "an",
+   "shortName": "Andorra",
+   "longName": "Principality of Andorra",
+   "localShortName": "Andorra",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Andorra la Vella",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "118 km",
+   "borderCountries": "France 55 km; Spain 63 km"
+  }
+ ],
+ "IT": [
+  {
+   "fips": "it",
+   "shortName": "Italy",
+   "longName": "Italian Republic",
+   "localShortName": "Italia",
+   "abbreviation": null,
+   "former": "Kingdom of Italy",
+   "capital": "Rome",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "1,836.4 km",
+   "borderCountries": "Austria 404 km; France 476 km; Holy See (Vatican City) 3.4 km; San Marino 37 km; Slovenia 218 km; Switzerland 698 km"
+  }
+ ],
+ "SM": [
+  {
+   "fips": "sm",
+   "shortName": "San Marino",
+   "longName": "Republic of San Marino",
+   "localShortName": "San Marino",
+   "abbreviation": null,
+   "former": null,
+   "capital": "San Marino (city)",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "37 km",
+   "borderCountries": "Italy 37 km"
+  }
+ ],
+ "VA": [
+  {
+   "fips": "vt",
+   "shortName": "Holy See (Vatican City)",
+   "longName": "The Holy See (Vatican City State)",
+   "localShortName": "Santa Sede (Citta del Vaticano)",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Vatican City",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "3.4 km",
+   "borderCountries": "Italy 3.4 km"
+  }
+ ],
+ "MT": [
+  {
+   "fips": "mt",
+   "shortName": "Malta",
+   "longName": "Republic of Malta",
+   "localShortName": "Malta",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Valletta",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "GR": [
+  {
+   "fips": "gr",
+   "shortName": "Greece",
+   "longName": "Hellenic Republic",
+   "localShortName": "Ellas or Ellada",
+   "abbreviation": null,
+   "former": "Hellenic State, Kingdom of Greece",
+   "capital": "Athens",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "1,110 km",
+   "borderCountries": "Albania 212 km; Bulgaria 472 km; North Macedonia 234 km; Turkey 192 km"
+  }
+ ],
+ "CY": [
+  {
+   "fips": "cy",
+   "shortName": "Cyprus",
+   "longName": "Republic of Cyprus",
+   "localShortName": "Kypros (Greek)/ Kibris (Turkish)",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Nicosia (Lefkosia/Lefkosa)",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "156 km",
+   "borderCountries": null
+  }
+ ],
+ "GI": [
+  {
+   "fips": "gi",
+   "shortName": "Gibraltar",
+   "longName": "none",
+   "localShortName": null,
+   "abbreviation": null,
+   "former": null,
+   "capital": "Gibraltar",
+   "dependencyStatus": "overseas territory of the UK",
+   "landBoundariesTotal": "1.2 km",
+   "borderCountries": "Spain 1.2 km"
+  }
+ ],
+ "PL": [
+  {
+   "fips": "pl",
+   "shortName": "Poland",
+   "longName": "Republic of Poland",
+   "localShortName": "Polska",
+   "abbreviation": null,
+   "former": "Polish People's Republic",
+   "capital": "Warsaw",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "2,865 km",
+   "borderCountries": "Belarus 375 km; Czechia 699 km; Germany 467 km; Lithuania 100 km, Russia (Kaliningrad Oblast) 209 km; Slovakia 517 km; Ukraine 498 km"
+  }
+ ],
+ "CZ": [
+  {
+   "fips": "ez",
+   "shortName": "Czechia",
+   "longName": "Czech Republic",
+   "localShortName": "Cesko",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Prague",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "2,046 km",
+   "borderCountries": "Austria 402 km; Germany 704 km; Poland 699 km; Slovakia 241 km"
+  }
+ ],
+ "SK": [
+  {
+   "fips": "lo",
+   "shortName": "Slovakia",
+   "longName": "Slovak Republic",
+   "localShortName": "Slovensko",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Bratislava",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "1,587 km",
+   "borderCountries": "Austria 105 km; Czechia 241 km; Hungary 627 km; Poland 517 km; Ukraine 97 km"
+  }
+ ],
+ "HU": [
+  {
+   "fips": "hu",
+   "shortName": "Hungary",
+   "longName": "none",
+   "localShortName": "Magyarorszag",
+   "abbreviation": null,
+   "former": "Kingdom of Hungary, Hungarian People's Republic, Hungarian Soviet Republic, Hungarian Republic",
+   "capital": "Budapest",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "2,106 km",
+   "borderCountries": "Austria 321 km; Croatia 348 km; Romania 424 km; Serbia 164 km; Slovakia 627 km; Slovenia 94 km; Ukraine 128 km"
+  }
+ ],
+ "RO": [
+  {
+   "fips": "ro",
+   "shortName": "Romania",
+   "longName": "none",
+   "localShortName": "Romania",
+   "abbreviation": null,
+   "former": "Kingdom of Romania, Romanian People's Republic, Socialist Republic of Romania",
+   "capital": "Bucharest",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "2,844 km",
+   "borderCountries": "Bulgaria 605 km; Hungary 424 km; Moldova 683 km; Serbia 531 km; Ukraine 601 km"
+  }
+ ],
+ "MD": [
+  {
+   "fips": "md",
+   "shortName": "Moldova",
+   "longName": "Republic of Moldova",
+   "localShortName": "Moldova",
+   "abbreviation": null,
+   "former": "Moldavian Soviet Socialist Republic, Moldovan Soviet Socialist Republic",
+   "capital": "Chisinau in Romanian (Kishinev in Russian)",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "1,885 km",
+   "borderCountries": "Romania 683 km; Ukraine 1202 km"
+  }
+ ],
+ "UA": [
+  {
+   "fips": "up",
+   "shortName": "Ukraine",
+   "longName": "none",
+   "localShortName": "Ukraina",
+   "abbreviation": null,
+   "former": "Ukrainian National Republic, Ukrainian State, Ukrainian Soviet Socialist Republic",
+   "capital": "Kyiv (Kiev is the transliteration from Russian)",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "5,581 km",
+   "borderCountries": "Belarus 1,111 km; Hungary 128 km; Moldova 1,202 km; Poland 498 km; Romania 601 km; Russia 1,944 km, Slovakia 97 km"
+  }
+ ],
+ "BY": [
+  {
+   "fips": "bo",
+   "shortName": "Belarus",
+   "longName": "Republic of Belarus",
+   "localShortName": "Byelarus' (Belarusian)/ Belarus' (Russian)",
+   "abbreviation": null,
+   "former": "Belorussian (Byelorussian) Soviet Socialist Republic",
+   "capital": "Minsk",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "3,599 km",
+   "borderCountries": "Latvia 161 km; Lithuania 640 km; Poland 375 km; Russia 1,312 km; Ukraine 1,111 km"
+  }
+ ],
+ "RU": [
+  {
+   "fips": "rs",
+   "shortName": "Russia",
+   "longName": "Russian Federation",
+   "localShortName": "Rossiya",
+   "abbreviation": null,
+   "former": "Russian Empire, Russian Soviet Federative Socialist Republic",
+   "capital": "Moscow",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "22,407 km",
+   "borderCountries": "Azerbaijan 338 km; Belarus 1,312 km; China (southeast) 4,133 km and China (south) 46 km; Estonia 324 km; Finland 1,309 km; Georgia 894 km; Kazakhstan 7,644 km; North Korea 18 km; Latvia 332 km; Lithuania (Kaliningrad Oblast) 261 km; Mongolia 3,452 km; Norway 191 km; Poland (Kaliningrad Oblast) 209 km; Ukraine 1,944 km"
+  }
+ ],
+ "SI": [
+  {
+   "fips": "si",
+   "shortName": "Slovenia",
+   "longName": "Republic of Slovenia",
+   "localShortName": "Slovenija",
+   "abbreviation": null,
+   "former": "People's Republic of Slovenia, Socialist Republic of Slovenia",
+   "capital": "Ljubljana",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "1,211 km",
+   "borderCountries": "Austria 299 km; Croatia 600 km; Hungary 94 km; Italy 218 km"
+  }
+ ],
+ "HR": [
+  {
+   "fips": "hr",
+   "shortName": "Croatia",
+   "longName": "Republic of Croatia",
+   "localShortName": "Hrvatska",
+   "abbreviation": null,
+   "former": "People's Republic of Croatia, Socialist Republic of Croatia",
+   "capital": "Zagreb",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "2,237 km",
+   "borderCountries": "Bosnia and Herzegovina 956 km; Hungary 348 km; Montenegro 19 km; Serbia 314 km; Slovenia 600 km"
+  }
+ ],
+ "BA": [
+  {
+   "fips": "bk",
+   "shortName": "Bosnia and Herzegovina",
+   "longName": "none",
+   "localShortName": "Bosna i Hercegovina",
+   "abbreviation": "BiH",
+   "former": "People's Republic of Bosnia and Herzegovina, Socialist Republic of Bosnia and Herzegovina",
+   "capital": "Sarajevo",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "1,543 km",
+   "borderCountries": "Croatia 956 km; Montenegro 242 km; Serbia 345 km"
+  }
+ ],
+ "RS": [
+  {
+   "fips": "ri",
+   "shortName": "Serbia",
+   "longName": "Republic of Serbia",
+   "localShortName": "Srbija",
+   "abbreviation": null,
+   "former": "People's Republic of Serbia, Socialist Republic of Serbia",
+   "capital": "Belgrade (Beograd)",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "2,322 km",
+   "borderCountries": "Bosnia and Herzegovina 345 km; Bulgaria 344 km; Croatia 314 km; Hungary 164 km; Kosovo 366 km; North Macedonia 101 km; Montenegro 157 km; Romania 531 km"
+  }
+ ],
+ "ME": [
+  {
+   "fips": "mj",
+   "shortName": "Montenegro",
+   "longName": "none",
+   "localShortName": "Crna Gora",
+   "abbreviation": null,
+   "former": "People's Republic of Montenegro, Socialist Republic of Montenegro, Republic of Montenegro",
+   "capital": "Podgorica",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "680 km",
+   "borderCountries": "Albania 186 km; Bosnia and Herzegovina 242 km; Croatia 19 km; Kosovo 76 km; Serbia 157 km"
+  }
+ ],
+ "XK": [
+  {
+   "fips": "kv",
+   "shortName": "Kosovo",
+   "longName": "Republic of Kosovo",
+   "localShortName": "Kosove (Albanian)/ Kosovo (Serbian)",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Pristina (Prishtine, Prishtina)",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "714 km",
+   "borderCountries": "Albania 112 km; North Macedonia 160 km; Montenegro 76 km; Serbia 366 km"
+  }
+ ],
+ "MK": [
+  {
+   "fips": "mk",
+   "shortName": "North Macedonia",
+   "longName": "Republic of North Macedonia",
+   "localShortName": "Severna Makedonija",
+   "abbreviation": null,
+   "former": "Democratic Federal Macedonia, People's Republic of Macedonia, Socialist Republic of Macedonia, Republic of Macedonia",
+   "capital": "Skopje",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "838 km",
+   "borderCountries": "Albania 181 km; Bulgaria 162 km; Greece 234 km; Kosovo 160 km; Serbia 101 km"
+  }
+ ],
+ "AL": [
+  {
+   "fips": "al",
+   "shortName": "Albania",
+   "longName": "Republic of Albania",
+   "localShortName": "Shqiperia",
+   "abbreviation": null,
+   "former": "People's Socialist Republic of Albania",
+   "capital": "Tirana (Tirane)",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "691 km",
+   "borderCountries": "Greece 212 km; Kosovo 112 km; North Macedonia 181 km; Montenegro 186 km"
+  }
+ ],
+ "BG": [
+  {
+   "fips": "bu",
+   "shortName": "Bulgaria",
+   "longName": "Republic of Bulgaria",
+   "localShortName": "Bulgaria",
+   "abbreviation": null,
+   "former": "Kingdom of Bulgaria, People's Republic of Bulgaria",
+   "capital": "Sofia",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "1,806 km",
+   "borderCountries": "Greece 472 km; Macedonia 162 km; Romania 605 km; Serbia 344 km; Turkey 223 km"
+  }
+ ],
+ "TR": [
+  {
+   "fips": "tu",
+   "shortName": "Turkey",
+   "longName": "Republic of Turkey",
+   "localShortName": "Turkey",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Ankara",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "2,816 km",
+   "borderCountries": "Armenia 311 km; Azerbaijan 17 km; Bulgaria 223 km; Georgia 273 km; Greece 192 km; Iran 534 km; Iraq 367 km; Syria 899 km"
+  }
+ ],
+ "SY": [
+  {
+   "fips": "sy",
+   "shortName": "Syria",
+   "longName": "Syrian Arab Republic",
+   "localShortName": "Suriyah",
+   "abbreviation": null,
+   "former": "United Arab Republic (with Egypt)",
+   "capital": "Damascus",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "2,363 km",
+   "borderCountries": "Iraq 599 km; Israel 83 km; Jordan 379 km; Lebanon 403 km; Turkey 899 km"
+  }
+ ],
+ "LB": [
+  {
+   "fips": "le",
+   "shortName": "Lebanon",
+   "longName": "Lebanese Republic",
+   "localShortName": "Lubnan",
+   "abbreviation": null,
+   "former": "Greater Lebanon",
+   "capital": "Beirut",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "484 km",
+   "borderCountries": "Israel 81 km; Syria 403 km"
+  }
+ ],
+ "IL": [
+  {
+   "fips": "is",
+   "shortName": "Israel",
+   "longName": "State of Israel",
+   "localShortName": "Yisra'el",
+   "abbreviation": null,
+   "former": "Mandatory Palestine",
+   "capital": "Jerusalem",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "1,068 km",
+   "borderCountries": "Egypt 208 km; Gaza Strip 59 km; Jordan 327 km (20 km are within the Dead Sea); Lebanon 81 km; Syria 83 km; West Bank 330 km"
+  }
+ ],
+ "PS": [
+  {
+   "fips": "we",
+   "shortName": "West Bank",
+   "longName": "none",
+   "localShortName": null,
+   "abbreviation": null,
+   "former": null,
+   "capital": null,
+   "dependencyStatus": null,
+   "landBoundariesTotal": "478 km",
+   "borderCountries": "Israel 330 km; Jordan 148 km"
+  },
+  {
+   "fips": "gz",
+   "shortName": "Gaza, Gaza Strip",
+   "longName": "none",
+   "localShortName": "Qita' Ghazzah",
+   "abbreviation": null,
+   "former": null,
+   "capital": null,
+   "dependencyStatus": null,
+   "landBoundariesTotal": "72 km",
+   "borderCountries": "Egypt 13 km; Israel 59 km"
+  }
+ ],
+ "JO": [
+  {
+   "fips": "jo",
+   "shortName": "Jordan",
+   "longName": "Hashemite Kingdom of Jordan",
+   "localShortName": "Al Urdun",
+   "abbreviation": null,
+   "former": "Transjordan",
+   "capital": "Amman",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "1,744 km",
+   "borderCountries": "Iraq 179 km; Israel 307 km; Saudi Arabia 731 km; Syria 379 km; West Bank 148 km"
+  }
+ ],
+ "IQ": [
+  {
+   "fips": "iz",
+   "shortName": "Iraq",
+   "longName": "Republic of Iraq",
+   "localShortName": "Al Iraq/Eraq",
+   "abbreviation": null,
+   "former": "Mesopotamia, Mandatory Iraq, Hashemite Kingdom of Iraq",
+   "capital": "Baghdad",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "3,809 km",
+   "borderCountries": "Iran 1,599 km; Jordan 179 km; Kuwait 254 km; Saudi Arabia 811 km; Syria 599 km; Turkey 367 km"
+  }
+ ],
+ "IR": [
+  {
+   "fips": "ir",
+   "shortName": "Iran",
+   "longName": "Islamic Republic of Iran",
+   "localShortName": "Iran",
+   "abbreviation": null,
+   "former": "Persia",
+   "capital": "Tehran",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "5,894 km",
+   "borderCountries": "Afghanistan 921 km; Armenia 44 km; Azerbaijan 689 km; Iraq 1,599 km; Pakistan 959 km; Turkey 534 km; Turkmenistan 1,148 km"
+  }
+ ],
+ "SA": [
+  {
+   "fips": "sa",
+   "shortName": "Saudi Arabia",
+   "longName": "Kingdom of Saudi Arabia",
+   "localShortName": "Al Arabiyah as Suudiyah",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Riyadh",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "4,272 km",
+   "borderCountries": "Iraq 811 km; Jordan 731 km; Kuwait 221 km; Oman 658 km; Qatar 87 km; UAE 457 km; Yemen 1,307 km"
+  }
+ ],
+ "KW": [
+  {
+   "fips": "ku",
+   "shortName": "Kuwait",
+   "longName": "State of Kuwait",
+   "localShortName": "Al Kuwayt",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Kuwait City",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "475 km",
+   "borderCountries": "Iraq 254 km; Saudi Arabia 221 km"
+  }
+ ],
+ "BH": [
+  {
+   "fips": "ba",
+   "shortName": "Bahrain",
+   "longName": "Kingdom of Bahrain",
+   "localShortName": "Al Bahrayn",
+   "abbreviation": null,
+   "former": "Dilmun, Tylos, Awal, Mishmahig, Bahrayn, State of Bahrain",
+   "capital": "Manama",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "QA": [
+  {
+   "fips": "qa",
+   "shortName": "Qatar",
+   "longName": "State of Qatar",
+   "localShortName": "Qatar",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Doha",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "87 km",
+   "borderCountries": "Saudi Arabia 87 km"
+  }
+ ],
+ "AE": [
+  {
+   "fips": "ae",
+   "shortName": "none",
+   "longName": "United Arab Emirates",
+   "localShortName": "none",
+   "abbreviation": "UAE",
+   "former": "Trucial Oman, Trucial States",
+   "capital": "Abu Dhabi",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "1,066 km",
+   "borderCountries": "Oman 609 km; Saudi Arabia 457 km"
+  }
+ ],
+ "OM": [
+  {
+   "fips": "mu",
+   "shortName": "Oman",
+   "longName": "Sultanate of Oman",
+   "localShortName": "Uman",
+   "abbreviation": null,
+   "former": "Sultanate of Muscat and Oman",
+   "capital": "Muscat",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "1,561 km",
+   "borderCountries": "Saudi Arabia 658 km; UAE 609 km; Yemen 294 km"
+  }
+ ],
+ "YE": [
+  {
+   "fips": "ym",
+   "shortName": "Yemen",
+   "longName": "Republic of Yemen",
+   "localShortName": "Al Yaman",
+   "abbreviation": null,
+   "former": "Yemen Arab Republic [Yemen (Sanaa) or North Yemen] and People's Democratic Republic of Yemen [Yemen (Aden) or South Yemen]",
+   "capital": "Sanaa",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "1,601 km",
+   "borderCountries": "Oman 294 km; Saudi Arabia 1,307 km"
+  }
+ ],
+ "GE": [
+  {
+   "fips": "gg",
+   "shortName": "Georgia",
+   "longName": "none",
+   "localShortName": "Sak'art'velo",
+   "abbreviation": null,
+   "former": "Georgian Soviet Socialist Republic",
+   "capital": "Tbilisi",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "1,814 km",
+   "borderCountries": "Armenia 219 km; Azerbaijan 428 km; Russia 894 km; Turkey 273 km"
+  }
+ ],
+ "AM": [
+  {
+   "fips": "am",
+   "shortName": "Armenia",
+   "longName": "Republic of Armenia",
+   "localShortName": "Hayastan",
+   "abbreviation": null,
+   "former": "Armenian Soviet Socialist Republic, Armenian Republic",
+   "capital": "Yerevan",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "1,570 km",
+   "borderCountries": "Azerbaijan 996 km; Georgia 219 km; Iran 44 km; Turkey 311 km"
+  }
+ ],
+ "AZ": [
+  {
+   "fips": "aj",
+   "shortName": "Azerbaijan",
+   "longName": "Republic of Azerbaijan",
+   "localShortName": "Azarbaycan",
+   "abbreviation": null,
+   "former": "Azerbaijan Soviet Socialist Republic",
+   "capital": "Baku (Baki, Baky)",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "2,468 km",
+   "borderCountries": "Armenia 996 km; Georgia 428 km; Iran 689 km; Russia 338 km; Turkey 17 km"
+  }
+ ],
+ "KZ": [
+  {
+   "fips": "kz",
+   "shortName": "Kazakhstan",
+   "longName": "Republic of Kazakhstan",
+   "localShortName": "Qazaqstan",
+   "abbreviation": null,
+   "former": "Kazakh Soviet Socialist Republic",
+   "capital": "Astana",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "13,364 km",
+   "borderCountries": "China 1,765 km; Kyrgyzstan 1,212 km; Russia 7,644 km; Turkmenistan 413 km; Uzbekistan 2,330 km"
+  }
+ ],
+ "UZ": [
+  {
+   "fips": "uz",
+   "shortName": "Uzbekistan",
+   "longName": "Republic of Uzbekistan",
+   "localShortName": "O'zbekiston",
+   "abbreviation": null,
+   "former": "Uzbek Soviet Socialist Republic",
+   "capital": "Tashkent (Toshkent)",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "6,893 km",
+   "borderCountries": "Afghanistan 144 km; Kazakhstan 2,330 km; Kyrgyzstan 1,314 km; Tajikistan 1,312 km; Turkmenistan 1,793 km"
+  }
+ ],
+ "TM": [
+  {
+   "fips": "tx",
+   "shortName": "Turkmenistan",
+   "longName": "none",
+   "localShortName": "Turkmenistan",
+   "abbreviation": null,
+   "former": "Turkmen Soviet Socialist Republic",
+   "capital": "Ashgabat (Ashkhabad)",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "4,158 km",
+   "borderCountries": "Afghanistan 804 km; Iran 1,148 km; Kazakhstan 413 km; Uzbekistan 1,793 km"
+  }
+ ],
+ "KG": [
+  {
+   "fips": "kg",
+   "shortName": "Kyrgyzstan",
+   "longName": "Kyrgyz Republic",
+   "localShortName": "Kyrgyzstan",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Bishkek",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "4,573 km",
+   "borderCountries": "China 1,063 km; Kazakhstan 1,212 km; Tajikistan 984 km; Uzbekistan 1,314 km"
+  }
+ ],
+ "TJ": [
+  {
+   "fips": "ti",
+   "shortName": "Tajikistan",
+   "longName": "Republic of Tajikistan",
+   "localShortName": "Tojikiston",
+   "abbreviation": null,
+   "former": "Tajik Soviet Socialist Republic",
+   "capital": "Dushanbe",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "4,130 km",
+   "borderCountries": "Afghanistan 1,357 km; China 477 km; Kyrgyzstan 984 km; Uzbekistan 1,312 km"
+  }
+ ],
+ "AF": [
+  {
+   "fips": "af",
+   "shortName": "Afghanistan",
+   "longName": "Islamic Republic of Afghanistan (prior to 15 August 2021); current country name disputed",
+   "localShortName": "Afghanistan",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Kabul",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "5,987 km",
+   "borderCountries": "China 91 km; Iran 921 km; Pakistan 2,670 km; Tajikistan 1,357 km; Turkmenistan 804 km; Uzbekistan 144 km"
+  }
+ ],
+ "PK": [
+  {
+   "fips": "pk",
+   "shortName": "Pakistan",
+   "longName": "Islamic Republic of Pakistan",
+   "localShortName": "Pakistan",
+   "abbreviation": null,
+   "former": "West Pakistan",
+   "capital": "Islamabad",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "7,257 km",
+   "borderCountries": "Afghanistan 2,670 km; China 438 km; India 3,190 km; Iran 959 km"
+  }
+ ],
+ "IN": [
+  {
+   "fips": "in",
+   "shortName": "India",
+   "longName": "Republic of India",
+   "localShortName": "India (English)/ Bharat (Hindi)",
+   "abbreviation": null,
+   "former": null,
+   "capital": "New Delhi",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "13,888 km",
+   "borderCountries": "Bangladesh 4,142 km; Bhutan 659 km; Burma 1,468 km; China 2,659 km; Nepal 1,770 km; Pakistan 3,190 km"
+  }
+ ],
+ "NP": [
+  {
+   "fips": "np",
+   "shortName": "Nepal",
+   "longName": "none",
+   "localShortName": "Nepal",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Kathmandu",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "3,159 km",
+   "borderCountries": "China 1,389 km; India 1,770 km"
+  }
+ ],
+ "BT": [
+  {
+   "fips": "bt",
+   "shortName": "Bhutan",
+   "longName": "Kingdom of Bhutan",
+   "localShortName": "Druk Yul",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Thimphu",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "1,136 km",
+   "borderCountries": "China 477 km; India 659 km"
+  }
+ ],
+ "BD": [
+  {
+   "fips": "bg",
+   "shortName": "Bangladesh",
+   "longName": "People's Republic of Bangladesh",
+   "localShortName": "Bangladesh",
+   "abbreviation": null,
+   "former": "East Bengal, East Pakistan",
+   "capital": "Dhaka",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "4,413 km",
+   "borderCountries": "Burma 271 km; India 4,142 km"
+  }
+ ],
+ "LK": [
+  {
+   "fips": "ce",
+   "shortName": "Sri Lanka",
+   "longName": "Democratic Socialist Republic of Sri Lanka",
+   "localShortName": "Shri Lanka (Sinhala)/ Ilankai (Tamil)",
+   "abbreviation": null,
+   "former": "Serendib, Ceylon",
+   "capital": "Colombo (commercial capital); Sri Jayewardenepura Kotte (legislative capital)",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "MV": [
+  {
+   "fips": "mv",
+   "shortName": "Maldives",
+   "longName": "Republic of Maldives",
+   "localShortName": "Dhivehi Raajje",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Mal&eacute;",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "CN": [
+  {
+   "fips": "ch",
+   "shortName": "China",
+   "longName": "People's Republic of China",
+   "localShortName": "Zhongguo",
+   "abbreviation": "PRC",
+   "former": null,
+   "capital": "Beijing",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "22,457 km",
+   "borderCountries": "Afghanistan 91 km; Bhutan 477 km; Burma 2,129 km; India 2,659 km; Kazakhstan 1,765 km; North Korea 1,352 km; Kyrgyzstan 1,063 km; Laos 475 km; Mongolia 4,630 km; Nepal 1,389 km; Pakistan 438 km; Russia (northeast) 4,133 km and Russia (northwest) 46 km; Tajikistan 477 km; Vietnam 1,297 km"
+  }
+ ],
+ "MN": [
+  {
+   "fips": "mg",
+   "shortName": "Mongolia",
+   "longName": "none",
+   "localShortName": "Mongol Uls",
+   "abbreviation": null,
+   "former": "Outer Mongolia, Mongolian People's Republic",
+   "capital": "Ulaanbaatar",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "8,082 km",
+   "borderCountries": "China 4,630 km; Russia 3,452 km"
+  }
+ ],
+ "KP": [
+  {
+   "fips": "kn",
+   "shortName": "North Korea",
+   "longName": "Democratic People's Republic of Korea",
+   "localShortName": "Choson",
+   "abbreviation": "DPRK",
+   "former": null,
+   "capital": "Pyongyang",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "1,607 km",
+   "borderCountries": "China 1,352 km; South Korea 237 km; Russia 18 km"
+  }
+ ],
+ "KR": [
+  {
+   "fips": "ks",
+   "shortName": "South Korea",
+   "longName": "Republic of Korea",
+   "localShortName": "Han'guk",
+   "abbreviation": "ROK",
+   "former": null,
+   "capital": "Seoul",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "237 km",
+   "borderCountries": "North Korea 237 km"
+  }
+ ],
+ "JP": [
+  {
+   "fips": "ja",
+   "shortName": "Japan",
+   "longName": "none",
+   "localShortName": "Nihon/Nippon",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Tokyo",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "TW": [
+  {
+   "fips": "tw",
+   "shortName": "Taiwan",
+   "longName": "none",
+   "localShortName": "Taiwan",
+   "abbreviation": null,
+   "former": "Formosa",
+   "capital": "Taipei",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "HK": [
+  {
+   "fips": "hk",
+   "shortName": "Hong Kong",
+   "longName": "Hong Kong Special Administrative Region",
+   "localShortName": "Heung Kong (Eitel/Dyer-Ball)",
+   "abbreviation": "HK",
+   "former": null,
+   "capital": null,
+   "dependencyStatus": "special administrative region of the People's Republic of China",
+   "landBoundariesTotal": "33 km",
+   "borderCountries": null
+  }
+ ],
+ "MO": [
+  {
+   "fips": "mc",
+   "shortName": "Macau",
+   "longName": "Macau Special Administrative Region",
+   "localShortName": null,
+   "abbreviation": null,
+   "former": null,
+   "capital": null,
+   "dependencyStatus": "special administrative region of the People's Republic of China",
+   "landBoundariesTotal": "3 km",
+   "borderCountries": null
+  }
+ ],
+ "MM": [
+  {
+   "fips": "bm",
+   "shortName": "Burma",
+   "longName": "Union of Burma",
+   "localShortName": "Myanma Naingngandaw",
+   "abbreviation": null,
+   "former": "Socialist Republic of the Union of Burma, Union of Myanmar",
+   "capital": "Rangoon (aka Yangon, continues to be recognized as the primary Burmese capital by the US Government); Nay Pyi Taw is the administrative capital",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "6,522 km",
+   "borderCountries": "Bangladesh 271 km; China 2,129 km; India 1,468 km; Laos 238 km; Thailand 2,416 km"
+  }
+ ],
+ "TH": [
+  {
+   "fips": "th",
+   "shortName": "Thailand",
+   "longName": "Kingdom of Thailand",
+   "localShortName": "Prathet Thai",
+   "abbreviation": null,
+   "former": "Siam",
+   "capital": "Bangkok",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "5,673 km",
+   "borderCountries": "Burma 2,416 km; Cambodia 817 km; Laos 1,845 km; Malaysia 595 km"
+  }
+ ],
+ "LA": [
+  {
+   "fips": "la",
+   "shortName": "Laos",
+   "longName": "Lao People's Democratic Republic",
+   "localShortName": "Mueang Lao (unofficial)",
+   "abbreviation": "Lao PDR",
+   "former": null,
+   "capital": "Vientiane (Viangchan)",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "5,274 km",
+   "borderCountries": "Burma 238 km; Cambodia 555 km; China 475 km; Thailand 1,845 km; Vietnam 2,161 km"
+  }
+ ],
+ "KH": [
+  {
+   "fips": "cb",
+   "shortName": "Cambodia",
+   "longName": "Kingdom of Cambodia",
+   "localShortName": "Kampuchea",
+   "abbreviation": null,
+   "former": "Khmer Republic, Democratic Kampuchea, People's Republic of Kampuchea, State of Cambodia",
+   "capital": "Phnom Penh",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "2,530 km",
+   "borderCountries": "Laos 555 km; Thailand 817 km; Vietnam 1158 km"
+  }
+ ],
+ "VN": [
+  {
+   "fips": "vm",
+   "shortName": "Vietnam",
+   "longName": "Socialist Republic of Vietnam",
+   "localShortName": "Viet Nam",
+   "abbreviation": "SRV",
+   "former": "Democratic Republic of Vietnam (North Vietnam), Republic of Vietnam (South Vietnam)",
+   "capital": "Hanoi (Ha Noi)",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "4,616 km",
+   "borderCountries": "Cambodia 1,158 km; China 1,297 km; Laos 2,161 km"
+  }
+ ],
+ "MY": [
+  {
+   "fips": "my",
+   "shortName": "Malaysia",
+   "longName": "none",
+   "localShortName": "Malaysia",
+   "abbreviation": null,
+   "former": "British Malaya, Malayan Union, Federation of Malaya",
+   "capital": "Kuala Lumpur",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "2,742 km",
+   "borderCountries": "Brunei 266 km; Indonesia 1,881 km; Thailand 595 km"
+  }
+ ],
+ "SG": [
+  {
+   "fips": "sn",
+   "shortName": "Singapore",
+   "longName": "Republic of Singapore",
+   "localShortName": "Singapore",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Singapore",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "BN": [
+  {
+   "fips": "bx",
+   "shortName": "Brunei",
+   "longName": "Brunei Darussalam",
+   "localShortName": "Brunei",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Bandar Seri Begawan",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "266 km",
+   "borderCountries": "Malaysia 266 km"
+  }
+ ],
+ "ID": [
+  {
+   "fips": "id",
+   "shortName": "Indonesia",
+   "longName": "Republic of Indonesia",
+   "localShortName": "Indonesia",
+   "abbreviation": null,
+   "former": "Netherlands East Indies (Dutch East Indies), Netherlands New Guinea",
+   "capital": "Jakarta",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "2,958 km",
+   "borderCountries": "Malaysia 1,881 km; Papua New Guinea 824 km; Timor-Leste 253 km"
+  }
+ ],
+ "PH": [
+  {
+   "fips": "rp",
+   "shortName": "Philippines",
+   "longName": "Republic of the Philippines",
+   "localShortName": "Pilipinas",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Manila",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "TL": [
+  {
+   "fips": "tt",
+   "shortName": "Timor-Leste",
+   "longName": "Democratic Republic of Timor-Leste",
+   "localShortName": "Timor Lorosa'e (Tetum)/ Timor-Leste (Portuguese)",
+   "abbreviation": null,
+   "former": "East Timor, Portuguese Timor",
+   "capital": "Dili",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "253 km",
+   "borderCountries": "Indonesia 253 km"
+  }
+ ],
+ "CX": [
+  {
+   "fips": "kt",
+   "shortName": "Christmas Island",
+   "longName": "Territory of Christmas Island",
+   "localShortName": null,
+   "abbreviation": null,
+   "former": null,
+   "capital": "The Settlement (Flying Fish Cove)",
+   "dependencyStatus": "non-self-governing territory of Australia; administered from Canberra by the Department of Infrastructure, Transport, Cities &amp; Regional Development",
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "CC": [
+  {
+   "fips": "ck",
+   "shortName": "Cocos (Keeling) Islands",
+   "longName": "Territory of Cocos (Keeling) Islands",
+   "localShortName": null,
+   "abbreviation": null,
+   "former": null,
+   "capital": "West Island",
+   "dependencyStatus": "non-self-governing territory of Australia; administered from Canberra by the Department of Infrastructure, Transport, Cities &amp; Regional Development",
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "MA": [
+  {
+   "fips": "mo",
+   "shortName": "Morocco",
+   "longName": "Kingdom of Morocco",
+   "localShortName": "Al Maghrib",
+   "abbreviation": null,
+   "former": "French Protectorate in Morocco, Spanish Protectorate in Morocco, Ifni, Spanish Sahara, Western Sahara",
+   "capital": "Rabat",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "3,523.5 km",
+   "borderCountries": "Algeria 1,941 km; Mauritania 1,564 km; Spain (Ceuta) 8 km and Spain (Melilla) 10.5 km"
+  }
+ ],
+ "DZ": [
+  {
+   "fips": "ag",
+   "shortName": "Algeria",
+   "longName": "People's Democratic Republic of Algeria",
+   "localShortName": "Al Jaza'ir",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Algiers",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "6,734 km",
+   "borderCountries": "Libya 989 km; Mali 1,359 km; Mauritania 460 km; Morocco 1,941 km; Niger 951 km; Tunisia 1,034 km"
+  }
+ ],
+ "TN": [
+  {
+   "fips": "ts",
+   "shortName": "Tunisia",
+   "longName": "Republic of Tunisia",
+   "localShortName": "Tunis",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Tunis",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "1,495 km",
+   "borderCountries": "Algeria 1,034 km; Libya 461 km"
+  }
+ ],
+ "LY": [
+  {
+   "fips": "ly",
+   "shortName": "Libya",
+   "longName": "State of Libya",
+   "localShortName": "Libiya",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Tripoli (Tarabulus)",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "4,339 km",
+   "borderCountries": "Algeria 989 km; Chad 1,050 km; Egypt 1,115 km; Niger 342 km; Sudan 382 km; Tunisia 461 km"
+  }
+ ],
+ "EG": [
+  {
+   "fips": "eg",
+   "shortName": "Egypt",
+   "longName": "Arab Republic of Egypt",
+   "localShortName": "Misr",
+   "abbreviation": null,
+   "former": "United Arab Republic (short-lived unification with Syria)",
+   "capital": "Cairo",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "2,612 km",
+   "borderCountries": "Gaza Strip 13 km; Israel 208 km; Libya 1,115 km; Sudan 1,276 km"
+  }
+ ],
+ "SD": [
+  {
+   "fips": "su",
+   "shortName": "Sudan",
+   "longName": "Republic of the Sudan",
+   "localShortName": "As-Sudan",
+   "abbreviation": null,
+   "former": "Anglo-Egyptian Sudan, Democratic Republic of the Sudan",
+   "capital": "Khartoum",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "6,819 km",
+   "borderCountries": "Central African Republic 174 km; Chad 1,403 km; Egypt 1,276 km; Eritrea 682 km; Ethiopia 744 km; Libya 382 km; South Sudan 2,158 km"
+  }
+ ],
+ "EH": [
+  {
+   "fips": "wi",
+   "shortName": "Western Sahara",
+   "longName": "none",
+   "localShortName": null,
+   "abbreviation": null,
+   "former": "Rio de Oro, Saguia el Hamra, Spanish Sahara",
+   "capital": null,
+   "dependencyStatus": null,
+   "landBoundariesTotal": "2,049 km",
+   "borderCountries": "Algeria 41 km, Mauritania 1564 km, Morocco 444 km"
+  }
+ ],
+ "MR": [
+  {
+   "fips": "mr",
+   "shortName": "Mauritania",
+   "longName": "Islamic Republic of Mauritania",
+   "localShortName": "Muritaniyah",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Nouakchott",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "5,002 km",
+   "borderCountries": "Algeria 460 km; Mali 2,236 km; Morocco 1,564 km; Senegal 742 km"
+  }
+ ],
+ "SN": [
+  {
+   "fips": "sg",
+   "shortName": "Senegal",
+   "longName": "Republic of Senegal",
+   "localShortName": "S&eacute;n&eacute;gal",
+   "abbreviation": null,
+   "former": "Senegambia (along with The Gambia), Mali Federation",
+   "capital": "Dakar",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "2,684 km",
+   "borderCountries": "The Gambia 749 km; Guinea 363 km; Guinea-Bissau 341 km; Mali 489 km; Mauritania 742 km"
+  }
+ ],
+ "GM": [
+  {
+   "fips": "ga",
+   "shortName": "The Gambia",
+   "longName": "Republic of The Gambia",
+   "localShortName": null,
+   "abbreviation": null,
+   "former": null,
+   "capital": "Banjul",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "749 km",
+   "borderCountries": "Senegal 749 km"
+  }
+ ],
+ "GW": [
+  {
+   "fips": "pu",
+   "shortName": "Guinea-Bissau",
+   "longName": "Republic of Guinea-Bissau",
+   "localShortName": "Guine-Bissau",
+   "abbreviation": null,
+   "former": "Portuguese Guinea",
+   "capital": "Bissau",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "762 km",
+   "borderCountries": "Guinea 421 km; Senegal 341 km"
+  }
+ ],
+ "GN": [
+  {
+   "fips": "gv",
+   "shortName": "Guinea",
+   "longName": "Republic of Guinea",
+   "localShortName": "Guin&eacute;e",
+   "abbreviation": null,
+   "former": "French Guinea",
+   "capital": "Conakry",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "4,046 km",
+   "borderCountries": "Cote d'Ivoire 816 km; Guinea-Bissau 421 km; Liberia 590 km; Mali 1062 km; Senegal 363 km; Sierra Leone 794 km"
+  }
+ ],
+ "SL": [
+  {
+   "fips": "sl",
+   "shortName": "Sierra Leone",
+   "longName": "Republic of Sierra Leone",
+   "localShortName": "Sierra Leone",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Freetown",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "1,093 km",
+   "borderCountries": "Guinea 794 km; Liberia 299 km"
+  }
+ ],
+ "LR": [
+  {
+   "fips": "li",
+   "shortName": "Liberia",
+   "longName": "Republic of Liberia",
+   "localShortName": null,
+   "abbreviation": null,
+   "former": null,
+   "capital": "Monrovia",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "1,667 km",
+   "borderCountries": "Guinea 590 km; Cote d'Ivoire 778 km; Sierra Leone 299 km"
+  }
+ ],
+ "CI": [
+  {
+   "fips": "iv",
+   "shortName": "C&ocirc;te d'Ivoire",
+   "longName": "Republic of C&ocirc;te d'Ivoire",
+   "localShortName": "Cote d'Ivoire",
+   "abbreviation": null,
+   "former": "Ivory Coast",
+   "capital": "Yamoussoukro (legislative capital), Abidjan (administrative and economic capital); note - the US Embassy is in Abidjan",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "3,458 km",
+   "borderCountries": "Burkina Faso 545 km; Ghana 720 km; Guinea 816 km; Liberia 778 km; Mali 599 km"
+  }
+ ],
+ "ML": [
+  {
+   "fips": "ml",
+   "shortName": "Mali",
+   "longName": "Republic of Mali",
+   "localShortName": "Mali",
+   "abbreviation": null,
+   "former": "French Sudan, Sudanese Republic, Mali Federation",
+   "capital": "Bamako",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "7,908 km",
+   "borderCountries": "Algeria 1,359 km; Burkina Faso 1,325 km; Cote d'Ivoire 599 km; Guinea 1,062 km; Mauritania 2,236 km; Niger 838 km, Senegal 489 km"
+  }
+ ],
+ "BF": [
+  {
+   "fips": "uv",
+   "shortName": "Burkina Faso",
+   "longName": "none",
+   "localShortName": "Burkina Faso",
+   "abbreviation": null,
+   "former": "Upper Volta, Republic of Upper Volta",
+   "capital": "Ouagadougou",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "3,611 km",
+   "borderCountries": "Benin 386 km; Cote d'Ivoire 545 km; Ghana 602 km; Mali 1325 km; Niger 622 km; Togo 131 km"
+  }
+ ],
+ "GH": [
+  {
+   "fips": "gh",
+   "shortName": "Ghana",
+   "longName": "Republic of Ghana",
+   "localShortName": null,
+   "abbreviation": null,
+   "former": "Gold Coast",
+   "capital": "Accra",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "2,420 km",
+   "borderCountries": "Burkina Faso 602 km; Cote d'Ivoire 720 km; Togo 1098 km"
+  }
+ ],
+ "TG": [
+  {
+   "fips": "to",
+   "shortName": "Togo",
+   "longName": "Togolese Republic",
+   "localShortName": "none",
+   "abbreviation": null,
+   "former": "French Togoland",
+   "capital": "Lome",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "1,880 km",
+   "borderCountries": "Benin 651 km; Burkina Faso 131 km; Ghana 1,098 km"
+  }
+ ],
+ "BJ": [
+  {
+   "fips": "bn",
+   "shortName": "Benin",
+   "longName": "Republic of Benin",
+   "localShortName": "Benin",
+   "abbreviation": null,
+   "former": "Dahomey, People's Republic of Benin",
+   "capital": "Porto-Novo (constitutional capital); Cotonou (seat of government)",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "2,123 km",
+   "borderCountries": "Burkina Faso 386 km; Niger 277 km; Nigeria 809 km; Togo 651 km"
+  }
+ ],
+ "NE": [
+  {
+   "fips": "ng",
+   "shortName": "Niger",
+   "longName": "Republic of Niger",
+   "localShortName": "Niger",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Niamey",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "5,834 km",
+   "borderCountries": "Algeria 951 km; Benin 277 km; Burkina Faso 622 km; Chad 1,196 km; Libya 342 km; Mali 838 km; Nigeria 1,608 km"
+  }
+ ],
+ "NG": [
+  {
+   "fips": "ni",
+   "shortName": "Nigeria",
+   "longName": "Federal Republic of Nigeria",
+   "localShortName": null,
+   "abbreviation": null,
+   "former": null,
+   "capital": "Abuja",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "4,477 km",
+   "borderCountries": "Benin 809 km; Cameroon 1,975 km; Chad 85 km; Niger 1,608 km"
+  }
+ ],
+ "CV": [
+  {
+   "fips": "cv",
+   "shortName": "Cabo Verde",
+   "longName": "Republic of Cabo Verde",
+   "localShortName": "Cabo Verde",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Praia",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "SH": [
+  {
+   "fips": "sh",
+   "shortName": "none",
+   "longName": "Saint Helena, Ascension, and Tristan da Cunha",
+   "localShortName": null,
+   "abbreviation": null,
+   "former": null,
+   "capital": "Jamestown",
+   "dependencyStatus": "overseas territory of the UK",
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "TD": [
+  {
+   "fips": "cd",
+   "shortName": "Chad",
+   "longName": "Republic of Chad",
+   "localShortName": "Tchad/Tshad",
+   "abbreviation": null,
+   "former": null,
+   "capital": "N'Djamena",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "6,406 km",
+   "borderCountries": "Cameroon 1,116 km; Central African Republic 1,556 km; Libya 1,050 km; Niger 1,196 km; Nigeria 85 km; Sudan 1,403 km"
+  }
+ ],
+ "CF": [
+  {
+   "fips": "ct",
+   "shortName": "none",
+   "longName": "Central African Republic",
+   "localShortName": "none",
+   "abbreviation": "CAR",
+   "former": "Ubangi-Shari, Central African Empire",
+   "capital": "Bangui",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "5,920 km",
+   "borderCountries": "Cameroon 901 km; Chad 1556 km; Democratic Republic of the Congo 1,747 km, Republic of the Congo 487 km; South Sudan 1055 km; Sudan 174 km"
+  }
+ ],
+ "CM": [
+  {
+   "fips": "cm",
+   "shortName": "Cameroon",
+   "longName": "Republic of Cameroon",
+   "localShortName": "Cameroun/Cameroon",
+   "abbreviation": null,
+   "former": "Kamerun, French Cameroon, British Cameroon, Federal Republic of Cameroon, United Republic of Cameroon",
+   "capital": "Yaounde",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "5,018 km",
+   "borderCountries": "Central African Republic 901 km; Chad 1,116 km; Republic of the Congo 494 km; Equatorial Guinea 183 km; Gabon 349 km; Nigeria 1975 km"
+  }
+ ],
+ "GQ": [
+  {
+   "fips": "ek",
+   "shortName": "Equatorial Guinea",
+   "longName": "Republic of Equatorial Guinea",
+   "localShortName": "Guinea Ecuatorial (Spanish)/Guin&eacute;e &eacute;quatoriale (French)",
+   "abbreviation": null,
+   "former": "Spanish Guinea",
+   "capital": "Malabo; note - Malabo is on the island of Bioko; some months of the year, the government operates out of Bata on the mainland region.",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "528 km",
+   "borderCountries": "Cameroon 183 km; Gabon 345 km"
+  }
+ ],
+ "GA": [
+  {
+   "fips": "gb",
+   "shortName": "Gabon",
+   "longName": "Gabonese Republic",
+   "localShortName": "Gabon",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Libreville",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "3,261 km",
+   "borderCountries": "Cameroon 349 km; Republic of the Congo 2,567 km; Equatorial Guinea 345 km"
+  }
+ ],
+ "CG": [
+  {
+   "fips": "cf",
+   "shortName": "Congo (Brazzaville)",
+   "longName": "Republic of the Congo",
+   "localShortName": "Congo",
+   "abbreviation": null,
+   "former": "French Congo, Middle Congo, People's Republic of the Congo, Congo/Brazzaville",
+   "capital": "Brazzaville",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "5,554 km",
+   "borderCountries": "Angola 231 km; Cameroon 494 km; Central African Republic 487 km; Democratic Republic of the Congo 1,775 km; Gabon 2,567 km"
+  }
+ ],
+ "CD": [
+  {
+   "fips": "cg",
+   "shortName": "DRC",
+   "longName": "Democratic Republic of the Congo",
+   "localShortName": "RDC",
+   "abbreviation": "DRC (or DROC)",
+   "former": "Congo Free State, Belgian Congo, Congo/Leopoldville, Congo/Kinshasa, Zaire",
+   "capital": "Kinshasa",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "11,027 km",
+   "borderCountries": "Angola 2,646 km (of which 225 km is the boundary of Angola's discontiguous Cabinda Province); Burundi 236 km; Central African Republic 1,747 km; Republic of the Congo 1,775 km; Rwanda 221 km; South Sudan 714 km; Tanzania 479 km; Uganda 877 km; Zambia 2,332 km"
+  }
+ ],
+ "ST": [
+  {
+   "fips": "tp",
+   "shortName": "Sao Tome and Principe",
+   "longName": "Democratic Republic of Sao Tome and Principe",
+   "localShortName": "Sao Tome e Principe",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Sao Tome",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "ER": [
+  {
+   "fips": "er",
+   "shortName": "Eritrea",
+   "longName": "State of Eritrea",
+   "localShortName": "Ertra",
+   "abbreviation": null,
+   "former": "Eritrea Autonomous Region in Ethiopia",
+   "capital": "Asmara",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "1,840 km",
+   "borderCountries": "Djibouti 125 km; Ethiopia 1,033 km; Sudan 682 km"
+  }
+ ],
+ "ET": [
+  {
+   "fips": "et",
+   "shortName": "Ethiopia",
+   "longName": "Federal Democratic Republic of Ethiopia",
+   "localShortName": "Ityop'iya",
+   "abbreviation": "FDRE",
+   "former": "Abyssinia, Italian East Africa",
+   "capital": "Addis Ababa",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "5,925 km",
+   "borderCountries": "Djibouti 342 km; Eritrea 1,033 km; Kenya 867 km; Somalia 1,640 km; South Sudan 1,299 km; Sudan 744 km"
+  }
+ ],
+ "DJ": [
+  {
+   "fips": "dj",
+   "shortName": "Djibouti",
+   "longName": "Republic of Djibouti",
+   "localShortName": "Djibouti (French)/ Jibuti (Arabic)",
+   "abbreviation": null,
+   "former": "French Somaliland, French Territory of the Afars and Issas",
+   "capital": "Djibouti",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "528 km",
+   "borderCountries": "Eritrea 125 km; Ethiopia 342 km; Somalia 61 km"
+  }
+ ],
+ "SO": [
+  {
+   "fips": "so",
+   "shortName": "Somalia",
+   "longName": "Federal Republic of Somalia",
+   "localShortName": "Soomaaliya (Somali)/ As Sumal (Arabic)",
+   "abbreviation": null,
+   "former": "British Somaliland, Italian Somaliland, Somali Republic, Somali Democratic Republic",
+   "capital": "Mogadishu",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "2,385 km",
+   "borderCountries": "Djibouti 61 km; Ethiopia 1,640 km; Kenya 684 km"
+  }
+ ],
+ "KE": [
+  {
+   "fips": "ke",
+   "shortName": "Kenya",
+   "longName": "Republic of Kenya",
+   "localShortName": "Kenya",
+   "abbreviation": null,
+   "former": "British East Africa",
+   "capital": "Nairobi",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "3,457 km",
+   "borderCountries": "Ethiopia 867 km; Somalia 684 km; South Sudan 317 km; Tanzania 775 km; Uganda 814 km"
+  }
+ ],
+ "UG": [
+  {
+   "fips": "ug",
+   "shortName": "Uganda",
+   "longName": "Republic of Uganda",
+   "localShortName": null,
+   "abbreviation": null,
+   "former": null,
+   "capital": "Kampala",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "2,729 km",
+   "borderCountries": "Democratic Republic of the Congo 877 km; Kenya 814 km; Rwanda 172 km; South Sudan 475 km; Tanzania 391 km"
+  }
+ ],
+ "RW": [
+  {
+   "fips": "rw",
+   "shortName": "Rwanda",
+   "longName": "Republic of Rwanda",
+   "localShortName": "Rwanda",
+   "abbreviation": null,
+   "former": "Kingdom of Rwanda, Ruanda, German East Africa",
+   "capital": "Kigali",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "930 km",
+   "borderCountries": "Burundi 315 km; Democratic Republic of the Congo 221 km; Tanzania 222 km; Uganda 172 km"
+  }
+ ],
+ "BI": [
+  {
+   "fips": "by",
+   "shortName": "Burundi",
+   "longName": "Republic of Burundi",
+   "localShortName": "Burundi",
+   "abbreviation": null,
+   "former": "Urundi, German East Africa, Ruanda-Urundi, Kingdom of Burundi",
+   "capital": "Gitega (political capital), Bujumbura (commercial capital)",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "1,140 km",
+   "borderCountries": "Democratic Republic of the Congo 236 km; Rwanda 315 km; Tanzania 589 km"
+  }
+ ],
+ "TZ": [
+  {
+   "fips": "tz",
+   "shortName": "Tanzania",
+   "longName": "United Republic of Tanzania",
+   "localShortName": "Tanzania",
+   "abbreviation": null,
+   "former": "German East Africa, Trust Territory of Tanganyika, Republic of Tanganyika, People's Republic of Zanzibar, United Republic of Tanganyika and Zanzibar",
+   "capital": "Dodoma",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "4,161 km",
+   "borderCountries": "Burundi 589 km; Democratic Republic of the Congo 479 km; Kenya 775 km; Malawi 512 km; Mozambique 840 km; Rwanda 222 km; Uganda 391 km; Zambia 353 km"
+  }
+ ],
+ "SS": [
+  {
+   "fips": "od",
+   "shortName": "South Sudan",
+   "longName": "Republic of South Sudan",
+   "localShortName": null,
+   "abbreviation": null,
+   "former": null,
+   "capital": "Juba",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "6,018 km",
+   "borderCountries": "Central African Republic 1,055 km; Democratic Republic of the Congo 714 km; Ethiopia 1,299 km; Kenya 317 km; Sudan 2,158 km; Uganda 475 km"
+  }
+ ],
+ "SC": [
+  {
+   "fips": "se",
+   "shortName": "Seychelles",
+   "longName": "Republic of Seychelles",
+   "localShortName": "Seychelles",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Victoria",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "KM": [
+  {
+   "fips": "cn",
+   "shortName": "Comoros",
+   "longName": "Union of the Comoros",
+   "localShortName": "Komori (Comorian)/Les Comores (French)/Juzur al Qamar (Arabic)",
+   "abbreviation": null,
+   "former": "Comorian State, Federal Islamic Republic of the Comoros",
+   "capital": "Moroni",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "MG": [
+  {
+   "fips": "ma",
+   "shortName": "Madagascar",
+   "longName": "Republic of Madagascar",
+   "localShortName": "Madagascar/Madagasikara",
+   "abbreviation": null,
+   "former": "Malagasy Republic",
+   "capital": "Antananarivo",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "MU": [
+  {
+   "fips": "mp",
+   "shortName": "Mauritius",
+   "longName": "Republic of Mauritius",
+   "localShortName": "Mauritius",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Port Louis",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "RE": [],
+ "YT": [],
+ "AO": [
+  {
+   "fips": "ao",
+   "shortName": "Angola",
+   "longName": "Republic of Angola",
+   "localShortName": "Angola",
+   "abbreviation": null,
+   "former": "People's Republic of Angola",
+   "capital": "Luanda",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "5,369 km",
+   "borderCountries": "Democratic Republic of the Congo 2,646 km (of which 225 km is the boundary of discontiguous Cabinda Province); Republic of the Congo 231 km; Namibia 1,427 km; Zambia 1,065 km"
+  }
+ ],
+ "ZM": [
+  {
+   "fips": "za",
+   "shortName": "Zambia",
+   "longName": "Republic of Zambia",
+   "localShortName": null,
+   "abbreviation": null,
+   "former": "Northern Rhodesia",
+   "capital": "Lusaka",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "6,043.15 km",
+   "borderCountries": "Angola 1,065 km; Botswana 0.15 km; Democratic Republic of the Congo 2,332 km; Malawi 847 km; Mozambique 439 km; Namibia 244 km; Tanzania 353 km; Zimbabwe 763 km"
+  }
+ ],
+ "MW": [
+  {
+   "fips": "mi",
+   "shortName": "Malawi",
+   "longName": "Republic of Malawi",
+   "localShortName": "Malawi",
+   "abbreviation": null,
+   "former": "British Central African Protectorate, Nyasaland Protectorate, Nyasaland",
+   "capital": "Lilongwe",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "2,857 km",
+   "borderCountries": "Mozambique 1,498 km; Tanzania 512 km; Zambia 847 km"
+  }
+ ],
+ "MZ": [
+  {
+   "fips": "mz",
+   "shortName": "Mozambique",
+   "longName": "Republic of Mozambique",
+   "localShortName": "Mocambique",
+   "abbreviation": null,
+   "former": "Portuguese East Africa, People's Republic of Mozambique",
+   "capital": "Maputo",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "4,783 km",
+   "borderCountries": "Malawi 1498 km; South Africa 496 km; Eswatini 108 km; Tanzania 840 km; Zambia 439 km; Zimbabwe 1,402 km"
+  }
+ ],
+ "ZW": [
+  {
+   "fips": "zi",
+   "shortName": "Zimbabwe",
+   "longName": "Republic of Zimbabwe",
+   "localShortName": null,
+   "abbreviation": null,
+   "former": "Southern Rhodesia, Rhodesia, Zimbabwe-Rhodesia",
+   "capital": "Harare",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "3,229 km",
+   "borderCountries": "Botswana 834 km; Mozambique 1,402 km; South Africa 230 km; Zambia 763 km"
+  }
+ ],
+ "BW": [
+  {
+   "fips": "bc",
+   "shortName": "Botswana",
+   "longName": "Republic of Botswana",
+   "localShortName": "Botswana",
+   "abbreviation": null,
+   "former": "Bechuanaland",
+   "capital": "Gaborone",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "4,347.15 km",
+   "borderCountries": "Namibia 1,544 km; South Africa 1,969 km; Zambia 0.15 km; Zimbabwe 834 km"
+  }
+ ],
+ "NA": [
+  {
+   "fips": "wa",
+   "shortName": "Namibia",
+   "longName": "Republic of Namibia",
+   "localShortName": "Namibia",
+   "abbreviation": null,
+   "former": "German South-West Africa (Deutsch-Suedwestafrika), South-West Africa",
+   "capital": "Windhoek",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "4,220 km",
+   "borderCountries": "Angola 1,427 km; Botswana 1,544 km; South Africa 1,005 km; Zambia 244 km"
+  }
+ ],
+ "ZA": [
+  {
+   "fips": "sf",
+   "shortName": "South Africa",
+   "longName": "Republic of South Africa",
+   "localShortName": null,
+   "abbreviation": "RSA",
+   "former": "Union of South Africa",
+   "capital": "Pretoria (administrative capital); Cape Town (legislative capital); Bloemfontein (judicial capital)",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "5,244 km",
+   "borderCountries": "Botswana 1,969 km; Lesotho 1,106 km; Mozambique 496 km; Namibia 1,005 km; Eswatini 438 km; Zimbabwe 230 km"
+  }
+ ],
+ "LS": [
+  {
+   "fips": "lt",
+   "shortName": "Lesotho",
+   "longName": "Kingdom of Lesotho",
+   "localShortName": "Lesotho",
+   "abbreviation": null,
+   "former": "Basutoland",
+   "capital": "Maseru",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "1,106 km",
+   "borderCountries": "South Africa 1,106 km"
+  }
+ ],
+ "SZ": [
+  {
+   "fips": "wz",
+   "shortName": "Eswatini",
+   "longName": "Kingdom of Eswatini",
+   "localShortName": "eSwatini",
+   "abbreviation": null,
+   "former": "Swaziland",
+   "capital": "Mbabane (administrative capital); Lobamba (royal and legislative capital)",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "546 km",
+   "borderCountries": "Mozambique 108 km; South Africa 438 km"
+  }
+ ],
+ "CA": [
+  {
+   "fips": "ca",
+   "shortName": "Canada",
+   "longName": "none",
+   "localShortName": null,
+   "abbreviation": null,
+   "former": null,
+   "capital": "Ottawa",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "8,892 km",
+   "borderCountries": "US 8,891 km (includes 2,475 km with Alaska); Denmark (Greenland) 1.3 km"
+  }
+ ],
+ "US": [
+  {
+   "fips": "us",
+   "shortName": "United States",
+   "longName": "United States of America",
+   "localShortName": null,
+   "abbreviation": "US or USA",
+   "former": null,
+   "capital": "Washington, D.C.",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "12,002 km",
+   "borderCountries": "Canada 8,891 km (including 2,475 km with Alaska); Mexico 3,111 km"
+  }
+ ],
+ "MX": [
+  {
+   "fips": "mx",
+   "shortName": "Mexico",
+   "longName": "United Mexican States",
+   "localShortName": "Mexico",
+   "abbreviation": null,
+   "former": "Mexican Republic, Mexican Empire",
+   "capital": "Mexico City (Ciudad de Mexico)",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "4,389 km",
+   "borderCountries": "Belize 276 km; Guatemala 958 km; US 3,155 km"
+  }
+ ],
+ "GL": [
+  {
+   "fips": "gl",
+   "shortName": "Greenland",
+   "longName": "none",
+   "localShortName": "Kalaallit Nunaat",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Nuuk",
+   "dependencyStatus": "part of the Kingdom of Denmark; self-governing overseas administrative division of Denmark since 1979",
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "BM": [
+  {
+   "fips": "bd",
+   "shortName": "Bermuda",
+   "longName": "none",
+   "localShortName": null,
+   "abbreviation": null,
+   "former": "Somers Islands",
+   "capital": "Hamilton",
+   "dependencyStatus": "overseas territory of the UK",
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "PM": [
+  {
+   "fips": "sb",
+   "shortName": "Saint Pierre and Miquelon",
+   "longName": "Territorial Collectivity of Saint Pierre and Miquelon",
+   "localShortName": "Saint-Pierre et Miquelon",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Saint-Pierre",
+   "dependencyStatus": "overseas collectivity of France",
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "GT": [
+  {
+   "fips": "gt",
+   "shortName": "Guatemala",
+   "longName": "Republic of Guatemala",
+   "localShortName": "Guatemala",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Guatemala City",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "1,667 km",
+   "borderCountries": "Belize 266 km; El Salvador 199 km; Honduras 244 km; Mexico 958 km"
+  }
+ ],
+ "BZ": [
+  {
+   "fips": "bh",
+   "shortName": "Belize",
+   "longName": "none",
+   "localShortName": null,
+   "abbreviation": null,
+   "former": "British Honduras",
+   "capital": "Belmopan",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "542 km",
+   "borderCountries": "Guatemala 266 km; Mexico 276 km"
+  }
+ ],
+ "HN": [
+  {
+   "fips": "ho",
+   "shortName": "Honduras",
+   "longName": "Republic of Honduras",
+   "localShortName": "Honduras",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Tegucigalpa",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "1,575 km",
+   "borderCountries": "Guatemala 244 km; El Salvador 391 km; Nicaragua 940 km"
+  }
+ ],
+ "SV": [
+  {
+   "fips": "es",
+   "shortName": "El Salvador",
+   "longName": "Republic of El Salvador",
+   "localShortName": "El Salvador",
+   "abbreviation": null,
+   "former": null,
+   "capital": "San Salvador",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "590 km",
+   "borderCountries": "Guatemala 199 km; Honduras 391 km"
+  }
+ ],
+ "NI": [
+  {
+   "fips": "nu",
+   "shortName": "Nicaragua",
+   "longName": "Republic of Nicaragua",
+   "localShortName": "Nicaragua",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Managua",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "1,253 km",
+   "borderCountries": "Costa Rica 313 km; Honduras 940 km"
+  }
+ ],
+ "CR": [
+  {
+   "fips": "cs",
+   "shortName": "Costa Rica",
+   "longName": "Republic of Costa Rica",
+   "localShortName": "Costa Rica",
+   "abbreviation": null,
+   "former": null,
+   "capital": "San Jos&eacute;",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "661 km",
+   "borderCountries": "Nicaragua 313 km; Panama 348 km"
+  }
+ ],
+ "PA": [
+  {
+   "fips": "pm",
+   "shortName": "Panama",
+   "longName": "Republic of Panama",
+   "localShortName": "Panama",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Panama City",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "687 km",
+   "borderCountries": "Colombia 339 km; Costa Rica 348 km"
+  }
+ ],
+ "CU": [
+  {
+   "fips": "cu",
+   "shortName": "Cuba",
+   "longName": "Republic of Cuba",
+   "localShortName": "Cuba",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Havana",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "28.5 km",
+   "borderCountries": "US Naval Base at Guantanamo Bay 28.5 km"
+  }
+ ],
+ "JM": [
+  {
+   "fips": "jm",
+   "shortName": "Jamaica",
+   "longName": "none",
+   "localShortName": null,
+   "abbreviation": null,
+   "former": null,
+   "capital": "Kingston",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "HT": [
+  {
+   "fips": "ha",
+   "shortName": "Haiti",
+   "longName": "Republic of Haiti",
+   "localShortName": "Ha&iuml;ti (French)/ Ayiti (Haitian Creole)",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Port-au-Prince",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "376 km",
+   "borderCountries": "Dominican Republic 376 km"
+  }
+ ],
+ "DO": [
+  {
+   "fips": "dr",
+   "shortName": "The Dominican",
+   "longName": "Dominican Republic",
+   "localShortName": "La Dominicana",
+   "abbreviation": null,
+   "former": "Santo Domingo (the capital city's name formerly applied to the entire country)",
+   "capital": "Santo Domingo",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "376 km",
+   "borderCountries": "Haiti 376 km"
+  }
+ ],
+ "BS": [
+  {
+   "fips": "bf",
+   "shortName": "The Bahamas",
+   "longName": "Commonwealth of The Bahamas",
+   "localShortName": null,
+   "abbreviation": null,
+   "former": null,
+   "capital": "Nassau",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "BB": [
+  {
+   "fips": "bb",
+   "shortName": "Barbados",
+   "longName": "none",
+   "localShortName": null,
+   "abbreviation": null,
+   "former": null,
+   "capital": "Bridgetown",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "TT": [
+  {
+   "fips": "td",
+   "shortName": "Trinidad and Tobago",
+   "longName": "Republic of Trinidad and Tobago",
+   "localShortName": null,
+   "abbreviation": null,
+   "former": null,
+   "capital": "Port of Spain",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "GD": [
+  {
+   "fips": "gj",
+   "shortName": "Grenada",
+   "longName": "none",
+   "localShortName": null,
+   "abbreviation": null,
+   "former": null,
+   "capital": "Saint George's",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "LC": [
+  {
+   "fips": "st",
+   "shortName": "Saint Lucia",
+   "longName": "none",
+   "localShortName": null,
+   "abbreviation": null,
+   "former": null,
+   "capital": "Castries",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "VC": [
+  {
+   "fips": "vc",
+   "shortName": "Saint Vincent and the Grenadines",
+   "longName": "none",
+   "localShortName": null,
+   "abbreviation": null,
+   "former": null,
+   "capital": "Kingstown",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "AG": [
+  {
+   "fips": "ac",
+   "shortName": "Antigua and Barbuda",
+   "longName": "Antigua and Barbuda",
+   "localShortName": null,
+   "abbreviation": null,
+   "former": null,
+   "capital": "Saint John's",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "KN": [
+  {
+   "fips": "sc",
+   "shortName": "Saint Kitts and Nevis",
+   "longName": "Federation of Saint Kitts and Nevis",
+   "localShortName": null,
+   "abbreviation": null,
+   "former": "Federation of Saint Christopher and Nevis",
+   "capital": "Basseterre",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "DM": [
+  {
+   "fips": "do",
+   "shortName": "Dominica",
+   "longName": "Commonwealth of Dominica",
+   "localShortName": null,
+   "abbreviation": null,
+   "former": null,
+   "capital": "Roseau",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "PR": [
+  {
+   "fips": "rq",
+   "shortName": "Puerto Rico",
+   "longName": "Commonwealth of Puerto Rico",
+   "localShortName": null,
+   "abbreviation": "PR",
+   "former": null,
+   "capital": "San Juan",
+   "dependencyStatus": "unincorporated organized territory of the US with commonwealth status; policy relations between Puerto Rico and the US conducted under the jurisdiction of the Office of the President",
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "VI": [
+  {
+   "fips": "vq",
+   "shortName": "Virgin Islands",
+   "longName": "none",
+   "localShortName": null,
+   "abbreviation": "VI",
+   "former": "Danish West Indies",
+   "capital": "Charlotte Amalie",
+   "dependencyStatus": "unincorporated, organized territory of the US, with policy relations with the US federal government under the jurisdiction of the Office of Insular Affairs, US Department of the Interior",
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "VG": [
+  {
+   "fips": "vi",
+   "shortName": "British Virgin Islands",
+   "longName": "none",
+   "localShortName": null,
+   "abbreviation": "BVI",
+   "former": null,
+   "capital": "Road Town",
+   "dependencyStatus": "overseas territory of the UK; internal self-governing",
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "AI": [
+  {
+   "fips": "av",
+   "shortName": "Anguilla",
+   "longName": "none",
+   "localShortName": null,
+   "abbreviation": null,
+   "former": null,
+   "capital": "The Valley",
+   "dependencyStatus": "overseas territory of the UK",
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "MS": [
+  {
+   "fips": "mh",
+   "shortName": "Montserrat",
+   "longName": "none",
+   "localShortName": null,
+   "abbreviation": null,
+   "former": null,
+   "capital": "Plymouth",
+   "dependencyStatus": "overseas territory of the UK",
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "KY": [
+  {
+   "fips": "cj",
+   "shortName": "Cayman Islands",
+   "longName": "none",
+   "localShortName": null,
+   "abbreviation": null,
+   "former": null,
+   "capital": "George Town (on Grand Cayman)",
+   "dependencyStatus": "overseas territory of the UK",
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "TC": [
+  {
+   "fips": "tk",
+   "shortName": "Turks and Caicos Islands",
+   "longName": "none",
+   "localShortName": null,
+   "abbreviation": "TCA",
+   "former": null,
+   "capital": "Grand Turk (Cockburn Town)",
+   "dependencyStatus": "overseas territory of the UK",
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "AW": [
+  {
+   "fips": "aa",
+   "shortName": "Aruba",
+   "longName": "Country of Aruba",
+   "localShortName": "Aruba",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Oranjestad",
+   "dependencyStatus": "one of four constituent countries of the Kingdom of the Netherlands; full autonomy in internal affairs obtained in 1986 upon separation from the Netherlands Antilles; Dutch government responsible for defense and foreign affairs",
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "CW": [
+  {
+   "fips": "uc",
+   "shortName": "Curacao",
+   "longName": "Country of Curacao",
+   "localShortName": "Curacao (Dutch)/ Korsou (Papiamento)",
+   "abbreviation": null,
+   "former": "Netherlands Antilles; Curacao and Dependencies",
+   "capital": "Willemstad",
+   "dependencyStatus": "one of four constituent countries of the Kingdom of the Netherlands; full autonomy in internal affairs granted in 2010; Dutch government responsible for defense and foreign affairs",
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "SX": [
+  {
+   "fips": "nn",
+   "shortName": "Sint Maarten",
+   "longName": "Country of Sint Maarten",
+   "localShortName": "Sint Maarten (Dutch and English)",
+   "abbreviation": null,
+   "former": "Netherlands Antilles; Curacao and Dependencies",
+   "capital": "Philipsburg",
+   "dependencyStatus": "one of four constituent countries of the Kingdom of the Netherlands; full autonomy in internal affairs granted in 2010; Dutch government responsible for defense and foreign affairs",
+   "landBoundariesTotal": "16 km",
+   "borderCountries": "Saint Martin (France) 16 km"
+  }
+ ],
+ "BQ": [],
+ "GP": [],
+ "MQ": [],
+ "BL": [
+  {
+   "fips": "tb",
+   "shortName": "Saint Barthelemy",
+   "longName": "Overseas Collectivity of Saint Barthelemy",
+   "localShortName": "Saint-Barth&eacute;lemy",
+   "abbreviation": "Saint-Barth (French)/ St. Barts or St. Barths (English)",
+   "former": null,
+   "capital": "Gustavia",
+   "dependencyStatus": "overseas collectivity of France",
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "MF": [
+  {
+   "fips": "rn",
+   "shortName": "Saint Martin",
+   "longName": "Overseas Collectivity of Saint Martin",
+   "localShortName": "Saint-Martin",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Marigot",
+   "dependencyStatus": "overseas collectivity of France",
+   "landBoundariesTotal": "16 km",
+   "borderCountries": "Sint Maarten 16 km"
+  }
+ ],
+ "BR": [
+  {
+   "fips": "br",
+   "shortName": "Brazil",
+   "longName": "Federative Republic of Brazil",
+   "localShortName": "Brasil",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Bras&iacute;lia",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "16,145 km",
+   "borderCountries": "Argentina 1,263 km; Bolivia 3,403 km; Colombia 1,790 km; French Guiana 649 km; Guyana 1,308 km; Paraguay 1,371 km; Peru 2,659 km; Suriname 515 km; Uruguay 1,050 km; Venezuela 2,137 km"
+  }
+ ],
+ "AR": [
+  {
+   "fips": "ar",
+   "shortName": "Argentina",
+   "longName": "Argentine Republic",
+   "localShortName": "Argentina",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Buenos Aires",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "11,968 km",
+   "borderCountries": "Bolivia 942 km; Brazil 1,263 km; Chile 6,691 km; Paraguay 2,531 km; Uruguay 541 km"
+  }
+ ],
+ "CL": [
+  {
+   "fips": "ci",
+   "shortName": "Chile",
+   "longName": "Republic of Chile",
+   "localShortName": "Chile",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Santiago; note - Valparaiso is the seat of the national legislature",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "7,801 km",
+   "borderCountries": "Argentina 6,691 km; Bolivia 942 km; Peru 168 km"
+  }
+ ],
+ "PE": [
+  {
+   "fips": "pe",
+   "shortName": "Peru",
+   "longName": "Republic of Peru",
+   "localShortName": "Per&uacute;",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Lima",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "7,062 km",
+   "borderCountries": "Bolivia 1,212 km; Brazil 2,659 km; Chile 168 km; Colombia 1,494 km; Ecuador 1,529 km"
+  }
+ ],
+ "CO": [
+  {
+   "fips": "co",
+   "shortName": "Colombia",
+   "longName": "Republic of Colombia",
+   "localShortName": "Colombia",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Bogot&aacute;",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "6,672 km",
+   "borderCountries": "Brazil 1,790 km; Ecuador 708 km; Panama 339 km; Peru 1,494 km; Venezuela 2,341 km"
+  }
+ ],
+ "VE": [
+  {
+   "fips": "ve",
+   "shortName": "Venezuela",
+   "longName": "Bolivarian Republic of Venezuela",
+   "localShortName": "Venezuela",
+   "abbreviation": null,
+   "former": "State of Venezuela, Republic of Venezuela, United States of Venezuela",
+   "capital": "Caracas",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "5,267 km",
+   "borderCountries": "Brazil 2,137 km; Colombia 2,341 km; Guyana 789 km"
+  }
+ ],
+ "EC": [
+  {
+   "fips": "ec",
+   "shortName": "Ecuador",
+   "longName": "Republic of Ecuador",
+   "localShortName": "Ecuador",
+   "abbreviation": null,
+   "former": "Quito",
+   "capital": "Quito",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "2,237 km",
+   "borderCountries": "Colombia 708 km; Peru 1529 km"
+  }
+ ],
+ "BO": [
+  {
+   "fips": "bl",
+   "shortName": "Bolivia",
+   "longName": "Plurinational State of Bolivia",
+   "localShortName": "Bolivia",
+   "abbreviation": null,
+   "former": "Upper Peru",
+   "capital": "La Paz (administrative capital); Sucre (constitutional [legislative and judicial] capital)",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "7,252 km",
+   "borderCountries": "Argentina 942 km; Brazil 3,403 km; Chile 942 km; Paraguay 753 km; Peru 1,212 km"
+  }
+ ],
+ "PY": [
+  {
+   "fips": "pa",
+   "shortName": "Paraguay",
+   "longName": "Republic of Paraguay",
+   "localShortName": "Paraguay",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Asunci&oacute;n",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "4,655 km",
+   "borderCountries": "Argentina 2,531 km; Bolivia 753 km; Brazil 1,371 km"
+  }
+ ],
+ "UY": [
+  {
+   "fips": "uy",
+   "shortName": "Uruguay",
+   "longName": "Oriental Republic of Uruguay",
+   "localShortName": "Uruguay",
+   "abbreviation": null,
+   "former": "Banda Oriental, Cisplatine Province",
+   "capital": "Montevideo",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "1,591 km",
+   "borderCountries": "Argentina 541 km; Brazil 1,050 km"
+  }
+ ],
+ "GY": [
+  {
+   "fips": "gy",
+   "shortName": "Guyana",
+   "longName": "Cooperative Republic of Guyana",
+   "localShortName": null,
+   "abbreviation": null,
+   "former": "British Guiana",
+   "capital": "Georgetown",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "2,933 km",
+   "borderCountries": "Brazil 1,308 km; Suriname 836 km; Venezuela 789 km"
+  }
+ ],
+ "SR": [
+  {
+   "fips": "ns",
+   "shortName": "Suriname",
+   "longName": "Republic of Suriname",
+   "localShortName": "Suriname",
+   "abbreviation": null,
+   "former": "Netherlands Guiana, Dutch Guiana",
+   "capital": "Paramaribo",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "1,907 km",
+   "borderCountries": "Brazil 515 km; French Guiana 556 km; Guyana 836 km"
+  }
+ ],
+ "GF": [],
+ "FK": [
+  {
+   "fips": "fk",
+   "shortName": "Falkland Islands (Islas Malvinas)",
+   "longName": "none",
+   "localShortName": null,
+   "abbreviation": null,
+   "former": null,
+   "capital": "Stanley",
+   "dependencyStatus": "overseas territory of the UK; also claimed by Argentina",
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "AU": [
+  {
+   "fips": "as",
+   "shortName": "Australia",
+   "longName": "Commonwealth of Australia",
+   "localShortName": null,
+   "abbreviation": null,
+   "former": null,
+   "capital": "Canberra",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "NZ": [
+  {
+   "fips": "nz",
+   "shortName": "New Zealand",
+   "longName": "none",
+   "localShortName": null,
+   "abbreviation": "NZ",
+   "former": "Nieuw Zeeland",
+   "capital": "Wellington",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "NF": [
+  {
+   "fips": "nf",
+   "shortName": "Norfolk Island",
+   "longName": "Territory of Norfolk Island",
+   "localShortName": null,
+   "abbreviation": null,
+   "former": null,
+   "capital": "Kingston",
+   "dependencyStatus": "administered as a territory of Australia; administered by the Australian Government through the Department of Infrastructure, Transport, Cities, &amp; Regional Development",
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "PG": [
+  {
+   "fips": "pp",
+   "shortName": "Papua New Guinea",
+   "longName": "Independent State of Papua New Guinea",
+   "localShortName": "Papuaniugini",
+   "abbreviation": "PNG",
+   "former": "German New Guinea, British New Guinea, Territory of Papua and New Guinea",
+   "capital": "Port Moresby",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "824 km",
+   "borderCountries": "Indonesia 824 km"
+  }
+ ],
+ "FJ": [
+  {
+   "fips": "fj",
+   "shortName": "Fiji",
+   "longName": "Republic of Fiji",
+   "localShortName": "Fiji (English)/ Viti (Fijian)",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Suva (on Viti Levu)",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "SB": [
+  {
+   "fips": "bp",
+   "shortName": "Solomon Islands",
+   "longName": "none",
+   "localShortName": "Solomon Islands",
+   "abbreviation": null,
+   "former": "British Solomon Islands",
+   "capital": "Honiara",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "VU": [
+  {
+   "fips": "nh",
+   "shortName": "Vanuatu",
+   "longName": "Republic of Vanuatu",
+   "localShortName": "Vanuatu",
+   "abbreviation": null,
+   "former": "New Hebrides",
+   "capital": "Port-Vila (on Efate)",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "WS": [
+  {
+   "fips": "ws",
+   "shortName": "Samoa",
+   "longName": "Independent State of Samoa",
+   "localShortName": "Samoa",
+   "abbreviation": null,
+   "former": "Western Samoa",
+   "capital": "Apia",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "TO": [
+  {
+   "fips": "tn",
+   "shortName": "Tonga",
+   "longName": "Kingdom of Tonga",
+   "localShortName": "Tonga",
+   "abbreviation": null,
+   "former": "Friendly Islands",
+   "capital": "Nuku'alofa",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "KI": [
+  {
+   "fips": "kr",
+   "shortName": "Kiribati",
+   "longName": "Republic of Kiribati",
+   "localShortName": "Kiribati",
+   "abbreviation": null,
+   "former": "Gilbert Islands",
+   "capital": "Tarawa",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "TV": [
+  {
+   "fips": "tv",
+   "shortName": "Tuvalu",
+   "longName": "none",
+   "localShortName": "Tuvalu",
+   "abbreviation": null,
+   "former": "Ellice Islands",
+   "capital": "Funafuti",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "NR": [
+  {
+   "fips": "nr",
+   "shortName": "Nauru",
+   "longName": "Republic of Nauru",
+   "localShortName": "Nauru",
+   "abbreviation": null,
+   "former": "Pleasant Island",
+   "capital": "no official capital; government offices in the Yaren District",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "MH": [
+  {
+   "fips": "rm",
+   "shortName": "Marshall Islands",
+   "longName": "Republic of the Marshall Islands",
+   "localShortName": "Marshall Islands",
+   "abbreviation": "RMI",
+   "former": "Trust Territory of the Pacific Islands, Marshall Islands District",
+   "capital": "Majuro",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "FM": [
+  {
+   "fips": "fm",
+   "shortName": "none",
+   "longName": "Federated States of Micronesia",
+   "localShortName": "none",
+   "abbreviation": "FSM",
+   "former": "New Philippines; Caroline Islands; Trust Territory of the Pacific Islands, Ponape, Truk, and Yap Districts",
+   "capital": "Palikir",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "PW": [
+  {
+   "fips": "ps",
+   "shortName": "Palau",
+   "longName": "Republic of Palau",
+   "localShortName": "Belau",
+   "abbreviation": null,
+   "former": "Trust Territory of the Pacific Islands, Palau District",
+   "capital": "Ngerulmud",
+   "dependencyStatus": null,
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "NC": [
+  {
+   "fips": "nc",
+   "shortName": "New Caledonia",
+   "longName": "Territory of New Caledonia and Dependencies",
+   "localShortName": "Nouvelle-Cal&eacute;donie",
+   "abbreviation": null,
+   "former": null,
+   "capital": "Noumea",
+   "dependencyStatus": "special collectivity of France",
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "PF": [
+  {
+   "fips": "fp",
+   "shortName": "French Polynesia",
+   "longName": "Overseas Lands of French Polynesia",
+   "localShortName": "Polyn&eacute;sie Fran&ccedil;aise",
+   "abbreviation": null,
+   "former": "Establishments in Oceania, French Establishments in Oceania",
+   "capital": "Papeete (located on Tahiti)",
+   "dependencyStatus": "overseas country of France",
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "WF": [
+  {
+   "fips": "wf",
+   "shortName": "Wallis and Futuna",
+   "longName": "Territory of the Wallis and Futuna Islands",
+   "localShortName": "Wallis et Futuna",
+   "abbreviation": null,
+   "former": "Hoorn Islands is the former name of the Futuna Islands",
+   "capital": "Mata-Utu (on Ile Uvea)",
+   "dependencyStatus": "overseas collectivity of France",
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "GU": [
+  {
+   "fips": "gq",
+   "shortName": "Guam",
+   "longName": "none",
+   "localShortName": "Guahan",
+   "abbreviation": "GU",
+   "former": null,
+   "capital": "Hagatna (Agana)",
+   "dependencyStatus": "unincorporated, organized territory of the US, with policy relations between Guam and the Federal government under the jurisdiction of the Office of Insular Affairs, US Department of the Interior",
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "MP": [
+  {
+   "fips": "cq",
+   "shortName": "Northern Mariana Islands",
+   "longName": "Commonwealth of the Northern Mariana Islands",
+   "localShortName": null,
+   "abbreviation": "CNMI",
+   "former": "Trust Territory of the Pacific Islands, Mariana Islands District",
+   "capital": "Saipan",
+   "dependencyStatus": "commonwealth in political union with and under the sovereignty of the US; federal funds administered by the US Department of the Interior, Office of Insular Affairs",
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "AS": [
+  {
+   "fips": "aq",
+   "shortName": "American Samoa",
+   "longName": "American Samoa",
+   "localShortName": null,
+   "abbreviation": "AS",
+   "former": "Eastern Samoa",
+   "capital": "Pago Pago",
+   "dependencyStatus": "unincorporated, unorganized Territory of the US; administered by the Office of Insular Affairs, US Department of the Interior",
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "CK": [
+  {
+   "fips": "cw",
+   "shortName": "Cook Islands",
+   "longName": "none",
+   "localShortName": null,
+   "abbreviation": null,
+   "former": "Hervey Islands",
+   "capital": "Avarua",
+   "dependencyStatus": "self-governing in free association with New Zealand; Cook Islands is fully responsible for internal affairs and conducts its own international relations, including establishing diplomatic relationships with foreign countries; New Zealand has a constitutional responsibility to respond to requests for assistance with foreign affairs, disasters, and defense&nbsp;",
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "NU": [
+  {
+   "fips": "ne",
+   "shortName": "Niue",
+   "longName": "none",
+   "localShortName": null,
+   "abbreviation": null,
+   "former": "Savage Island",
+   "capital": "Alofi",
+   "dependencyStatus": "self-governing in free association with New Zealand since 1974; Niue is fully responsible for internal affairs; under the Niue Constitution Act of 1974, New Zealand provides necessary economic and administrative assistance to Niue, as well as assistance with foreign affairs, defense, and security if requested",
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "TK": [
+  {
+   "fips": "tl",
+   "shortName": "Tokelau",
+   "longName": "none",
+   "localShortName": null,
+   "abbreviation": null,
+   "former": "Union Islands, Tokelau Islands",
+   "capital": null,
+   "dependencyStatus": "Tokelau is a non-self-governing territory of New Zealand and part of the Realm of New Zealand; Tokelau has its own political institutions, judicial system, public services (including telecommunications and shipping), and budget control",
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ],
+ "PN": [
+  {
+   "fips": "pc",
+   "shortName": "Pitcairn Islands",
+   "longName": "Pitcairn, Henderson, Ducie, and Oeno Islands",
+   "localShortName": null,
+   "abbreviation": null,
+   "former": null,
+   "capital": "Adamstown",
+   "dependencyStatus": "overseas territory of the UK",
+   "landBoundariesTotal": "0 km",
+   "borderCountries": null
+  }
+ ]
+}

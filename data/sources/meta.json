@@ -1,0 +1,21 @@
+{
+ "fetchedAt": "2026-12-05",
+ "sources": {
+  "wikidata": {
+   "url": "https://www.wikidata.org",
+   "licence": "CC0 1.0"
+  },
+  "factbook": {
+   "url": "https://github.com/factbook/factbook.json (CIA World Factbook)",
+   "licence": "Public domain"
+  },
+  "mledoze": {
+   "url": "https://github.com/mledoze/countries",
+   "licence": "ODbL 1.0"
+  },
+  "naturalEarth": {
+   "url": "https://www.naturalearthdata.com",
+   "licence": "Public domain"
+  }
+ }
+}

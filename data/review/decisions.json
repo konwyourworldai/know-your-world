@@ -1,0 +1,209 @@
+{
+ "about": "Every difference between data/countries.json and the sources must be covered by a decision here (keys). status: proposed = waiting for the owner; approved = owner decided. Texts are in Dutch for the owner.",
+ "decisions": [
+  {
+   "id": "western-sahara",
+   "group": "Grenzen",
+   "keys": ["border:MA-MR"],
+   "question": "Westelijke Sahara: is het een apart gebied tussen Marokko en Mauritanië?",
+   "context": "Marokko bestuurt het grootste deel van de Westelijke Sahara, maar de VN erkent dat niet. Het CIA Factbook laat Marokko daarom aan Mauritanië grenzen. Wikidata, mledoze en de kaart zien de Westelijke Sahara als apart gebied.",
+   "options": {
+    "A": "Apart gebied ('disputed territory'). Marokko grenst aan Algerije, Spanje (Ceuta/Melilla) en de Westelijke Sahara, niet aan Mauritanië.",
+    "B": "Rekenen als deel van Marokko. Marokko grenst dan ook aan Mauritanië."
+   },
+   "proposal": "A",
+   "status": "proposed"
+  },
+  {
+   "id": "hans-island",
+   "group": "Grenzen",
+   "keys": ["border:CA-DK", "border:CA-GL"],
+   "question": "Canada en Denemarken/Groenland: telt de landgrens op Hans Island (sinds 2022)?",
+   "context": "Sinds juni 2022 is het eilandje Hans Island verdeeld tussen Canada en Groenland (Denemarken). Het CIA Factbook telt het mee als grens tussen Canada en Denemarken. De kaartbron en mledoze zijn nog niet bijgewerkt. Veel pubquizzen zeggen nog 'Canada grenst alleen aan de VS'.",
+   "options": {
+    "A": "Ja, maar als grens met het territorium Groenland. Canada heeft dan 1 buurland (VS), plus Groenland (territorium van Denemarken).",
+    "B": "Ja, als grens met Denemarken. Canada heeft dan 2 buurlanden.",
+    "C": "Nee, niet meetellen."
+   },
+   "proposal": "A",
+   "status": "proposed"
+  },
+  {
+   "id": "zambia-botswana",
+   "group": "Grenzen",
+   "keys": ["border:BW-ZM"],
+   "question": "Grenzen Zambia en Botswana aan elkaar?",
+   "context": "Ja: bij Kazungula raken ze elkaar over ongeveer 150 meter (er ligt zelfs een brug). Het Factbook en mledoze zeggen ja. De vereenvoudigde kaartvorm mist dit kleine stukje. Dit is een klassieke pubquizvraag.",
+   "options": { "A": "Ja, ze grenzen aan elkaar.", "B": "Nee." },
+   "proposal": "A",
+   "status": "proposed"
+  },
+  {
+   "id": "india-sri-lanka",
+   "group": "Grenzen",
+   "keys": ["border:IN-LK"],
+   "question": "Heeft Sri Lanka een landgrens met India?",
+   "context": "Nee, Sri Lanka is een eiland. Alleen mledoze zegt 'ja'. Dat lijkt een fout in die bron, mogelijk door de zandbanken van Adam's Bridge.",
+   "options": { "A": "Nee, geen landgrens.", "B": "Ja." },
+   "proposal": "A",
+   "status": "proposed"
+  },
+  {
+   "id": "hong-kong-macau-borders",
+   "group": "Grenzen",
+   "keys": ["border:CN-HK", "border:CN-MO"],
+   "question": "Grenzen Hongkong en Macau aan China?",
+   "context": "Ja. Het Factbook heeft voor deze twee geen grensgegevens, en de kaartvorm van Macau mist het grensstukje. Hongkong en Macau tellen als territorium, dus China houdt 14 buurlanden.",
+   "options": { "A": "Ja, als territorium aan China. China houdt 14 buurlanden.", "B": "Niet tonen." },
+   "proposal": "A",
+   "status": "proposed"
+  },
+  {
+   "id": "guantanamo",
+   "group": "Grenzen",
+   "keys": ["border:#GUANTANAMO-CU"],
+   "question": "Grenst Cuba aan de Verenigde Staten (via de marinebasis Guantánamo Bay)?",
+   "context": "Het Factbook noemt de grens met de Amerikaanse basis. De basis ligt op Cubaans grondgebied dat de VS huurt. In pubquizzen heeft Cuba geen buurlanden.",
+   "options": { "A": "Nee, Cuba heeft geen buurlanden.", "B": "Ja, Cuba grenst aan de VS." },
+   "proposal": "A",
+   "status": "proposed"
+  },
+  {
+   "id": "multi-capitals",
+   "group": "Hoofdsteden",
+   "keys": ["capital:BO", "capital:SZ", "capital:LK"],
+   "question": "Landen met meerdere hoofdsteden: welke namen tellen als goed antwoord?",
+   "context": "Bolivia: Sucre (grondwet) en La Paz (regering). Eswatini: Mbabane (bestuur) en Lobamba (koninklijk en parlement). Sri Lanka: Sri Jayawardenepura Kotte (officieel) en Colombo (regering en handel). Zuid-Afrika: Pretoria, Kaapstad en Bloemfontein. mledoze noemt telkens maar één van de twee.",
+   "options": {
+    "A": "Alle genoemde hoofdsteden goedkeuren. Bij 'Wat is de hoofdstad van …?' is elk ervan goed, en de app toont ze allemaal.",
+    "B": "Alleen de officiële/grondwettelijke hoofdstad goedkeuren (Sucre, Lobamba, Sri Jayawardenepura Kotte, Pretoria)."
+   },
+   "proposal": "A",
+   "status": "proposed"
+  },
+  {
+   "id": "seat-of-government",
+   "group": "Hoofdsteden",
+   "keys": ["capital:BJ", "capital:CI", "capital:MY", "capital:BI", "capital:YE"],
+   "question": "Steden die regeringszetel of 'economische hoofdstad' zijn: goedkeuren als antwoord?",
+   "context": "Benin: Porto-Novo is de hoofdstad, de regering zit in Cotonou. Ivoorkust: Yamoussoukro is de hoofdstad, Abidjan is de economische hoofdstad. Maleisië: Kuala Lumpur is de hoofdstad, Putrajaya het bestuurscentrum. Burundi: Gitega is sinds 2019 de hoofdstad, Bujumbura was het vroeger. Jemen: Sanaa is de hoofdstad, Aden de tijdelijke regeringszetel. Nederland: Amsterdam is de hoofdstad, Den Haag de regeringszetel. Sommige bronnen noemen die tweede stad ook.",
+   "options": {
+    "A": "Alleen de echte hoofdstad goedkeuren. De tweede stad toont de app als extra info, bijvoorbeeld 'Seat of government: Cotonou'.",
+    "B": "Beide steden goedkeuren."
+   },
+   "proposal": "A",
+   "status": "proposed"
+  },
+  {
+   "id": "indonesia",
+   "group": "Hoofdsteden",
+   "keys": ["capital:ID"],
+   "question": "Indonesië: Jakarta of Nusantara?",
+   "context": "Indonesië bouwt een nieuwe hoofdstad, Nusantara. Volgens de wet blijft Jakarta hoofdstad tot de president de verhuizing per besluit officieel maakt. Wikidata heeft Jakarta als 'beëindigd' gemarkeerd, maar noemt Nusantara nog niet. mledoze en het Factbook zeggen Jakarta.",
+   "options": {
+    "A": "Jakarta. De app vermeldt: 'Nusantara is the designated future capital'.",
+    "B": "Nusantara.",
+    "C": "Beide goedkeuren."
+   },
+   "proposal": "A",
+   "status": "proposed"
+  },
+  {
+   "id": "equatorial-guinea",
+   "group": "Hoofdsteden",
+   "keys": ["capital:GQ"],
+   "question": "Equatoriaal-Guinea: Ciudad de la Paz of Malabo?",
+   "context": "Equatoriaal-Guinea heeft de hoofdstad verplaatst van Malabo (op het eiland Bioko) naar de nieuwe stad Ciudad de la Paz op het vasteland. Wikidata en mledoze zeggen Ciudad de la Paz. Het Factbook (oudere stand) zegt Malabo. Veel quizzen en atlassen gebruiken nog Malabo.",
+   "options": {
+    "A": "Ciudad de la Paz. Malabo wordt getoond als 'former capital'.",
+    "B": "Malabo.",
+    "C": "Beide goedkeuren."
+   },
+   "proposal": "C",
+   "status": "proposed"
+  },
+  {
+   "id": "myanmar",
+   "group": "Hoofdsteden",
+   "keys": ["capital:MM"],
+   "question": "Myanmar: alleen Naypyidaw, of ook Yangon (Rangoon)?",
+   "context": "Naypyidaw is sinds 2006 de hoofdstad. Het Factbook noemt Rangoon (Yangon), omdat de Amerikaanse regering dat officieel blijft doen. Wikidata en mledoze zeggen Naypyidaw.",
+   "options": { "A": "Alleen Naypyidaw (ook goed: 'Nay Pyi Taw'). Yangon wordt getoond als 'former capital'.", "B": "Beide goedkeuren." },
+   "proposal": "A",
+   "status": "proposed"
+  },
+  {
+   "id": "palestine",
+   "group": "Hoofdsteden",
+   "keys": ["capital:PS"],
+   "question": "Palestina: Oost-Jeruzalem en/of Ramallah?",
+   "context": "Palestina noemt Oost-Jeruzalem als hoofdstad. Het bestuur zit feitelijk in Ramallah. Wikidata noemt beide, mledoze alleen Ramallah. Het Factbook heeft geen hoofdstad, omdat het de Westelijke Jordaanoever en Gaza apart beschrijft.",
+   "options": { "A": "Beide goedkeuren. De app toont 'East Jerusalem (proclaimed), Ramallah (administrative centre)'.", "B": "Alleen Ramallah.", "C": "Alleen Oost-Jeruzalem." },
+   "proposal": "A",
+   "status": "proposed"
+  },
+  {
+   "id": "montserrat",
+   "group": "Hoofdsteden",
+   "keys": ["capital:MS"],
+   "question": "Montserrat: Plymouth en/of Brades?",
+   "context": "Plymouth is officieel nog steeds de hoofdstad, maar ligt sinds de vulkaanuitbarsting van 1995 verlaten onder de as. Het bestuur zit nu in Brades. Wikidata noemt beide, mledoze en het Factbook alleen Plymouth.",
+   "options": { "A": "Beide goedkeuren.", "B": "Alleen Plymouth." },
+   "proposal": "A",
+   "status": "proposed"
+  },
+  {
+   "id": "svalbard",
+   "group": "Hoofdsteden",
+   "keys": ["capital:SJ"],
+   "question": "Svalbard: Longyearbyen als hoofdstad?",
+   "context": "Longyearbyen is het bestuurscentrum. mledoze en het Factbook noemen het als hoofdstad. Wikidata heeft er geen hoofdstad-gegeven voor.",
+   "options": { "A": "Ja, Longyearbyen.", "B": "Geen hoofdstadvragen over Svalbard." },
+   "proposal": "A",
+   "status": "proposed"
+  },
+  {
+   "id": "no-capital-territories",
+   "group": "Hoofdsteden",
+   "keys": ["capital:HK", "capital:TK", "capital:BQ", "capital:EH"],
+   "question": "Territoria zonder duidelijke hoofdstad: geen hoofdstadvragen?",
+   "context": "Hongkong en Macau zijn zelf steden (mledoze noemt voor Hongkong de oude wijknaam 'City of Victoria'). Tokelau heeft geen hoofdstad: het bestuur rouleert tussen de drie atollen (mledoze noemt Fakaofo). Caribisch Nederland bestaat uit drie eilanden met elk een eigen hoofdplaats: Kralendijk, The Bottom en Oranjestad. Westelijke Sahara: Laayoune is de grootste stad, maar wordt door Marokko bestuurd.",
+   "options": {
+    "A": "Geen hoofdstadvragen over deze gebieden. De app toont wel een uitleg.",
+    "B": "Toch vragen, met de stad die mledoze noemt."
+   },
+   "proposal": "A",
+   "status": "proposed"
+  },
+  {
+   "id": "ambiguous-names",
+   "group": "Namen",
+   "keys": ["name:CG:congo", "name:VI:virgin islands"],
+   "question": "Dubbelzinnige namen: 'Congo' en 'Virgin Islands' niet goedkeuren?",
+   "context": "'Congo' kan Congo-Brazzaville of DR Congo zijn. 'Virgin Islands' kan de Amerikaanse of de Britse Maagdeneilanden zijn. Als je zo'n naam intypt, zegt de app 'Which one? Be more specific'.",
+   "options": { "A": "Niet goedkeuren, de app vraagt om een preciezere naam.", "B": "Goedkeuren voor het land dat gevraagd wordt." },
+   "proposal": "A",
+   "status": "proposed"
+  },
+  {
+   "id": "disputed-areas",
+   "group": "Betwiste gebieden (bronnen zijn het eens, ter info)",
+   "keys": [],
+   "question": "Hoe tekenen we betwiste gebieden op de kaart?",
+   "context": "Noord-Cyprus en de Britse basissen hoorden bij Cyprus. Somaliland bij Somalië. Kosovo, Taiwan en Palestina zijn landen (zoals je vroeg). De Krim bij Oekraïne en de Golan bij Syrië, zoals de VN dat doen. Siachen (India/Pakistan) en Bir Tawil (Egypte/Soedan) blijven grijs.",
+   "options": { "A": "Zo tekenen (VN-standaard, zoals Natural Earth).", "B": "Ik wil iets anders (vertel wat)." },
+   "proposal": "A",
+   "status": "proposed"
+  },
+  {
+   "id": "pub-quiz-traps",
+   "group": "Valkuilen (bronnen zijn het eens, ter info)",
+   "keys": [],
+   "question": "Akkoord met deze 'strikvragen' volgens de bronnen?",
+   "context": "Spanje grenst aan Marokko (via Ceuta en Melilla) en aan Gibraltar (VK). Frankrijk grenst in Europa aan 8 landen. Via Frans-Guyana grenst het ook aan Brazilië en Suriname: de app toont dat als 'via French Guiana'. Brazilië heeft 9 buurlanden plus Frans-Guyana (veel quizzen zeggen 10). Sint Maarten en Saint-Martin grenzen aan elkaar (Nederland–Frankrijk op één eiland). De VS grenzen alleen aan Canada en Mexico. Israël: hoofdstad Jeruzalem (internationaal beperkt erkend; Tel Aviv geldt niet als goed antwoord). Kingston is de hoofdstad van Jamaica én van Norfolk Island.",
+   "options": { "A": "Akkoord.", "B": "Ik wil iets anders (vertel wat)." },
+   "proposal": "A",
+   "status": "proposed"
+  }
+ ]
+}

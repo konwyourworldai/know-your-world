@@ -1,0 +1,5734 @@
+{
+ "AW": {
+  "cca3": "ABW",
+  "common": "Aruba",
+  "official": "Aruba",
+  "altSpellings": [
+   "AW"
+  ],
+  "capital": [
+   "Oranjestad"
+  ],
+  "borders": [],
+  "latlng": [
+   12.5,
+   -69.96666666
+  ],
+  "independent": false,
+  "unMember": false
+ },
+ "AF": {
+  "cca3": "AFG",
+  "common": "Afghanistan",
+  "official": "Islamic Republic of Afghanistan",
+  "altSpellings": [
+   "AF",
+   "Afġānistān"
+  ],
+  "capital": [
+   "Kabul"
+  ],
+  "borders": [
+   "IR",
+   "PK",
+   "TM",
+   "UZ",
+   "TJ",
+   "CN"
+  ],
+  "latlng": [
+   33,
+   65
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "AO": {
+  "cca3": "AGO",
+  "common": "Angola",
+  "official": "Republic of Angola",
+  "altSpellings": [
+   "AO",
+   "República de Angola",
+   "ʁɛpublika de an'ɡɔla"
+  ],
+  "capital": [
+   "Luanda"
+  ],
+  "borders": [
+   "CG",
+   "CD",
+   "ZM",
+   "NA"
+  ],
+  "latlng": [
+   -12.5,
+   18.5
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "AI": {
+  "cca3": "AIA",
+  "common": "Anguilla",
+  "official": "Anguilla",
+  "altSpellings": [
+   "AI"
+  ],
+  "capital": [
+   "The Valley"
+  ],
+  "borders": [],
+  "latlng": [
+   18.25,
+   -63.16666666
+  ],
+  "independent": false,
+  "unMember": false
+ },
+ "AX": {
+  "cca3": "ALA",
+  "common": "Åland Islands",
+  "official": "Åland Islands",
+  "altSpellings": [
+   "AX",
+   "Aaland",
+   "Aland",
+   "Ahvenanmaa"
+  ],
+  "capital": [
+   "Mariehamn"
+  ],
+  "borders": [],
+  "latlng": [
+   60.116667,
+   19.9
+  ],
+  "independent": false,
+  "unMember": false
+ },
+ "AL": {
+  "cca3": "ALB",
+  "common": "Albania",
+  "official": "Republic of Albania",
+  "altSpellings": [
+   "AL",
+   "Shqipëri",
+   "Shqipëria",
+   "Shqipnia"
+  ],
+  "capital": [
+   "Tirana"
+  ],
+  "borders": [
+   "ME",
+   "GR",
+   "MK",
+   "XK"
+  ],
+  "latlng": [
+   41,
+   20
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "AD": {
+  "cca3": "AND",
+  "common": "Andorra",
+  "official": "Principality of Andorra",
+  "altSpellings": [
+   "AD",
+   "Principality of Andorra",
+   "Principat d'Andorra"
+  ],
+  "capital": [
+   "Andorra la Vella"
+  ],
+  "borders": [
+   "FR",
+   "ES"
+  ],
+  "latlng": [
+   42.5,
+   1.5
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "AE": {
+  "cca3": "ARE",
+  "common": "United Arab Emirates",
+  "official": "United Arab Emirates",
+  "altSpellings": [
+   "AE",
+   "UAE",
+   "Emirates"
+  ],
+  "capital": [
+   "Abu Dhabi"
+  ],
+  "borders": [
+   "OM",
+   "SA"
+  ],
+  "latlng": [
+   24,
+   54
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "AR": {
+  "cca3": "ARG",
+  "common": "Argentina",
+  "official": "Argentine Republic",
+  "altSpellings": [
+   "AR",
+   "Argentine Republic",
+   "República Argentina"
+  ],
+  "capital": [
+   "Buenos Aires"
+  ],
+  "borders": [
+   "BO",
+   "BR",
+   "CL",
+   "PY",
+   "UY"
+  ],
+  "latlng": [
+   -34,
+   -64
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "AM": {
+  "cca3": "ARM",
+  "common": "Armenia",
+  "official": "Republic of Armenia",
+  "altSpellings": [
+   "AM",
+   "Hayastan",
+   "Republic of Armenia",
+   "Հայաստանի Հանրապետություն"
+  ],
+  "capital": [
+   "Yerevan"
+  ],
+  "borders": [
+   "AZ",
+   "GE",
+   "IR",
+   "TR"
+  ],
+  "latlng": [
+   40,
+   45
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "AS": {
+  "cca3": "ASM",
+  "common": "American Samoa",
+  "official": "American Samoa",
+  "altSpellings": [
+   "AS",
+   "Amerika Sāmoa",
+   "Amelika Sāmoa",
+   "Sāmoa Amelika"
+  ],
+  "capital": [
+   "Pago Pago"
+  ],
+  "borders": [],
+  "latlng": [
+   -14.33333333,
+   -170
+  ],
+  "independent": false,
+  "unMember": false
+ },
+ "AG": {
+  "cca3": "ATG",
+  "common": "Antigua and Barbuda",
+  "official": "Antigua and Barbuda",
+  "altSpellings": [
+   "AG"
+  ],
+  "capital": [
+   "Saint John's"
+  ],
+  "borders": [],
+  "latlng": [
+   17.05,
+   -61.8
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "AU": {
+  "cca3": "AUS",
+  "common": "Australia",
+  "official": "Commonwealth of Australia",
+  "altSpellings": [
+   "AU"
+  ],
+  "capital": [
+   "Canberra"
+  ],
+  "borders": [],
+  "latlng": [
+   -27,
+   133
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "AT": {
+  "cca3": "AUT",
+  "common": "Austria",
+  "official": "Republic of Austria",
+  "altSpellings": [
+   "AT",
+   "Osterreich",
+   "Oesterreich"
+  ],
+  "capital": [
+   "Vienna"
+  ],
+  "borders": [
+   "CZ",
+   "DE",
+   "HU",
+   "IT",
+   "LI",
+   "SK",
+   "SI",
+   "CH"
+  ],
+  "latlng": [
+   47.33333333,
+   13.33333333
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "AZ": {
+  "cca3": "AZE",
+  "common": "Azerbaijan",
+  "official": "Republic of Azerbaijan",
+  "altSpellings": [
+   "AZ",
+   "Republic of Azerbaijan",
+   "Azərbaycan Respublikası"
+  ],
+  "capital": [
+   "Baku"
+  ],
+  "borders": [
+   "AM",
+   "GE",
+   "IR",
+   "RU",
+   "TR"
+  ],
+  "latlng": [
+   40.5,
+   47.5
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "BI": {
+  "cca3": "BDI",
+  "common": "Burundi",
+  "official": "Republic of Burundi",
+  "altSpellings": [
+   "BI",
+   "Republic of Burundi",
+   "Republika y'Uburundi",
+   "République du Burundi"
+  ],
+  "capital": [
+   "Gitega"
+  ],
+  "borders": [
+   "CD",
+   "RW",
+   "TZ"
+  ],
+  "latlng": [
+   -3.5,
+   30
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "BE": {
+  "cca3": "BEL",
+  "common": "Belgium",
+  "official": "Kingdom of Belgium",
+  "altSpellings": [
+   "BE",
+   "België",
+   "Belgie",
+   "Belgien",
+   "Belgique",
+   "Kingdom of Belgium",
+   "Koninkrijk België",
+   "Royaume de Belgique",
+   "Königreich Belgien"
+  ],
+  "capital": [
+   "Brussels"
+  ],
+  "borders": [
+   "FR",
+   "DE",
+   "LU",
+   "NL"
+  ],
+  "latlng": [
+   50.83333333,
+   4
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "BJ": {
+  "cca3": "BEN",
+  "common": "Benin",
+  "official": "Republic of Benin",
+  "altSpellings": [
+   "BJ",
+   "Republic of Benin",
+   "République du Bénin"
+  ],
+  "capital": [
+   "Porto-Novo"
+  ],
+  "borders": [
+   "BF",
+   "NE",
+   "NG",
+   "TG"
+  ],
+  "latlng": [
+   9.5,
+   2.25
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "BF": {
+  "cca3": "BFA",
+  "common": "Burkina Faso",
+  "official": "Burkina Faso",
+  "altSpellings": [
+   "BF"
+  ],
+  "capital": [
+   "Ouagadougou"
+  ],
+  "borders": [
+   "BJ",
+   "CI",
+   "GH",
+   "ML",
+   "NE",
+   "TG"
+  ],
+  "latlng": [
+   13,
+   -2
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "BD": {
+  "cca3": "BGD",
+  "common": "Bangladesh",
+  "official": "People's Republic of Bangladesh",
+  "altSpellings": [
+   "BD",
+   "People's Republic of Bangladesh",
+   "Gônôprôjatôntri Bangladesh"
+  ],
+  "capital": [
+   "Dhaka"
+  ],
+  "borders": [
+   "MM",
+   "IN"
+  ],
+  "latlng": [
+   24,
+   90
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "BG": {
+  "cca3": "BGR",
+  "common": "Bulgaria",
+  "official": "Republic of Bulgaria",
+  "altSpellings": [
+   "BG",
+   "Republic of Bulgaria",
+   "Република България"
+  ],
+  "capital": [
+   "Sofia"
+  ],
+  "borders": [
+   "GR",
+   "MK",
+   "RO",
+   "RS",
+   "TR"
+  ],
+  "latlng": [
+   43,
+   25
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "BH": {
+  "cca3": "BHR",
+  "common": "Bahrain",
+  "official": "Kingdom of Bahrain",
+  "altSpellings": [
+   "BH",
+   "Kingdom of Bahrain",
+   "Mamlakat al-Baḥrayn"
+  ],
+  "capital": [
+   "Manama"
+  ],
+  "borders": [],
+  "latlng": [
+   26,
+   50.55
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "BS": {
+  "cca3": "BHS",
+  "common": "Bahamas",
+  "official": "Commonwealth of the Bahamas",
+  "altSpellings": [
+   "BS",
+   "Commonwealth of the Bahamas"
+  ],
+  "capital": [
+   "Nassau"
+  ],
+  "borders": [],
+  "latlng": [
+   24.25,
+   -76
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "BA": {
+  "cca3": "BIH",
+  "common": "Bosnia and Herzegovina",
+  "official": "Bosnia and Herzegovina",
+  "altSpellings": [
+   "BA",
+   "Bosnia-Herzegovina",
+   "Босна и Херцеговина"
+  ],
+  "capital": [
+   "Sarajevo"
+  ],
+  "borders": [
+   "HR",
+   "ME",
+   "RS"
+  ],
+  "latlng": [
+   44,
+   18
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "BL": {
+  "cca3": "BLM",
+  "common": "Saint Barthélemy",
+  "official": "Collectivity of Saint Barthélemy",
+  "altSpellings": [
+   "BL",
+   "St. Barthelemy",
+   "Collectivity of Saint Barthélemy",
+   "Collectivité de Saint-Barthélemy"
+  ],
+  "capital": [
+   "Gustavia"
+  ],
+  "borders": [],
+  "latlng": [
+   18.5,
+   -63.41666666
+  ],
+  "independent": false,
+  "unMember": false
+ },
+ "SH": {
+  "cca3": "SHN",
+  "common": "Saint Helena, Ascension and Tristan da Cunha",
+  "official": "Saint Helena, Ascension and Tristan da Cunha",
+  "altSpellings": [
+   "Saint Helena",
+   "St. Helena, Ascension and Tristan da Cunha"
+  ],
+  "capital": [
+   "Jamestown"
+  ],
+  "borders": [],
+  "latlng": [
+   -15.95,
+   -5.72
+  ],
+  "independent": false,
+  "unMember": false
+ },
+ "BY": {
+  "cca3": "BLR",
+  "common": "Belarus",
+  "official": "Republic of Belarus",
+  "altSpellings": [
+   "BY",
+   "Bielaruś",
+   "Republic of Belarus",
+   "Белоруссия",
+   "Республика Белоруссия"
+  ],
+  "capital": [
+   "Minsk"
+  ],
+  "borders": [
+   "LV",
+   "LT",
+   "PL",
+   "RU",
+   "UA"
+  ],
+  "latlng": [
+   53,
+   28
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "BZ": {
+  "cca3": "BLZ",
+  "common": "Belize",
+  "official": "Belize",
+  "altSpellings": [
+   "BZ"
+  ],
+  "capital": [
+   "Belmopan"
+  ],
+  "borders": [
+   "GT",
+   "MX"
+  ],
+  "latlng": [
+   17.25,
+   -88.75
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "BM": {
+  "cca3": "BMU",
+  "common": "Bermuda",
+  "official": "Bermuda",
+  "altSpellings": [
+   "BM",
+   "The Islands of Bermuda",
+   "The Bermudas",
+   "Somers Isles"
+  ],
+  "capital": [
+   "Hamilton"
+  ],
+  "borders": [],
+  "latlng": [
+   32.33333333,
+   -64.75
+  ],
+  "independent": false,
+  "unMember": false
+ },
+ "BO": {
+  "cca3": "BOL",
+  "common": "Bolivia",
+  "official": "Plurinational State of Bolivia",
+  "altSpellings": [
+   "BO",
+   "Buliwya",
+   "Wuliwya",
+   "Bolivia, Plurinational State of",
+   "Plurinational State of Bolivia",
+   "Estado Plurinacional de Bolivia",
+   "Buliwya Mamallaqta",
+   "Wuliwya Suyu",
+   "Tetã Volívia"
+  ],
+  "capital": [
+   "Sucre"
+  ],
+  "borders": [
+   "AR",
+   "BR",
+   "CL",
+   "PY",
+   "PE"
+  ],
+  "latlng": [
+   -17,
+   -65
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "BQ": {
+  "cca3": "BES",
+  "common": "Caribbean Netherlands",
+  "official": "Bonaire, Sint Eustatius and Saba",
+  "altSpellings": [
+   "BES islands",
+   "Bonaire Sint Eustatius and Saba"
+  ],
+  "capital": [
+   "Kralendijk",
+   "Oranjestad",
+   "The Bottom"
+  ],
+  "borders": [],
+  "latlng": [
+   12.18,
+   -68.25
+  ],
+  "independent": false,
+  "unMember": false
+ },
+ "BR": {
+  "cca3": "BRA",
+  "common": "Brazil",
+  "official": "Federative Republic of Brazil",
+  "altSpellings": [
+   "BR",
+   "Brasil",
+   "Federative Republic of Brazil",
+   "República Federativa do Brasil"
+  ],
+  "capital": [
+   "Brasília"
+  ],
+  "borders": [
+   "AR",
+   "BO",
+   "CO",
+   "GF",
+   "GY",
+   "PY",
+   "PE",
+   "SR",
+   "UY",
+   "VE"
+  ],
+  "latlng": [
+   -10,
+   -55
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "BB": {
+  "cca3": "BRB",
+  "common": "Barbados",
+  "official": "Barbados",
+  "altSpellings": [
+   "BB"
+  ],
+  "capital": [
+   "Bridgetown"
+  ],
+  "borders": [],
+  "latlng": [
+   13.16666666,
+   -59.53333333
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "BN": {
+  "cca3": "BRN",
+  "common": "Brunei",
+  "official": "Nation of Brunei, Abode of Peace",
+  "altSpellings": [
+   "BN",
+   "Brunei Darussalam",
+   "Nation of Brunei",
+   "the Abode of Peace"
+  ],
+  "capital": [
+   "Bandar Seri Begawan"
+  ],
+  "borders": [
+   "MY"
+  ],
+  "latlng": [
+   4.5,
+   114.66666666
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "BT": {
+  "cca3": "BTN",
+  "common": "Bhutan",
+  "official": "Kingdom of Bhutan",
+  "altSpellings": [
+   "BT",
+   "Kingdom of Bhutan"
+  ],
+  "capital": [
+   "Thimphu"
+  ],
+  "borders": [
+   "CN",
+   "IN"
+  ],
+  "latlng": [
+   27.5,
+   90.5
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "BW": {
+  "cca3": "BWA",
+  "common": "Botswana",
+  "official": "Republic of Botswana",
+  "altSpellings": [
+   "BW",
+   "Republic of Botswana",
+   "Lefatshe la Botswana"
+  ],
+  "capital": [
+   "Gaborone"
+  ],
+  "borders": [
+   "NA",
+   "ZA",
+   "ZM",
+   "ZW"
+  ],
+  "latlng": [
+   -22,
+   24
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "CF": {
+  "cca3": "CAF",
+  "common": "Central African Republic",
+  "official": "Central African Republic",
+  "altSpellings": [
+   "CF",
+   "Central African Republic",
+   "République centrafricaine"
+  ],
+  "capital": [
+   "Bangui"
+  ],
+  "borders": [
+   "CM",
+   "TD",
+   "CD",
+   "CG",
+   "SS",
+   "SD"
+  ],
+  "latlng": [
+   7,
+   21
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "CA": {
+  "cca3": "CAN",
+  "common": "Canada",
+  "official": "Canada",
+  "altSpellings": [
+   "CA"
+  ],
+  "capital": [
+   "Ottawa"
+  ],
+  "borders": [
+   "US"
+  ],
+  "latlng": [
+   60,
+   -95
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "CC": {
+  "cca3": "CCK",
+  "common": "Cocos (Keeling) Islands",
+  "official": "Territory of the Cocos (Keeling) Islands",
+  "altSpellings": [
+   "CC",
+   "Keeling Islands",
+   "Cocos Islands"
+  ],
+  "capital": [
+   "West Island"
+  ],
+  "borders": [],
+  "latlng": [
+   -12.5,
+   96.83333333
+  ],
+  "independent": false,
+  "unMember": false
+ },
+ "CH": {
+  "cca3": "CHE",
+  "common": "Switzerland",
+  "official": "Swiss Confederation",
+  "altSpellings": [
+   "CH",
+   "Swiss Confederation",
+   "Schweiz",
+   "Suisse",
+   "Svizzera",
+   "Svizra"
+  ],
+  "capital": [
+   "Bern"
+  ],
+  "borders": [
+   "AT",
+   "FR",
+   "IT",
+   "LI",
+   "DE"
+  ],
+  "latlng": [
+   47,
+   8
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "CL": {
+  "cca3": "CHL",
+  "common": "Chile",
+  "official": "Republic of Chile",
+  "altSpellings": [
+   "CL",
+   "Republic of Chile",
+   "República de Chile"
+  ],
+  "capital": [
+   "Santiago"
+  ],
+  "borders": [
+   "AR",
+   "BO",
+   "PE"
+  ],
+  "latlng": [
+   -30,
+   -71
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "CN": {
+  "cca3": "CHN",
+  "common": "China",
+  "official": "People's Republic of China",
+  "altSpellings": [
+   "CN",
+   "Zhōngguó",
+   "Zhongguo",
+   "Zhonghua",
+   "People's Republic of China",
+   "中华人民共和国",
+   "Zhōnghuá Rénmín Gònghéguó"
+  ],
+  "capital": [
+   "Beijing"
+  ],
+  "borders": [
+   "AF",
+   "BT",
+   "MM",
+   "HK",
+   "IN",
+   "KZ",
+   "NP",
+   "KP",
+   "KG",
+   "LA",
+   "MO",
+   "MN",
+   "PK",
+   "RU",
+   "TJ",
+   "VN"
+  ],
+  "latlng": [
+   35,
+   105
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "CI": {
+  "cca3": "CIV",
+  "common": "Ivory Coast",
+  "official": "Republic of Côte d'Ivoire",
+  "altSpellings": [
+   "CI",
+   "Côte d'Ivoire",
+   "Cote d'Ivoire",
+   "Ivory Coast",
+   "Republic of Côte d'Ivoire",
+   "République de Côte d'Ivoire"
+  ],
+  "capital": [
+   "Yamoussoukro"
+  ],
+  "borders": [
+   "BF",
+   "GH",
+   "GN",
+   "LR",
+   "ML"
+  ],
+  "latlng": [
+   8,
+   -5
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "CM": {
+  "cca3": "CMR",
+  "common": "Cameroon",
+  "official": "Republic of Cameroon",
+  "altSpellings": [
+   "CM",
+   "Republic of Cameroon",
+   "République du Cameroun"
+  ],
+  "capital": [
+   "Yaoundé"
+  ],
+  "borders": [
+   "CF",
+   "TD",
+   "CG",
+   "GQ",
+   "GA",
+   "NG"
+  ],
+  "latlng": [
+   6,
+   12
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "CD": {
+  "cca3": "COD",
+  "common": "DR Congo",
+  "official": "Democratic Republic of the Congo",
+  "altSpellings": [
+   "CD",
+   "DR Congo",
+   "Congo-Kinshasa",
+   "Congo, the Democratic Republic of the",
+   "Democratic Republic of Congo",
+   "DRC"
+  ],
+  "capital": [
+   "Kinshasa"
+  ],
+  "borders": [
+   "AO",
+   "BI",
+   "CF",
+   "CG",
+   "RW",
+   "SS",
+   "TZ",
+   "UG",
+   "ZM"
+  ],
+  "latlng": [
+   0,
+   25
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "CG": {
+  "cca3": "COG",
+  "common": "Congo",
+  "official": "Republic of the Congo",
+  "altSpellings": [
+   "CG",
+   "Congo",
+   "Congo-Brazzaville"
+  ],
+  "capital": [
+   "Brazzaville"
+  ],
+  "borders": [
+   "AO",
+   "CM",
+   "CF",
+   "CD",
+   "GA"
+  ],
+  "latlng": [
+   -1,
+   15
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "CK": {
+  "cca3": "COK",
+  "common": "Cook Islands",
+  "official": "Cook Islands",
+  "altSpellings": [
+   "CK",
+   "Kūki 'Āirani"
+  ],
+  "capital": [
+   "Avarua"
+  ],
+  "borders": [],
+  "latlng": [
+   -21.23333333,
+   -159.76666666
+  ],
+  "independent": false,
+  "unMember": false
+ },
+ "CO": {
+  "cca3": "COL",
+  "common": "Colombia",
+  "official": "Republic of Colombia",
+  "altSpellings": [
+   "CO",
+   "Republic of Colombia",
+   "República de Colombia"
+  ],
+  "capital": [
+   "Bogotá"
+  ],
+  "borders": [
+   "BR",
+   "EC",
+   "PA",
+   "PE",
+   "VE"
+  ],
+  "latlng": [
+   4,
+   -72
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "KM": {
+  "cca3": "COM",
+  "common": "Comoros",
+  "official": "Union of the Comoros",
+  "altSpellings": [
+   "KM",
+   "Union of the Comoros",
+   "Union des Comores",
+   "Udzima wa Komori",
+   "al-Ittiḥād al-Qumurī"
+  ],
+  "capital": [
+   "Moroni"
+  ],
+  "borders": [],
+  "latlng": [
+   -12.16666666,
+   44.25
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "CV": {
+  "cca3": "CPV",
+  "common": "Cape Verde",
+  "official": "Republic of Cabo Verde",
+  "altSpellings": [
+   "CV",
+   "Republic of Cabo Verde",
+   "República de Cabo Verde"
+  ],
+  "capital": [
+   "Praia"
+  ],
+  "borders": [],
+  "latlng": [
+   16,
+   -24
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "CR": {
+  "cca3": "CRI",
+  "common": "Costa Rica",
+  "official": "Republic of Costa Rica",
+  "altSpellings": [
+   "CR",
+   "Republic of Costa Rica",
+   "República de Costa Rica"
+  ],
+  "capital": [
+   "San José"
+  ],
+  "borders": [
+   "NI",
+   "PA"
+  ],
+  "latlng": [
+   10,
+   -84
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "CU": {
+  "cca3": "CUB",
+  "common": "Cuba",
+  "official": "Republic of Cuba",
+  "altSpellings": [
+   "CU",
+   "Republic of Cuba",
+   "República de Cuba"
+  ],
+  "capital": [
+   "Havana"
+  ],
+  "borders": [],
+  "latlng": [
+   21.5,
+   -80
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "CW": {
+  "cca3": "CUW",
+  "common": "Curaçao",
+  "official": "Country of Curaçao",
+  "altSpellings": [
+   "CW",
+   "Curacao",
+   "Kòrsou",
+   "Country of Curaçao",
+   "Land Curaçao",
+   "Pais Kòrsou"
+  ],
+  "capital": [
+   "Willemstad"
+  ],
+  "borders": [],
+  "latlng": [
+   12.116667,
+   -68.933333
+  ],
+  "independent": false,
+  "unMember": false
+ },
+ "CX": {
+  "cca3": "CXR",
+  "common": "Christmas Island",
+  "official": "Territory of Christmas Island",
+  "altSpellings": [
+   "CX",
+   "Territory of Christmas Island"
+  ],
+  "capital": [
+   "Flying Fish Cove"
+  ],
+  "borders": [],
+  "latlng": [
+   -10.5,
+   105.66666666
+  ],
+  "independent": false,
+  "unMember": false
+ },
+ "KY": {
+  "cca3": "CYM",
+  "common": "Cayman Islands",
+  "official": "Cayman Islands",
+  "altSpellings": [
+   "KY"
+  ],
+  "capital": [
+   "George Town"
+  ],
+  "borders": [],
+  "latlng": [
+   19.5,
+   -80.5
+  ],
+  "independent": false,
+  "unMember": false
+ },
+ "CY": {
+  "cca3": "CYP",
+  "common": "Cyprus",
+  "official": "Republic of Cyprus",
+  "altSpellings": [
+   "CY",
+   "Kýpros",
+   "Kıbrıs",
+   "Republic of Cyprus",
+   "Κυπριακή Δημοκρατία",
+   "Kıbrıs Cumhuriyeti"
+  ],
+  "capital": [
+   "Nicosia"
+  ],
+  "borders": [],
+  "latlng": [
+   35,
+   33
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "CZ": {
+  "cca3": "CZE",
+  "common": "Czechia",
+  "official": "Czech Republic",
+  "altSpellings": [
+   "CZ",
+   "Česká republika",
+   "Česko"
+  ],
+  "capital": [
+   "Prague"
+  ],
+  "borders": [
+   "AT",
+   "DE",
+   "PL",
+   "SK"
+  ],
+  "latlng": [
+   49.75,
+   15.5
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "DE": {
+  "cca3": "DEU",
+  "common": "Germany",
+  "official": "Federal Republic of Germany",
+  "altSpellings": [
+   "DE",
+   "Federal Republic of Germany",
+   "Bundesrepublik Deutschland"
+  ],
+  "capital": [
+   "Berlin"
+  ],
+  "borders": [
+   "AT",
+   "BE",
+   "CZ",
+   "DK",
+   "FR",
+   "LU",
+   "NL",
+   "PL",
+   "CH"
+  ],
+  "latlng": [
+   51,
+   9
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "DJ": {
+  "cca3": "DJI",
+  "common": "Djibouti",
+  "official": "Republic of Djibouti",
+  "altSpellings": [
+   "DJ",
+   "Jabuuti",
+   "Gabuuti",
+   "Republic of Djibouti",
+   "République de Djibouti",
+   "Gabuutih Ummuuno",
+   "Jamhuuriyadda Jabuuti"
+  ],
+  "capital": [
+   "Djibouti"
+  ],
+  "borders": [
+   "ER",
+   "ET",
+   "SO"
+  ],
+  "latlng": [
+   11.5,
+   43
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "DM": {
+  "cca3": "DMA",
+  "common": "Dominica",
+  "official": "Commonwealth of Dominica",
+  "altSpellings": [
+   "DM",
+   "Dominique",
+   "Wai‘tu kubuli",
+   "Commonwealth of Dominica"
+  ],
+  "capital": [
+   "Roseau"
+  ],
+  "borders": [],
+  "latlng": [
+   15.41666666,
+   -61.33333333
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "DK": {
+  "cca3": "DNK",
+  "common": "Denmark",
+  "official": "Kingdom of Denmark",
+  "altSpellings": [
+   "DK",
+   "Danmark",
+   "Kingdom of Denmark",
+   "Kongeriget Danmark"
+  ],
+  "capital": [
+   "Copenhagen"
+  ],
+  "borders": [
+   "DE"
+  ],
+  "latlng": [
+   56,
+   10
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "DO": {
+  "cca3": "DOM",
+  "common": "Dominican Republic",
+  "official": "Dominican Republic",
+  "altSpellings": [
+   "DO"
+  ],
+  "capital": [
+   "Santo Domingo"
+  ],
+  "borders": [
+   "HT"
+  ],
+  "latlng": [
+   19,
+   -70.66666666
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "DZ": {
+  "cca3": "DZA",
+  "common": "Algeria",
+  "official": "People's Democratic Republic of Algeria",
+  "altSpellings": [
+   "DZ",
+   "Dzayer",
+   "Algérie"
+  ],
+  "capital": [
+   "Algiers"
+  ],
+  "borders": [
+   "TN",
+   "LY",
+   "NE",
+   "EH",
+   "MR",
+   "ML",
+   "MA"
+  ],
+  "latlng": [
+   28,
+   3
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "EC": {
+  "cca3": "ECU",
+  "common": "Ecuador",
+  "official": "Republic of Ecuador",
+  "altSpellings": [
+   "EC",
+   "Republic of Ecuador",
+   "República del Ecuador"
+  ],
+  "capital": [
+   "Quito"
+  ],
+  "borders": [
+   "CO",
+   "PE"
+  ],
+  "latlng": [
+   -2,
+   -77.5
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "EG": {
+  "cca3": "EGY",
+  "common": "Egypt",
+  "official": "Arab Republic of Egypt",
+  "altSpellings": [
+   "EG",
+   "Arab Republic of Egypt"
+  ],
+  "capital": [
+   "Cairo"
+  ],
+  "borders": [
+   "IL",
+   "LY",
+   "PS",
+   "SD"
+  ],
+  "latlng": [
+   27,
+   30
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "ER": {
+  "cca3": "ERI",
+  "common": "Eritrea",
+  "official": "State of Eritrea",
+  "altSpellings": [
+   "ER",
+   "State of Eritrea",
+   "ሃገረ ኤርትራ",
+   "Dawlat Iritriyá",
+   "ʾErtrā",
+   "Iritriyā"
+  ],
+  "capital": [
+   "Asmara"
+  ],
+  "borders": [
+   "DJ",
+   "ET",
+   "SD"
+  ],
+  "latlng": [
+   15,
+   39
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "EH": {
+  "cca3": "ESH",
+  "common": "Western Sahara",
+  "official": "Sahrawi Arab Democratic Republic",
+  "altSpellings": [
+   "EH",
+   "Taneẓroft Tutrimt"
+  ],
+  "capital": [
+   "El Aaiún"
+  ],
+  "borders": [
+   "DZ",
+   "MR",
+   "MA"
+  ],
+  "latlng": [
+   24.5,
+   -13
+  ],
+  "independent": false,
+  "unMember": false
+ },
+ "ES": {
+  "cca3": "ESP",
+  "common": "Spain",
+  "official": "Kingdom of Spain",
+  "altSpellings": [
+   "ES",
+   "Kingdom of Spain",
+   "Reino de España"
+  ],
+  "capital": [
+   "Madrid"
+  ],
+  "borders": [
+   "AD",
+   "FR",
+   "GI",
+   "PT",
+   "MA"
+  ],
+  "latlng": [
+   40,
+   -4
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "EE": {
+  "cca3": "EST",
+  "common": "Estonia",
+  "official": "Republic of Estonia",
+  "altSpellings": [
+   "EE",
+   "Eesti",
+   "Republic of Estonia",
+   "Eesti Vabariik"
+  ],
+  "capital": [
+   "Tallinn"
+  ],
+  "borders": [
+   "LV",
+   "RU"
+  ],
+  "latlng": [
+   59,
+   26
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "ET": {
+  "cca3": "ETH",
+  "common": "Ethiopia",
+  "official": "Federal Democratic Republic of Ethiopia",
+  "altSpellings": [
+   "ET",
+   "ʾĪtyōṗṗyā",
+   "Federal Democratic Republic of Ethiopia",
+   "የኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ"
+  ],
+  "capital": [
+   "Addis Ababa"
+  ],
+  "borders": [
+   "DJ",
+   "ER",
+   "KE",
+   "SO",
+   "SS",
+   "SD"
+  ],
+  "latlng": [
+   8,
+   38
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "FI": {
+  "cca3": "FIN",
+  "common": "Finland",
+  "official": "Republic of Finland",
+  "altSpellings": [
+   "FI",
+   "Suomi",
+   "Republic of Finland",
+   "Suomen tasavalta",
+   "Republiken Finland"
+  ],
+  "capital": [
+   "Helsinki"
+  ],
+  "borders": [
+   "NO",
+   "SE",
+   "RU"
+  ],
+  "latlng": [
+   64,
+   26
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "FJ": {
+  "cca3": "FJI",
+  "common": "Fiji",
+  "official": "Republic of Fiji",
+  "altSpellings": [
+   "FJ",
+   "Viti",
+   "Republic of Fiji",
+   "Matanitu ko Viti",
+   "Fijī Gaṇarājya"
+  ],
+  "capital": [
+   "Suva"
+  ],
+  "borders": [],
+  "latlng": [
+   -18,
+   175
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "FK": {
+  "cca3": "FLK",
+  "common": "Falkland Islands",
+  "official": "Falkland Islands",
+  "altSpellings": [
+   "FK",
+   "Islas Malvinas",
+   "Falkland Islands (Malvinas)"
+  ],
+  "capital": [
+   "Stanley"
+  ],
+  "borders": [],
+  "latlng": [
+   -51.75,
+   -59
+  ],
+  "independent": false,
+  "unMember": false
+ },
+ "FR": {
+  "cca3": "FRA",
+  "common": "France",
+  "official": "French Republic",
+  "altSpellings": [
+   "FR",
+   "French Republic",
+   "République française"
+  ],
+  "capital": [
+   "Paris"
+  ],
+  "borders": [
+   "AD",
+   "BE",
+   "DE",
+   "IT",
+   "LU",
+   "MC",
+   "ES",
+   "CH"
+  ],
+  "latlng": [
+   46,
+   2
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "FO": {
+  "cca3": "FRO",
+  "common": "Faroe Islands",
+  "official": "Faroe Islands",
+  "altSpellings": [
+   "FO",
+   "Føroyar",
+   "Færøerne",
+   "Faeroe Islands"
+  ],
+  "capital": [
+   "Tórshavn"
+  ],
+  "borders": [],
+  "latlng": [
+   62,
+   -7
+  ],
+  "independent": false,
+  "unMember": false
+ },
+ "FM": {
+  "cca3": "FSM",
+  "common": "Micronesia",
+  "official": "Federated States of Micronesia",
+  "altSpellings": [
+   "FM",
+   "Federated States of Micronesia",
+   "Micronesia, Federated States of"
+  ],
+  "capital": [
+   "Palikir"
+  ],
+  "borders": [],
+  "latlng": [
+   6.91666666,
+   158.25
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "GA": {
+  "cca3": "GAB",
+  "common": "Gabon",
+  "official": "Gabonese Republic",
+  "altSpellings": [
+   "GA",
+   "Gabonese Republic",
+   "République Gabonaise"
+  ],
+  "capital": [
+   "Libreville"
+  ],
+  "borders": [
+   "CM",
+   "CG",
+   "GQ"
+  ],
+  "latlng": [
+   -1,
+   11.75
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "GB": {
+  "cca3": "GBR",
+  "common": "United Kingdom",
+  "official": "United Kingdom of Great Britain and Northern Ireland",
+  "altSpellings": [
+   "GB",
+   "UK",
+   "Great Britain"
+  ],
+  "capital": [
+   "London"
+  ],
+  "borders": [
+   "IE"
+  ],
+  "latlng": [
+   54,
+   -2
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "GE": {
+  "cca3": "GEO",
+  "common": "Georgia",
+  "official": "Georgia",
+  "altSpellings": [
+   "GE",
+   "Sakartvelo"
+  ],
+  "capital": [
+   "Tbilisi"
+  ],
+  "borders": [
+   "AM",
+   "AZ",
+   "RU",
+   "TR"
+  ],
+  "latlng": [
+   42,
+   43.5
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "GG": {
+  "cca3": "GGY",
+  "common": "Guernsey",
+  "official": "Bailiwick of Guernsey",
+  "altSpellings": [
+   "GG",
+   "Bailiwick of Guernsey",
+   "Bailliage de Guernesey"
+  ],
+  "capital": [
+   "St. Peter Port"
+  ],
+  "borders": [],
+  "latlng": [
+   49.46666666,
+   -2.58333333
+  ],
+  "independent": false,
+  "unMember": false
+ },
+ "GH": {
+  "cca3": "GHA",
+  "common": "Ghana",
+  "official": "Republic of Ghana",
+  "altSpellings": [
+   "GH"
+  ],
+  "capital": [
+   "Accra"
+  ],
+  "borders": [
+   "BF",
+   "CI",
+   "TG"
+  ],
+  "latlng": [
+   8,
+   -2
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "GI": {
+  "cca3": "GIB",
+  "common": "Gibraltar",
+  "official": "Gibraltar",
+  "altSpellings": [
+   "GI"
+  ],
+  "capital": [
+   "Gibraltar"
+  ],
+  "borders": [
+   "ES"
+  ],
+  "latlng": [
+   36.13333333,
+   -5.35
+  ],
+  "independent": false,
+  "unMember": false
+ },
+ "GN": {
+  "cca3": "GIN",
+  "common": "Guinea",
+  "official": "Republic of Guinea",
+  "altSpellings": [
+   "GN",
+   "Republic of Guinea",
+   "République de Guinée"
+  ],
+  "capital": [
+   "Conakry"
+  ],
+  "borders": [
+   "CI",
+   "GW",
+   "LR",
+   "ML",
+   "SN",
+   "SL"
+  ],
+  "latlng": [
+   11,
+   -10
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "GP": {
+  "cca3": "GLP",
+  "common": "Guadeloupe",
+  "official": "Guadeloupe",
+  "altSpellings": [
+   "GP",
+   "Gwadloup"
+  ],
+  "capital": [
+   "Basse-Terre"
+  ],
+  "borders": [],
+  "latlng": [
+   16.25,
+   -61.583333
+  ],
+  "independent": false,
+  "unMember": false
+ },
+ "GM": {
+  "cca3": "GMB",
+  "common": "Gambia",
+  "official": "Republic of the Gambia",
+  "altSpellings": [
+   "GM",
+   "Republic of the Gambia"
+  ],
+  "capital": [
+   "Banjul"
+  ],
+  "borders": [
+   "SN"
+  ],
+  "latlng": [
+   13.46666666,
+   -16.56666666
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "GW": {
+  "cca3": "GNB",
+  "common": "Guinea-Bissau",
+  "official": "Republic of Guinea-Bissau",
+  "altSpellings": [
+   "GW",
+   "Republic of Guinea-Bissau",
+   "República da Guiné-Bissau"
+  ],
+  "capital": [
+   "Bissau"
+  ],
+  "borders": [
+   "GN",
+   "SN"
+  ],
+  "latlng": [
+   12,
+   -15
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "GQ": {
+  "cca3": "GNQ",
+  "common": "Equatorial Guinea",
+  "official": "Republic of Equatorial Guinea",
+  "altSpellings": [
+   "GQ",
+   "Republic of Equatorial Guinea",
+   "República de Guinea Ecuatorial",
+   "République de Guinée équatoriale",
+   "República da Guiné Equatorial"
+  ],
+  "capital": [
+   "Ciudad de la Paz"
+  ],
+  "borders": [
+   "CM",
+   "GA"
+  ],
+  "latlng": [
+   2,
+   10
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "GR": {
+  "cca3": "GRC",
+  "common": "Greece",
+  "official": "Hellenic Republic",
+  "altSpellings": [
+   "GR",
+   "Elláda",
+   "Hellenic Republic",
+   "Ελληνική Δημοκρατία"
+  ],
+  "capital": [
+   "Athens"
+  ],
+  "borders": [
+   "AL",
+   "BG",
+   "TR",
+   "MK"
+  ],
+  "latlng": [
+   39,
+   22
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "GD": {
+  "cca3": "GRD",
+  "common": "Grenada",
+  "official": "Grenada",
+  "altSpellings": [
+   "GD"
+  ],
+  "capital": [
+   "St. George's"
+  ],
+  "borders": [],
+  "latlng": [
+   12.11666666,
+   -61.66666666
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "GL": {
+  "cca3": "GRL",
+  "common": "Greenland",
+  "official": "Greenland",
+  "altSpellings": [
+   "GL",
+   "Grønland"
+  ],
+  "capital": [
+   "Nuuk"
+  ],
+  "borders": [],
+  "latlng": [
+   72,
+   -40
+  ],
+  "independent": false,
+  "unMember": false
+ },
+ "GT": {
+  "cca3": "GTM",
+  "common": "Guatemala",
+  "official": "Republic of Guatemala",
+  "altSpellings": [
+   "GT"
+  ],
+  "capital": [
+   "Guatemala City"
+  ],
+  "borders": [
+   "BZ",
+   "SV",
+   "HN",
+   "MX"
+  ],
+  "latlng": [
+   15.5,
+   -90.25
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "GF": {
+  "cca3": "GUF",
+  "common": "French Guiana",
+  "official": "Guiana",
+  "altSpellings": [
+   "GF",
+   "Guiana",
+   "Guyane"
+  ],
+  "capital": [
+   "Cayenne"
+  ],
+  "borders": [
+   "BR",
+   "SR"
+  ],
+  "latlng": [
+   4,
+   -53
+  ],
+  "independent": false,
+  "unMember": false
+ },
+ "GU": {
+  "cca3": "GUM",
+  "common": "Guam",
+  "official": "Guam",
+  "altSpellings": [
+   "GU",
+   "Guåhån"
+  ],
+  "capital": [
+   "Hagåtña"
+  ],
+  "borders": [],
+  "latlng": [
+   13.46666666,
+   144.78333333
+  ],
+  "independent": false,
+  "unMember": false
+ },
+ "GY": {
+  "cca3": "GUY",
+  "common": "Guyana",
+  "official": "Co-operative Republic of Guyana",
+  "altSpellings": [
+   "GY",
+   "Co-operative Republic of Guyana"
+  ],
+  "capital": [
+   "Georgetown"
+  ],
+  "borders": [
+   "BR",
+   "SR",
+   "VE"
+  ],
+  "latlng": [
+   5,
+   -59
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "HK": {
+  "cca3": "HKG",
+  "common": "Hong Kong",
+  "official": "Hong Kong Special Administrative Region of the People's Republic of China",
+  "altSpellings": [
+   "HK"
+  ],
+  "capital": [
+   "City of Victoria"
+  ],
+  "borders": [
+   "CN"
+  ],
+  "latlng": [
+   22.267,
+   114.188
+  ],
+  "independent": false,
+  "unMember": false
+ },
+ "HN": {
+  "cca3": "HND",
+  "common": "Honduras",
+  "official": "Republic of Honduras",
+  "altSpellings": [
+   "HN",
+   "Republic of Honduras",
+   "República de Honduras"
+  ],
+  "capital": [
+   "Tegucigalpa"
+  ],
+  "borders": [
+   "GT",
+   "SV",
+   "NI"
+  ],
+  "latlng": [
+   15,
+   -86.5
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "HR": {
+  "cca3": "HRV",
+  "common": "Croatia",
+  "official": "Republic of Croatia",
+  "altSpellings": [
+   "HR",
+   "Hrvatska",
+   "Republic of Croatia",
+   "Republika Hrvatska"
+  ],
+  "capital": [
+   "Zagreb"
+  ],
+  "borders": [
+   "BA",
+   "HU",
+   "ME",
+   "RS",
+   "SI"
+  ],
+  "latlng": [
+   45.16666666,
+   15.5
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "HT": {
+  "cca3": "HTI",
+  "common": "Haiti",
+  "official": "Republic of Haiti",
+  "altSpellings": [
+   "HT",
+   "Republic of Haiti",
+   "République d'Haïti",
+   "Repiblik Ayiti"
+  ],
+  "capital": [
+   "Port-au-Prince"
+  ],
+  "borders": [
+   "DO"
+  ],
+  "latlng": [
+   19,
+   -72.41666666
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "HU": {
+  "cca3": "HUN",
+  "common": "Hungary",
+  "official": "Hungary",
+  "altSpellings": [
+   "HU"
+  ],
+  "capital": [
+   "Budapest"
+  ],
+  "borders": [
+   "AT",
+   "HR",
+   "RO",
+   "RS",
+   "SK",
+   "SI",
+   "UA"
+  ],
+  "latlng": [
+   47,
+   20
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "ID": {
+  "cca3": "IDN",
+  "common": "Indonesia",
+  "official": "Republic of Indonesia",
+  "altSpellings": [
+   "ID",
+   "Republic of Indonesia",
+   "Republik Indonesia"
+  ],
+  "capital": [
+   "Jakarta"
+  ],
+  "borders": [
+   "TL",
+   "MY",
+   "PG"
+  ],
+  "latlng": [
+   -5,
+   120
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "IM": {
+  "cca3": "IMN",
+  "common": "Isle of Man",
+  "official": "Isle of Man",
+  "altSpellings": [
+   "IM",
+   "Ellan Vannin",
+   "Mann",
+   "Mannin"
+  ],
+  "capital": [
+   "Douglas"
+  ],
+  "borders": [],
+  "latlng": [
+   54.25,
+   -4.5
+  ],
+  "independent": false,
+  "unMember": false
+ },
+ "IN": {
+  "cca3": "IND",
+  "common": "India",
+  "official": "Republic of India",
+  "altSpellings": [
+   "IN",
+   "Bhārat",
+   "Republic of India",
+   "Bharat Ganrajya",
+   "இந்தியா"
+  ],
+  "capital": [
+   "New Delhi"
+  ],
+  "borders": [
+   "BD",
+   "BT",
+   "MM",
+   "CN",
+   "NP",
+   "PK"
+  ],
+  "latlng": [
+   20,
+   77
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "IE": {
+  "cca3": "IRL",
+  "common": "Ireland",
+  "official": "Republic of Ireland",
+  "altSpellings": [
+   "IE",
+   "Éire",
+   "Republic of Ireland",
+   "Poblacht na hÉireann"
+  ],
+  "capital": [
+   "Dublin"
+  ],
+  "borders": [
+   "GB"
+  ],
+  "latlng": [
+   53,
+   -8
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "IR": {
+  "cca3": "IRN",
+  "common": "Iran",
+  "official": "Islamic Republic of Iran",
+  "altSpellings": [
+   "IR",
+   "Islamic Republic of Iran",
+   "Iran, Islamic Republic of",
+   "Jomhuri-ye Eslāmi-ye Irān"
+  ],
+  "capital": [
+   "Tehran"
+  ],
+  "borders": [
+   "AF",
+   "AM",
+   "AZ",
+   "IQ",
+   "PK",
+   "TR",
+   "TM"
+  ],
+  "latlng": [
+   32,
+   53
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "IQ": {
+  "cca3": "IRQ",
+  "common": "Iraq",
+  "official": "Republic of Iraq",
+  "altSpellings": [
+   "IQ",
+   "Republic of Iraq",
+   "Jumhūriyyat al-‘Irāq"
+  ],
+  "capital": [
+   "Baghdad"
+  ],
+  "borders": [
+   "IR",
+   "JO",
+   "KW",
+   "SA",
+   "SY",
+   "TR"
+  ],
+  "latlng": [
+   33,
+   44
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "IS": {
+  "cca3": "ISL",
+  "common": "Iceland",
+  "official": "Iceland",
+  "altSpellings": [
+   "IS",
+   "Island",
+   "Republic of Iceland",
+   "Lýðveldið Ísland"
+  ],
+  "capital": [
+   "Reykjavik"
+  ],
+  "borders": [],
+  "latlng": [
+   65,
+   -18
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "IL": {
+  "cca3": "ISR",
+  "common": "Israel",
+  "official": "State of Israel",
+  "altSpellings": [
+   "IL",
+   "State of Israel",
+   "Medīnat Yisrā'el"
+  ],
+  "capital": [
+   "Jerusalem"
+  ],
+  "borders": [
+   "EG",
+   "JO",
+   "LB",
+   "PS",
+   "SY"
+  ],
+  "latlng": [
+   31.47,
+   35.13
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "IT": {
+  "cca3": "ITA",
+  "common": "Italy",
+  "official": "Italian Republic",
+  "altSpellings": [
+   "IT",
+   "Italian Republic",
+   "Repubblica italiana"
+  ],
+  "capital": [
+   "Rome"
+  ],
+  "borders": [
+   "AT",
+   "FR",
+   "SM",
+   "SI",
+   "CH",
+   "VA"
+  ],
+  "latlng": [
+   42.83333333,
+   12.83333333
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "JM": {
+  "cca3": "JAM",
+  "common": "Jamaica",
+  "official": "Jamaica",
+  "altSpellings": [
+   "JM"
+  ],
+  "capital": [
+   "Kingston"
+  ],
+  "borders": [],
+  "latlng": [
+   18.25,
+   -77.5
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "JE": {
+  "cca3": "JEY",
+  "common": "Jersey",
+  "official": "Bailiwick of Jersey",
+  "altSpellings": [
+   "JE",
+   "Bailiwick of Jersey",
+   "Bailliage de Jersey",
+   "Bailliage dé Jèrri"
+  ],
+  "capital": [
+   "Saint Helier"
+  ],
+  "borders": [],
+  "latlng": [
+   49.25,
+   -2.16666666
+  ],
+  "independent": false,
+  "unMember": false
+ },
+ "JO": {
+  "cca3": "JOR",
+  "common": "Jordan",
+  "official": "Hashemite Kingdom of Jordan",
+  "altSpellings": [
+   "JO",
+   "Hashemite Kingdom of Jordan",
+   "al-Mamlakah al-Urdunīyah al-Hāshimīyah"
+  ],
+  "capital": [
+   "Amman"
+  ],
+  "borders": [
+   "IQ",
+   "IL",
+   "PS",
+   "SA",
+   "SY"
+  ],
+  "latlng": [
+   31,
+   36
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "JP": {
+  "cca3": "JPN",
+  "common": "Japan",
+  "official": "Japan",
+  "altSpellings": [
+   "JP",
+   "Nippon",
+   "Nihon"
+  ],
+  "capital": [
+   "Tokyo"
+  ],
+  "borders": [],
+  "latlng": [
+   36,
+   138
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "KZ": {
+  "cca3": "KAZ",
+  "common": "Kazakhstan",
+  "official": "Republic of Kazakhstan",
+  "altSpellings": [
+   "KZ",
+   "Qazaqstan",
+   "Казахстан",
+   "Republic of Kazakhstan",
+   "Қазақстан Республикасы",
+   "Qazaqstan Respublïkası",
+   "Республика Казахстан",
+   "Respublika Kazakhstan"
+  ],
+  "capital": [
+   "Astana"
+  ],
+  "borders": [
+   "CN",
+   "KG",
+   "RU",
+   "TM",
+   "UZ"
+  ],
+  "latlng": [
+   48,
+   68
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "KE": {
+  "cca3": "KEN",
+  "common": "Kenya",
+  "official": "Republic of Kenya",
+  "altSpellings": [
+   "KE",
+   "Republic of Kenya",
+   "Jamhuri ya Kenya"
+  ],
+  "capital": [
+   "Nairobi"
+  ],
+  "borders": [
+   "ET",
+   "SO",
+   "SS",
+   "TZ",
+   "UG"
+  ],
+  "latlng": [
+   1,
+   38
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "KG": {
+  "cca3": "KGZ",
+  "common": "Kyrgyzstan",
+  "official": "Kyrgyz Republic",
+  "altSpellings": [
+   "KG",
+   "Киргизия",
+   "Kyrgyz Republic",
+   "Кыргыз Республикасы",
+   "Kyrgyz Respublikasy"
+  ],
+  "capital": [
+   "Bishkek"
+  ],
+  "borders": [
+   "CN",
+   "KZ",
+   "TJ",
+   "UZ"
+  ],
+  "latlng": [
+   41,
+   75
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "KH": {
+  "cca3": "KHM",
+  "common": "Cambodia",
+  "official": "Kingdom of Cambodia",
+  "altSpellings": [
+   "KH",
+   "Kingdom of Cambodia"
+  ],
+  "capital": [
+   "Phnom Penh"
+  ],
+  "borders": [
+   "LA",
+   "TH",
+   "VN"
+  ],
+  "latlng": [
+   13,
+   105
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "KI": {
+  "cca3": "KIR",
+  "common": "Kiribati",
+  "official": "Independent and Sovereign Republic of Kiribati",
+  "altSpellings": [
+   "KI",
+   "Republic of Kiribati",
+   "Ribaberiki Kiribati"
+  ],
+  "capital": [
+   "South Tarawa"
+  ],
+  "borders": [],
+  "latlng": [
+   1.41666666,
+   173
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "KN": {
+  "cca3": "KNA",
+  "common": "Saint Kitts and Nevis",
+  "official": "Federation of Saint Christopher and Nevis",
+  "altSpellings": [
+   "KN",
+   "Federation of Saint Christopher and Nevis"
+  ],
+  "capital": [
+   "Basseterre"
+  ],
+  "borders": [],
+  "latlng": [
+   17.33333333,
+   -62.75
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "KR": {
+  "cca3": "KOR",
+  "common": "South Korea",
+  "official": "Republic of Korea",
+  "altSpellings": [
+   "KR",
+   "Korea, Republic of",
+   "Republic of Korea",
+   "남한",
+   "남조선"
+  ],
+  "capital": [
+   "Seoul"
+  ],
+  "borders": [
+   "KP"
+  ],
+  "latlng": [
+   37,
+   127.5
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "XK": {
+  "cca3": "UNK",
+  "common": "Kosovo",
+  "official": "Republic of Kosovo",
+  "altSpellings": [
+   "XK",
+   "Република Косово"
+  ],
+  "capital": [
+   "Pristina"
+  ],
+  "borders": [
+   "AL",
+   "MK",
+   "ME",
+   "RS"
+  ],
+  "latlng": [
+   42.666667,
+   21.166667
+  ],
+  "independent": null,
+  "unMember": false
+ },
+ "KW": {
+  "cca3": "KWT",
+  "common": "Kuwait",
+  "official": "State of Kuwait",
+  "altSpellings": [
+   "KW",
+   "State of Kuwait",
+   "Dawlat al-Kuwait"
+  ],
+  "capital": [
+   "Kuwait City"
+  ],
+  "borders": [
+   "IQ",
+   "SA"
+  ],
+  "latlng": [
+   29.5,
+   45.75
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "LA": {
+  "cca3": "LAO",
+  "common": "Laos",
+  "official": "Lao People's Democratic Republic",
+  "altSpellings": [
+   "LA",
+   "Lao",
+   "Lao People's Democratic Republic",
+   "Sathalanalat Paxathipatai Paxaxon Lao"
+  ],
+  "capital": [
+   "Vientiane"
+  ],
+  "borders": [
+   "MM",
+   "KH",
+   "CN",
+   "TH",
+   "VN"
+  ],
+  "latlng": [
+   18,
+   105
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "LB": {
+  "cca3": "LBN",
+  "common": "Lebanon",
+  "official": "Lebanese Republic",
+  "altSpellings": [
+   "LB",
+   "Lebanese Republic",
+   "Al-Jumhūrīyah Al-Libnānīyah"
+  ],
+  "capital": [
+   "Beirut"
+  ],
+  "borders": [
+   "IL",
+   "SY"
+  ],
+  "latlng": [
+   33.83333333,
+   35.83333333
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "LR": {
+  "cca3": "LBR",
+  "common": "Liberia",
+  "official": "Republic of Liberia",
+  "altSpellings": [
+   "LR",
+   "Republic of Liberia"
+  ],
+  "capital": [
+   "Monrovia"
+  ],
+  "borders": [
+   "GN",
+   "CI",
+   "SL"
+  ],
+  "latlng": [
+   6.5,
+   -9.5
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "LY": {
+  "cca3": "LBY",
+  "common": "Libya",
+  "official": "State of Libya",
+  "altSpellings": [
+   "LY",
+   "State of Libya",
+   "Dawlat Libya"
+  ],
+  "capital": [
+   "Tripoli"
+  ],
+  "borders": [
+   "DZ",
+   "TD",
+   "EG",
+   "NE",
+   "SD",
+   "TN"
+  ],
+  "latlng": [
+   25,
+   17
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "LC": {
+  "cca3": "LCA",
+  "common": "Saint Lucia",
+  "official": "Saint Lucia",
+  "altSpellings": [
+   "LC"
+  ],
+  "capital": [
+   "Castries"
+  ],
+  "borders": [],
+  "latlng": [
+   13.88333333,
+   -60.96666666
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "LI": {
+  "cca3": "LIE",
+  "common": "Liechtenstein",
+  "official": "Principality of Liechtenstein",
+  "altSpellings": [
+   "LI",
+   "Principality of Liechtenstein",
+   "Fürstentum Liechtenstein"
+  ],
+  "capital": [
+   "Vaduz"
+  ],
+  "borders": [
+   "AT",
+   "CH"
+  ],
+  "latlng": [
+   47.26666666,
+   9.53333333
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "LK": {
+  "cca3": "LKA",
+  "common": "Sri Lanka",
+  "official": "Democratic Socialist Republic of Sri Lanka",
+  "altSpellings": [
+   "LK",
+   "ilaṅkai",
+   "Democratic Socialist Republic of Sri Lanka"
+  ],
+  "capital": [
+   "Colombo"
+  ],
+  "borders": [
+   "IN"
+  ],
+  "latlng": [
+   7,
+   81
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "LS": {
+  "cca3": "LSO",
+  "common": "Lesotho",
+  "official": "Kingdom of Lesotho",
+  "altSpellings": [
+   "LS",
+   "Kingdom of Lesotho",
+   "Muso oa Lesotho"
+  ],
+  "capital": [
+   "Maseru"
+  ],
+  "borders": [
+   "ZA"
+  ],
+  "latlng": [
+   -29.5,
+   28.5
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "LT": {
+  "cca3": "LTU",
+  "common": "Lithuania",
+  "official": "Republic of Lithuania",
+  "altSpellings": [
+   "LT",
+   "Republic of Lithuania",
+   "Lietuvos Respublika"
+  ],
+  "capital": [
+   "Vilnius"
+  ],
+  "borders": [
+   "BY",
+   "LV",
+   "PL",
+   "RU"
+  ],
+  "latlng": [
+   56,
+   24
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "LU": {
+  "cca3": "LUX",
+  "common": "Luxembourg",
+  "official": "Grand Duchy of Luxembourg",
+  "altSpellings": [
+   "LU",
+   "Grand Duchy of Luxembourg",
+   "Grand-Duché de Luxembourg",
+   "Großherzogtum Luxemburg",
+   "Groussherzogtum Lëtzebuerg"
+  ],
+  "capital": [
+   "Luxembourg"
+  ],
+  "borders": [
+   "BE",
+   "FR",
+   "DE"
+  ],
+  "latlng": [
+   49.75,
+   6.16666666
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "LV": {
+  "cca3": "LVA",
+  "common": "Latvia",
+  "official": "Republic of Latvia",
+  "altSpellings": [
+   "LV",
+   "Republic of Latvia",
+   "Latvijas Republika"
+  ],
+  "capital": [
+   "Riga"
+  ],
+  "borders": [
+   "BY",
+   "EE",
+   "LT",
+   "RU"
+  ],
+  "latlng": [
+   57,
+   25
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "MO": {
+  "cca3": "MAC",
+  "common": "Macau",
+  "official": "Macao Special Administrative Region of the People's Republic of China",
+  "altSpellings": [
+   "MO",
+   "澳门",
+   "Macao",
+   "Macao Special Administrative Region of the People's Republic of China",
+   "中華人民共和國澳門特別行政區",
+   "Região Administrativa Especial de Macau da República Popular da China"
+  ],
+  "capital": [],
+  "borders": [
+   "CN"
+  ],
+  "latlng": [
+   22.16666666,
+   113.55
+  ],
+  "independent": false,
+  "unMember": false
+ },
+ "MF": {
+  "cca3": "MAF",
+  "common": "Saint Martin",
+  "official": "Saint Martin",
+  "altSpellings": [
+   "MF",
+   "Collectivity of Saint Martin",
+   "Collectivité de Saint-Martin",
+   "Saint Martin (French part)"
+  ],
+  "capital": [
+   "Marigot"
+  ],
+  "borders": [
+   "SX"
+  ],
+  "latlng": [
+   18.08333333,
+   -63.95
+  ],
+  "independent": false,
+  "unMember": false
+ },
+ "MA": {
+  "cca3": "MAR",
+  "common": "Morocco",
+  "official": "Kingdom of Morocco",
+  "altSpellings": [
+   "MA",
+   "Kingdom of Morocco",
+   "Al-Mamlakah al-Maġribiyah"
+  ],
+  "capital": [
+   "Rabat"
+  ],
+  "borders": [
+   "DZ",
+   "EH",
+   "ES"
+  ],
+  "latlng": [
+   32,
+   -5
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "MC": {
+  "cca3": "MCO",
+  "common": "Monaco",
+  "official": "Principality of Monaco",
+  "altSpellings": [
+   "MC",
+   "Principality of Monaco",
+   "Principauté de Monaco"
+  ],
+  "capital": [
+   "Monaco"
+  ],
+  "borders": [
+   "FR"
+  ],
+  "latlng": [
+   43.73333333,
+   7.4
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "MD": {
+  "cca3": "MDA",
+  "common": "Moldova",
+  "official": "Republic of Moldova",
+  "altSpellings": [
+   "MD",
+   "Moldova, Republic of",
+   "Republic of Moldova",
+   "Republica Moldova"
+  ],
+  "capital": [
+   "Chișinău"
+  ],
+  "borders": [
+   "RO",
+   "UA"
+  ],
+  "latlng": [
+   47,
+   29
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "MG": {
+  "cca3": "MDG",
+  "common": "Madagascar",
+  "official": "Republic of Madagascar",
+  "altSpellings": [
+   "MG",
+   "Republic of Madagascar",
+   "Repoblikan'i Madagasikara",
+   "République de Madagascar"
+  ],
+  "capital": [
+   "Antananarivo"
+  ],
+  "borders": [],
+  "latlng": [
+   -20,
+   47
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "MV": {
+  "cca3": "MDV",
+  "common": "Maldives",
+  "official": "Republic of the Maldives",
+  "altSpellings": [
+   "MV",
+   "Maldive Islands",
+   "Republic of the Maldives",
+   "Dhivehi Raajjeyge Jumhooriyya"
+  ],
+  "capital": [
+   "Malé"
+  ],
+  "borders": [],
+  "latlng": [
+   3.25,
+   73
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "MX": {
+  "cca3": "MEX",
+  "common": "Mexico",
+  "official": "United Mexican States",
+  "altSpellings": [
+   "MX",
+   "Mexicanos",
+   "United Mexican States",
+   "Estados Unidos Mexicanos"
+  ],
+  "capital": [
+   "Mexico City"
+  ],
+  "borders": [
+   "BZ",
+   "GT",
+   "US"
+  ],
+  "latlng": [
+   23,
+   -102
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "MH": {
+  "cca3": "MHL",
+  "common": "Marshall Islands",
+  "official": "Republic of the Marshall Islands",
+  "altSpellings": [
+   "MH",
+   "Republic of the Marshall Islands",
+   "Aolepān Aorōkin M̧ajeļ"
+  ],
+  "capital": [
+   "Majuro"
+  ],
+  "borders": [],
+  "latlng": [
+   9,
+   168
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "MK": {
+  "cca3": "MKD",
+  "common": "North Macedonia",
+  "official": "Republic of North Macedonia",
+  "altSpellings": [
+   "MK",
+   "The former Yugoslav Republic of Macedonia",
+   "Republic of North Macedonia",
+   "Macedonia, The Former Yugoslav Republic of",
+   "Република Северна Македонија",
+   "Macedonia"
+  ],
+  "capital": [
+   "Skopje"
+  ],
+  "borders": [
+   "AL",
+   "BG",
+   "GR",
+   "XK",
+   "RS"
+  ],
+  "latlng": [
+   41.83333333,
+   22
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "ML": {
+  "cca3": "MLI",
+  "common": "Mali",
+  "official": "Republic of Mali",
+  "altSpellings": [
+   "ML",
+   "Republic of Mali",
+   "République du Mali"
+  ],
+  "capital": [
+   "Bamako"
+  ],
+  "borders": [
+   "DZ",
+   "BF",
+   "GN",
+   "CI",
+   "MR",
+   "NE",
+   "SN"
+  ],
+  "latlng": [
+   17,
+   -4
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "MT": {
+  "cca3": "MLT",
+  "common": "Malta",
+  "official": "Republic of Malta",
+  "altSpellings": [
+   "MT",
+   "Republic of Malta",
+   "Repubblika ta' Malta"
+  ],
+  "capital": [
+   "Valletta"
+  ],
+  "borders": [],
+  "latlng": [
+   35.83333333,
+   14.58333333
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "MM": {
+  "cca3": "MMR",
+  "common": "Myanmar",
+  "official": "Republic of the Union of Myanmar",
+  "altSpellings": [
+   "MM",
+   "Burma",
+   "Republic of the Union of Myanmar",
+   "Pyidaunzu Thanmăda Myăma Nainngandaw"
+  ],
+  "capital": [
+   "Naypyidaw"
+  ],
+  "borders": [
+   "BD",
+   "CN",
+   "IN",
+   "LA",
+   "TH"
+  ],
+  "latlng": [
+   22,
+   98
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "ME": {
+  "cca3": "MNE",
+  "common": "Montenegro",
+  "official": "Montenegro",
+  "altSpellings": [
+   "ME",
+   "Crna Gora"
+  ],
+  "capital": [
+   "Podgorica"
+  ],
+  "borders": [
+   "AL",
+   "BA",
+   "HR",
+   "XK",
+   "RS"
+  ],
+  "latlng": [
+   42.5,
+   19.3
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "MN": {
+  "cca3": "MNG",
+  "common": "Mongolia",
+  "official": "Mongolia",
+  "altSpellings": [
+   "MN"
+  ],
+  "capital": [
+   "Ulan Bator"
+  ],
+  "borders": [
+   "CN",
+   "RU"
+  ],
+  "latlng": [
+   46,
+   105
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "MP": {
+  "cca3": "MNP",
+  "common": "Northern Mariana Islands",
+  "official": "Commonwealth of the Northern Mariana Islands",
+  "altSpellings": [
+   "MP",
+   "Commonwealth of the Northern Mariana Islands",
+   "Sankattan Siha Na Islas Mariånas"
+  ],
+  "capital": [
+   "Saipan"
+  ],
+  "borders": [],
+  "latlng": [
+   15.2,
+   145.75
+  ],
+  "independent": false,
+  "unMember": false
+ },
+ "MZ": {
+  "cca3": "MOZ",
+  "common": "Mozambique",
+  "official": "Republic of Mozambique",
+  "altSpellings": [
+   "MZ",
+   "Republic of Mozambique",
+   "República de Moçambique"
+  ],
+  "capital": [
+   "Maputo"
+  ],
+  "borders": [
+   "MW",
+   "ZA",
+   "SZ",
+   "TZ",
+   "ZM",
+   "ZW"
+  ],
+  "latlng": [
+   -18.25,
+   35
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "MR": {
+  "cca3": "MRT",
+  "common": "Mauritania",
+  "official": "Islamic Republic of Mauritania",
+  "altSpellings": [
+   "MR",
+   "Islamic Republic of Mauritania",
+   "al-Jumhūriyyah al-ʾIslāmiyyah al-Mūrītāniyyah"
+  ],
+  "capital": [
+   "Nouakchott"
+  ],
+  "borders": [
+   "DZ",
+   "ML",
+   "SN",
+   "EH"
+  ],
+  "latlng": [
+   20,
+   -12
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "MS": {
+  "cca3": "MSR",
+  "common": "Montserrat",
+  "official": "Montserrat",
+  "altSpellings": [
+   "MS"
+  ],
+  "capital": [
+   "Plymouth"
+  ],
+  "borders": [],
+  "latlng": [
+   16.75,
+   -62.2
+  ],
+  "independent": false,
+  "unMember": false
+ },
+ "MQ": {
+  "cca3": "MTQ",
+  "common": "Martinique",
+  "official": "Martinique",
+  "altSpellings": [
+   "MQ"
+  ],
+  "capital": [
+   "Fort-de-France"
+  ],
+  "borders": [],
+  "latlng": [
+   14.666667,
+   -61
+  ],
+  "independent": false,
+  "unMember": false
+ },
+ "MU": {
+  "cca3": "MUS",
+  "common": "Mauritius",
+  "official": "Republic of Mauritius",
+  "altSpellings": [
+   "MU",
+   "Republic of Mauritius",
+   "République de Maurice"
+  ],
+  "capital": [
+   "Port Louis"
+  ],
+  "borders": [],
+  "latlng": [
+   -20.28333333,
+   57.55
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "MW": {
+  "cca3": "MWI",
+  "common": "Malawi",
+  "official": "Republic of Malawi",
+  "altSpellings": [
+   "MW",
+   "Republic of Malawi"
+  ],
+  "capital": [
+   "Lilongwe"
+  ],
+  "borders": [
+   "MZ",
+   "TZ",
+   "ZM"
+  ],
+  "latlng": [
+   -13.5,
+   34
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "MY": {
+  "cca3": "MYS",
+  "common": "Malaysia",
+  "official": "Malaysia",
+  "altSpellings": [
+   "MY"
+  ],
+  "capital": [
+   "Kuala Lumpur"
+  ],
+  "borders": [
+   "BN",
+   "ID",
+   "TH"
+  ],
+  "latlng": [
+   2.5,
+   112.5
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "YT": {
+  "cca3": "MYT",
+  "common": "Mayotte",
+  "official": "Department of Mayotte",
+  "altSpellings": [
+   "YT",
+   "Department of Mayotte",
+   "Département de Mayotte"
+  ],
+  "capital": [
+   "Mamoudzou"
+  ],
+  "borders": [],
+  "latlng": [
+   -12.83333333,
+   45.16666666
+  ],
+  "independent": false,
+  "unMember": false
+ },
+ "NA": {
+  "cca3": "NAM",
+  "common": "Namibia",
+  "official": "Republic of Namibia",
+  "altSpellings": [
+   "NA",
+   "Namibië",
+   "Republic of Namibia"
+  ],
+  "capital": [
+   "Windhoek"
+  ],
+  "borders": [
+   "AO",
+   "BW",
+   "ZA",
+   "ZM"
+  ],
+  "latlng": [
+   -22,
+   17
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "NC": {
+  "cca3": "NCL",
+  "common": "New Caledonia",
+  "official": "New Caledonia",
+  "altSpellings": [
+   "NC"
+  ],
+  "capital": [
+   "Nouméa"
+  ],
+  "borders": [],
+  "latlng": [
+   -21.5,
+   165.5
+  ],
+  "independent": false,
+  "unMember": false
+ },
+ "NE": {
+  "cca3": "NER",
+  "common": "Niger",
+  "official": "Republic of Niger",
+  "altSpellings": [
+   "NE",
+   "Nijar"
+  ],
+  "capital": [
+   "Niamey"
+  ],
+  "borders": [
+   "DZ",
+   "BJ",
+   "BF",
+   "TD",
+   "LY",
+   "ML",
+   "NG"
+  ],
+  "latlng": [
+   16,
+   8
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "NF": {
+  "cca3": "NFK",
+  "common": "Norfolk Island",
+  "official": "Territory of Norfolk Island",
+  "altSpellings": [
+   "NF",
+   "Territory of Norfolk Island",
+   "Teratri of Norf'k Ailen"
+  ],
+  "capital": [
+   "Kingston"
+  ],
+  "borders": [],
+  "latlng": [
+   -29.03333333,
+   167.95
+  ],
+  "independent": false,
+  "unMember": false
+ },
+ "NG": {
+  "cca3": "NGA",
+  "common": "Nigeria",
+  "official": "Federal Republic of Nigeria",
+  "altSpellings": [
+   "NG",
+   "Nijeriya",
+   "Naíjíríà",
+   "Federal Republic of Nigeria"
+  ],
+  "capital": [
+   "Abuja"
+  ],
+  "borders": [
+   "BJ",
+   "CM",
+   "TD",
+   "NE"
+  ],
+  "latlng": [
+   10,
+   8
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "NI": {
+  "cca3": "NIC",
+  "common": "Nicaragua",
+  "official": "Republic of Nicaragua",
+  "altSpellings": [
+   "NI",
+   "Republic of Nicaragua",
+   "República de Nicaragua"
+  ],
+  "capital": [
+   "Managua"
+  ],
+  "borders": [
+   "CR",
+   "HN"
+  ],
+  "latlng": [
+   13,
+   -85
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "NU": {
+  "cca3": "NIU",
+  "common": "Niue",
+  "official": "Niue",
+  "altSpellings": [
+   "NU"
+  ],
+  "capital": [
+   "Alofi"
+  ],
+  "borders": [],
+  "latlng": [
+   -19.03333333,
+   -169.86666666
+  ],
+  "independent": false,
+  "unMember": false
+ },
+ "NL": {
+  "cca3": "NLD",
+  "common": "Netherlands",
+  "official": "Kingdom of the Netherlands",
+  "altSpellings": [
+   "NL",
+   "Holland",
+   "Nederland",
+   "The Netherlands"
+  ],
+  "capital": [
+   "Amsterdam"
+  ],
+  "borders": [
+   "BE",
+   "DE"
+  ],
+  "latlng": [
+   52.5,
+   5.75
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "NO": {
+  "cca3": "NOR",
+  "common": "Norway",
+  "official": "Kingdom of Norway",
+  "altSpellings": [
+   "NO",
+   "Norge",
+   "Noreg",
+   "Kingdom of Norway",
+   "Kongeriket Norge",
+   "Kongeriket Noreg"
+  ],
+  "capital": [
+   "Oslo"
+  ],
+  "borders": [
+   "FI",
+   "SE",
+   "RU"
+  ],
+  "latlng": [
+   62,
+   10
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "NP": {
+  "cca3": "NPL",
+  "common": "Nepal",
+  "official": "Federal Democratic Republic of Nepal",
+  "altSpellings": [
+   "NP",
+   "Federal Democratic Republic of Nepal",
+   "Loktāntrik Ganatantra Nepāl"
+  ],
+  "capital": [
+   "Kathmandu"
+  ],
+  "borders": [
+   "CN",
+   "IN"
+  ],
+  "latlng": [
+   28,
+   84
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "NR": {
+  "cca3": "NRU",
+  "common": "Nauru",
+  "official": "Republic of Nauru",
+  "altSpellings": [
+   "NR",
+   "Naoero",
+   "Pleasant Island",
+   "Republic of Nauru",
+   "Ripublik Naoero"
+  ],
+  "capital": [
+   "Yaren"
+  ],
+  "borders": [],
+  "latlng": [
+   -0.53333333,
+   166.91666666
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "NZ": {
+  "cca3": "NZL",
+  "common": "New Zealand",
+  "official": "New Zealand",
+  "altSpellings": [
+   "NZ",
+   "Aotearoa"
+  ],
+  "capital": [
+   "Wellington"
+  ],
+  "borders": [],
+  "latlng": [
+   -41,
+   174
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "OM": {
+  "cca3": "OMN",
+  "common": "Oman",
+  "official": "Sultanate of Oman",
+  "altSpellings": [
+   "OM",
+   "Sultanate of Oman",
+   "Salṭanat ʻUmān"
+  ],
+  "capital": [
+   "Muscat"
+  ],
+  "borders": [
+   "SA",
+   "AE",
+   "YE"
+  ],
+  "latlng": [
+   21,
+   57
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "PK": {
+  "cca3": "PAK",
+  "common": "Pakistan",
+  "official": "Islamic Republic of Pakistan",
+  "altSpellings": [
+   "PK",
+   "Pākistān",
+   "Islamic Republic of Pakistan",
+   "Islāmī Jumhūriya'eh Pākistān"
+  ],
+  "capital": [
+   "Islamabad"
+  ],
+  "borders": [
+   "AF",
+   "CN",
+   "IN",
+   "IR"
+  ],
+  "latlng": [
+   30,
+   70
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "PA": {
+  "cca3": "PAN",
+  "common": "Panama",
+  "official": "Republic of Panama",
+  "altSpellings": [
+   "PA",
+   "Republic of Panama",
+   "República de Panamá"
+  ],
+  "capital": [
+   "Panama City"
+  ],
+  "borders": [
+   "CO",
+   "CR"
+  ],
+  "latlng": [
+   9,
+   -80
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "PN": {
+  "cca3": "PCN",
+  "common": "Pitcairn Islands",
+  "official": "Pitcairn Group of Islands",
+  "altSpellings": [
+   "PN",
+   "Pitcairn",
+   "Pitcairn Henderson Ducie and Oeno Islands"
+  ],
+  "capital": [
+   "Adamstown"
+  ],
+  "borders": [],
+  "latlng": [
+   -25.06666666,
+   -130.1
+  ],
+  "independent": false,
+  "unMember": false
+ },
+ "PE": {
+  "cca3": "PER",
+  "common": "Peru",
+  "official": "Republic of Peru",
+  "altSpellings": [
+   "PE",
+   "Republic of Peru",
+   "República del Perú"
+  ],
+  "capital": [
+   "Lima"
+  ],
+  "borders": [
+   "BO",
+   "BR",
+   "CL",
+   "CO",
+   "EC"
+  ],
+  "latlng": [
+   -10,
+   -76
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "PH": {
+  "cca3": "PHL",
+  "common": "Philippines",
+  "official": "Republic of the Philippines",
+  "altSpellings": [
+   "PH",
+   "Republic of the Philippines",
+   "Repúblika ng Pilipinas"
+  ],
+  "capital": [
+   "Manila"
+  ],
+  "borders": [],
+  "latlng": [
+   13,
+   122
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "PW": {
+  "cca3": "PLW",
+  "common": "Palau",
+  "official": "Republic of Palau",
+  "altSpellings": [
+   "PW",
+   "Republic of Palau",
+   "Beluu er a Belau"
+  ],
+  "capital": [
+   "Ngerulmud"
+  ],
+  "borders": [],
+  "latlng": [
+   7.5,
+   134.5
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "PG": {
+  "cca3": "PNG",
+  "common": "Papua New Guinea",
+  "official": "Independent State of Papua New Guinea",
+  "altSpellings": [
+   "PG",
+   "Independent State of Papua New Guinea",
+   "Independen Stet bilong Papua Niugini"
+  ],
+  "capital": [
+   "Port Moresby"
+  ],
+  "borders": [
+   "ID"
+  ],
+  "latlng": [
+   -6,
+   147
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "PL": {
+  "cca3": "POL",
+  "common": "Poland",
+  "official": "Republic of Poland",
+  "altSpellings": [
+   "PL",
+   "Republic of Poland",
+   "Rzeczpospolita Polska"
+  ],
+  "capital": [
+   "Warsaw"
+  ],
+  "borders": [
+   "BY",
+   "CZ",
+   "DE",
+   "LT",
+   "RU",
+   "SK",
+   "UA"
+  ],
+  "latlng": [
+   52,
+   20
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "PR": {
+  "cca3": "PRI",
+  "common": "Puerto Rico",
+  "official": "Commonwealth of Puerto Rico",
+  "altSpellings": [
+   "PR",
+   "Commonwealth of Puerto Rico",
+   "Estado Libre Asociado de Puerto Rico"
+  ],
+  "capital": [
+   "San Juan"
+  ],
+  "borders": [],
+  "latlng": [
+   18.25,
+   -66.5
+  ],
+  "independent": false,
+  "unMember": false
+ },
+ "KP": {
+  "cca3": "PRK",
+  "common": "North Korea",
+  "official": "Democratic People's Republic of Korea",
+  "altSpellings": [
+   "KP",
+   "Democratic People's Republic of Korea",
+   "DPRK",
+   "조선민주주의인민공화국",
+   "Chosŏn Minjujuŭi Inmin Konghwaguk",
+   "Korea, Democratic People's Republic of",
+   "북한",
+   "북조선"
+  ],
+  "capital": [
+   "Pyongyang"
+  ],
+  "borders": [
+   "CN",
+   "KR",
+   "RU"
+  ],
+  "latlng": [
+   40,
+   127
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "PT": {
+  "cca3": "PRT",
+  "common": "Portugal",
+  "official": "Portuguese Republic",
+  "altSpellings": [
+   "PT",
+   "Portuguesa",
+   "Portuguese Republic",
+   "República Portuguesa"
+  ],
+  "capital": [
+   "Lisbon"
+  ],
+  "borders": [
+   "ES"
+  ],
+  "latlng": [
+   39.5,
+   -8
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "PY": {
+  "cca3": "PRY",
+  "common": "Paraguay",
+  "official": "Republic of Paraguay",
+  "altSpellings": [
+   "PY",
+   "Republic of Paraguay",
+   "República del Paraguay",
+   "Tetã Paraguái"
+  ],
+  "capital": [
+   "Asunción"
+  ],
+  "borders": [
+   "AR",
+   "BO",
+   "BR"
+  ],
+  "latlng": [
+   -23,
+   -58
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "PS": {
+  "cca3": "PSE",
+  "common": "Palestine",
+  "official": "State of Palestine",
+  "altSpellings": [
+   "PS",
+   "Palestine, State of",
+   "State of Palestine",
+   "Dawlat Filasṭin"
+  ],
+  "capital": [
+   "Ramallah"
+  ],
+  "borders": [
+   "IL",
+   "EG",
+   "JO"
+  ],
+  "latlng": [
+   31.9,
+   35.2
+  ],
+  "independent": false,
+  "unMember": false
+ },
+ "PF": {
+  "cca3": "PYF",
+  "common": "French Polynesia",
+  "official": "French Polynesia",
+  "altSpellings": [
+   "PF",
+   "Polynésie française",
+   "French Polynesia",
+   "Pōrīnetia Farāni"
+  ],
+  "capital": [
+   "Papeetē"
+  ],
+  "borders": [],
+  "latlng": [
+   -15,
+   -140
+  ],
+  "independent": false,
+  "unMember": false
+ },
+ "QA": {
+  "cca3": "QAT",
+  "common": "Qatar",
+  "official": "State of Qatar",
+  "altSpellings": [
+   "QA",
+   "State of Qatar",
+   "Dawlat Qaṭar"
+  ],
+  "capital": [
+   "Doha"
+  ],
+  "borders": [
+   "SA"
+  ],
+  "latlng": [
+   25.5,
+   51.25
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "RE": {
+  "cca3": "REU",
+  "common": "Réunion",
+  "official": "Réunion Island",
+  "altSpellings": [
+   "RE",
+   "Reunion"
+  ],
+  "capital": [
+   "Saint-Denis"
+  ],
+  "borders": [],
+  "latlng": [
+   -21.15,
+   55.5
+  ],
+  "independent": false,
+  "unMember": false
+ },
+ "RO": {
+  "cca3": "ROU",
+  "common": "Romania",
+  "official": "Romania",
+  "altSpellings": [
+   "RO",
+   "Rumania",
+   "Roumania",
+   "România"
+  ],
+  "capital": [
+   "Bucharest"
+  ],
+  "borders": [
+   "BG",
+   "HU",
+   "MD",
+   "RS",
+   "UA"
+  ],
+  "latlng": [
+   46,
+   25
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "RU": {
+  "cca3": "RUS",
+  "common": "Russia",
+  "official": "Russian Federation",
+  "altSpellings": [
+   "RU",
+   "Russian Federation",
+   "Российская Федерация"
+  ],
+  "capital": [
+   "Moscow"
+  ],
+  "borders": [
+   "AZ",
+   "BY",
+   "CN",
+   "EE",
+   "FI",
+   "GE",
+   "KZ",
+   "KP",
+   "LV",
+   "LT",
+   "MN",
+   "NO",
+   "PL",
+   "UA"
+  ],
+  "latlng": [
+   60,
+   100
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "RW": {
+  "cca3": "RWA",
+  "common": "Rwanda",
+  "official": "Republic of Rwanda",
+  "altSpellings": [
+   "RW",
+   "Republic of Rwanda",
+   "Repubulika y'u Rwanda",
+   "République du Rwanda"
+  ],
+  "capital": [
+   "Kigali"
+  ],
+  "borders": [
+   "BI",
+   "CD",
+   "TZ",
+   "UG"
+  ],
+  "latlng": [
+   -2,
+   30
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "SA": {
+  "cca3": "SAU",
+  "common": "Saudi Arabia",
+  "official": "Kingdom of Saudi Arabia",
+  "altSpellings": [
+   "Saudi",
+   "SA",
+   "Kingdom of Saudi Arabia",
+   "Al-Mamlakah al-‘Arabiyyah as-Su‘ūdiyyah"
+  ],
+  "capital": [
+   "Riyadh"
+  ],
+  "borders": [
+   "IQ",
+   "JO",
+   "KW",
+   "OM",
+   "QA",
+   "AE",
+   "YE"
+  ],
+  "latlng": [
+   25,
+   45
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "SD": {
+  "cca3": "SDN",
+  "common": "Sudan",
+  "official": "Republic of the Sudan",
+  "altSpellings": [
+   "SD",
+   "Republic of the Sudan",
+   "Jumhūrīyat as-Sūdān"
+  ],
+  "capital": [
+   "Khartoum"
+  ],
+  "borders": [
+   "CF",
+   "TD",
+   "EG",
+   "ER",
+   "ET",
+   "LY",
+   "SS"
+  ],
+  "latlng": [
+   15,
+   30
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "SN": {
+  "cca3": "SEN",
+  "common": "Senegal",
+  "official": "Republic of Senegal",
+  "altSpellings": [
+   "SN",
+   "Republic of Senegal",
+   "République du Sénégal"
+  ],
+  "capital": [
+   "Dakar"
+  ],
+  "borders": [
+   "GM",
+   "GN",
+   "GW",
+   "ML",
+   "MR"
+  ],
+  "latlng": [
+   14,
+   -14
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "SG": {
+  "cca3": "SGP",
+  "common": "Singapore",
+  "official": "Republic of Singapore",
+  "altSpellings": [
+   "SG",
+   "Singapura",
+   "Republik Singapura",
+   "新加坡共和国"
+  ],
+  "capital": [
+   "Singapore"
+  ],
+  "borders": [],
+  "latlng": [
+   1.36666666,
+   103.8
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "SJ": {
+  "cca3": "SJM",
+  "common": "Svalbard and Jan Mayen",
+  "official": "Svalbard og Jan Mayen",
+  "altSpellings": [
+   "SJ",
+   "Svalbard and Jan Mayen Islands"
+  ],
+  "capital": [
+   "Longyearbyen"
+  ],
+  "borders": [],
+  "latlng": [
+   78,
+   20
+  ],
+  "independent": false,
+  "unMember": false
+ },
+ "SB": {
+  "cca3": "SLB",
+  "common": "Solomon Islands",
+  "official": "Solomon Islands",
+  "altSpellings": [
+   "SB"
+  ],
+  "capital": [
+   "Honiara"
+  ],
+  "borders": [],
+  "latlng": [
+   -8,
+   159
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "SL": {
+  "cca3": "SLE",
+  "common": "Sierra Leone",
+  "official": "Republic of Sierra Leone",
+  "altSpellings": [
+   "SL",
+   "Republic of Sierra Leone"
+  ],
+  "capital": [
+   "Freetown"
+  ],
+  "borders": [
+   "GN",
+   "LR"
+  ],
+  "latlng": [
+   8.5,
+   -11.5
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "SV": {
+  "cca3": "SLV",
+  "common": "El Salvador",
+  "official": "Republic of El Salvador",
+  "altSpellings": [
+   "SV",
+   "Republic of El Salvador",
+   "República de El Salvador"
+  ],
+  "capital": [
+   "San Salvador"
+  ],
+  "borders": [
+   "GT",
+   "HN"
+  ],
+  "latlng": [
+   13.83333333,
+   -88.91666666
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "SM": {
+  "cca3": "SMR",
+  "common": "San Marino",
+  "official": "Most Serene Republic of San Marino",
+  "altSpellings": [
+   "SM",
+   "Republic of San Marino",
+   "Repubblica di San Marino"
+  ],
+  "capital": [
+   "City of San Marino"
+  ],
+  "borders": [
+   "IT"
+  ],
+  "latlng": [
+   43.76666666,
+   12.41666666
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "SO": {
+  "cca3": "SOM",
+  "common": "Somalia",
+  "official": "Federal Republic of Somalia",
+  "altSpellings": [
+   "SO",
+   "aṣ-Ṣūmāl",
+   "Federal Republic of Somalia",
+   "Jamhuuriyadda Federaalka Soomaaliya",
+   "Jumhūriyyat aṣ-Ṣūmāl al-Fiderāliyya"
+  ],
+  "capital": [
+   "Mogadishu"
+  ],
+  "borders": [
+   "DJ",
+   "ET",
+   "KE"
+  ],
+  "latlng": [
+   10,
+   49
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "PM": {
+  "cca3": "SPM",
+  "common": "Saint Pierre and Miquelon",
+  "official": "Saint Pierre and Miquelon",
+  "altSpellings": [
+   "PM",
+   "Collectivité territoriale de Saint-Pierre-et-Miquelon"
+  ],
+  "capital": [
+   "Saint-Pierre"
+  ],
+  "borders": [],
+  "latlng": [
+   46.83333333,
+   -56.33333333
+  ],
+  "independent": false,
+  "unMember": false
+ },
+ "RS": {
+  "cca3": "SRB",
+  "common": "Serbia",
+  "official": "Republic of Serbia",
+  "altSpellings": [
+   "RS",
+   "Srbija",
+   "Republika Srbija",
+   "Србија",
+   "Република Србија",
+   "Republic of Serbia"
+  ],
+  "capital": [
+   "Belgrade"
+  ],
+  "borders": [
+   "BA",
+   "BG",
+   "HR",
+   "HU",
+   "XK",
+   "MK",
+   "ME",
+   "RO"
+  ],
+  "latlng": [
+   44,
+   21
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "SS": {
+  "cca3": "SSD",
+  "common": "South Sudan",
+  "official": "Republic of South Sudan",
+  "altSpellings": [
+   "SS"
+  ],
+  "capital": [
+   "Juba"
+  ],
+  "borders": [
+   "CF",
+   "CD",
+   "ET",
+   "KE",
+   "SD",
+   "UG"
+  ],
+  "latlng": [
+   7,
+   30
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "ST": {
+  "cca3": "STP",
+  "common": "São Tomé and Príncipe",
+  "official": "Democratic Republic of São Tomé and Príncipe",
+  "altSpellings": [
+   "ST",
+   "Democratic Republic of São Tomé and Príncipe",
+   "Sao Tome and Principe",
+   "República Democrática de São Tomé e Príncipe"
+  ],
+  "capital": [
+   "São Tomé"
+  ],
+  "borders": [],
+  "latlng": [
+   1,
+   7
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "SR": {
+  "cca3": "SUR",
+  "common": "Suriname",
+  "official": "Republic of Suriname",
+  "altSpellings": [
+   "SR",
+   "Sarnam",
+   "Sranangron",
+   "Republic of Suriname",
+   "Republiek Suriname"
+  ],
+  "capital": [
+   "Paramaribo"
+  ],
+  "borders": [
+   "BR",
+   "GF",
+   "GY"
+  ],
+  "latlng": [
+   4,
+   -56
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "SK": {
+  "cca3": "SVK",
+  "common": "Slovakia",
+  "official": "Slovak Republic",
+  "altSpellings": [
+   "SK",
+   "Slovak Republic",
+   "Slovenská republika"
+  ],
+  "capital": [
+   "Bratislava"
+  ],
+  "borders": [
+   "AT",
+   "CZ",
+   "HU",
+   "PL",
+   "UA"
+  ],
+  "latlng": [
+   48.66666666,
+   19.5
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "SI": {
+  "cca3": "SVN",
+  "common": "Slovenia",
+  "official": "Republic of Slovenia",
+  "altSpellings": [
+   "SI",
+   "Republic of Slovenia",
+   "Republika Slovenija"
+  ],
+  "capital": [
+   "Ljubljana"
+  ],
+  "borders": [
+   "AT",
+   "HR",
+   "IT",
+   "HU"
+  ],
+  "latlng": [
+   46.11666666,
+   14.81666666
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "SE": {
+  "cca3": "SWE",
+  "common": "Sweden",
+  "official": "Kingdom of Sweden",
+  "altSpellings": [
+   "SE",
+   "Kingdom of Sweden",
+   "Konungariket Sverige"
+  ],
+  "capital": [
+   "Stockholm"
+  ],
+  "borders": [
+   "FI",
+   "NO"
+  ],
+  "latlng": [
+   62,
+   15
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "SZ": {
+  "cca3": "SWZ",
+  "common": "Eswatini",
+  "official": "Kingdom of Eswatini",
+  "altSpellings": [
+   "SZ",
+   "Swaziland",
+   "weSwatini",
+   "Swatini",
+   "Ngwane",
+   "Kingdom of Eswatini",
+   "Umbuso weSwatini"
+  ],
+  "capital": [
+   "Lobamba"
+  ],
+  "borders": [
+   "MZ",
+   "ZA"
+  ],
+  "latlng": [
+   -26.5,
+   31.5
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "SX": {
+  "cca3": "SXM",
+  "common": "Sint Maarten",
+  "official": "Sint Maarten",
+  "altSpellings": [
+   "SX",
+   "Sint Maarten (Dutch part)"
+  ],
+  "capital": [
+   "Philipsburg"
+  ],
+  "borders": [
+   "MF"
+  ],
+  "latlng": [
+   18.033333,
+   -63.05
+  ],
+  "independent": false,
+  "unMember": false
+ },
+ "SC": {
+  "cca3": "SYC",
+  "common": "Seychelles",
+  "official": "Republic of Seychelles",
+  "altSpellings": [
+   "SC",
+   "Republic of Seychelles",
+   "Repiblik Sesel",
+   "République des Seychelles"
+  ],
+  "capital": [
+   "Victoria"
+  ],
+  "borders": [],
+  "latlng": [
+   -4.58333333,
+   55.66666666
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "SY": {
+  "cca3": "SYR",
+  "common": "Syria",
+  "official": "Syrian Arab Republic",
+  "altSpellings": [
+   "SY",
+   "Syrian Arab Republic",
+   "Al-Jumhūrīyah Al-ʻArabīyah As-Sūrīyah"
+  ],
+  "capital": [
+   "Damascus"
+  ],
+  "borders": [
+   "IQ",
+   "IL",
+   "JO",
+   "LB",
+   "TR"
+  ],
+  "latlng": [
+   35,
+   38
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "TC": {
+  "cca3": "TCA",
+  "common": "Turks and Caicos Islands",
+  "official": "Turks and Caicos Islands",
+  "altSpellings": [
+   "TC"
+  ],
+  "capital": [
+   "Cockburn Town"
+  ],
+  "borders": [],
+  "latlng": [
+   21.75,
+   -71.58333333
+  ],
+  "independent": false,
+  "unMember": false
+ },
+ "TD": {
+  "cca3": "TCD",
+  "common": "Chad",
+  "official": "Republic of Chad",
+  "altSpellings": [
+   "TD",
+   "Tchad",
+   "Republic of Chad",
+   "République du Tchad"
+  ],
+  "capital": [
+   "N'Djamena"
+  ],
+  "borders": [
+   "CM",
+   "CF",
+   "LY",
+   "NE",
+   "NG",
+   "SD"
+  ],
+  "latlng": [
+   15,
+   19
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "TG": {
+  "cca3": "TGO",
+  "common": "Togo",
+  "official": "Togolese Republic",
+  "altSpellings": [
+   "TG",
+   "Togolese",
+   "Togolese Republic",
+   "République Togolaise"
+  ],
+  "capital": [
+   "Lomé"
+  ],
+  "borders": [
+   "BJ",
+   "BF",
+   "GH"
+  ],
+  "latlng": [
+   8,
+   1.16666666
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "TH": {
+  "cca3": "THA",
+  "common": "Thailand",
+  "official": "Kingdom of Thailand",
+  "altSpellings": [
+   "TH",
+   "Prathet",
+   "Thai",
+   "Kingdom of Thailand",
+   "ราชอาณาจักรไทย",
+   "Ratcha Anachak Thai"
+  ],
+  "capital": [
+   "Bangkok"
+  ],
+  "borders": [
+   "MM",
+   "KH",
+   "LA",
+   "MY"
+  ],
+  "latlng": [
+   15,
+   100
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "TJ": {
+  "cca3": "TJK",
+  "common": "Tajikistan",
+  "official": "Republic of Tajikistan",
+  "altSpellings": [
+   "TJ",
+   "Toçikiston",
+   "Republic of Tajikistan",
+   "Ҷумҳурии Тоҷикистон",
+   "Çumhuriyi Toçikiston"
+  ],
+  "capital": [
+   "Dushanbe"
+  ],
+  "borders": [
+   "AF",
+   "CN",
+   "KG",
+   "UZ"
+  ],
+  "latlng": [
+   39,
+   71
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "TK": {
+  "cca3": "TKL",
+  "common": "Tokelau",
+  "official": "Tokelau",
+  "altSpellings": [
+   "TK"
+  ],
+  "capital": [
+   "Fakaofo"
+  ],
+  "borders": [],
+  "latlng": [
+   -9,
+   -172
+  ],
+  "independent": false,
+  "unMember": false
+ },
+ "TM": {
+  "cca3": "TKM",
+  "common": "Turkmenistan",
+  "official": "Turkmenistan",
+  "altSpellings": [
+   "TM"
+  ],
+  "capital": [
+   "Ashgabat"
+  ],
+  "borders": [
+   "AF",
+   "IR",
+   "KZ",
+   "UZ"
+  ],
+  "latlng": [
+   40,
+   60
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "TL": {
+  "cca3": "TLS",
+  "common": "Timor-Leste",
+  "official": "Democratic Republic of Timor-Leste",
+  "altSpellings": [
+   "TL",
+   "East Timor",
+   "Timor",
+   "Democratic Republic of Timor-Leste",
+   "República Democrática de Timor-Leste",
+   "Repúblika Demokrátika Timór-Leste",
+   "Timór Lorosa'e",
+   "Timor Lorosae"
+  ],
+  "capital": [
+   "Dili"
+  ],
+  "borders": [
+   "ID"
+  ],
+  "latlng": [
+   -8.83333333,
+   125.91666666
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "TO": {
+  "cca3": "TON",
+  "common": "Tonga",
+  "official": "Kingdom of Tonga",
+  "altSpellings": [
+   "TO"
+  ],
+  "capital": [
+   "Nuku'alofa"
+  ],
+  "borders": [],
+  "latlng": [
+   -20,
+   -175
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "TT": {
+  "cca3": "TTO",
+  "common": "Trinidad and Tobago",
+  "official": "Republic of Trinidad and Tobago",
+  "altSpellings": [
+   "TT",
+   "Republic of Trinidad and Tobago"
+  ],
+  "capital": [
+   "Port of Spain"
+  ],
+  "borders": [],
+  "latlng": [
+   11,
+   -61
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "TN": {
+  "cca3": "TUN",
+  "common": "Tunisia",
+  "official": "Tunisian Republic",
+  "altSpellings": [
+   "TN",
+   "Republic of Tunisia",
+   "al-Jumhūriyyah at-Tūnisiyyah"
+  ],
+  "capital": [
+   "Tunis"
+  ],
+  "borders": [
+   "DZ",
+   "LY"
+  ],
+  "latlng": [
+   34,
+   9
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "TR": {
+  "cca3": "TUR",
+  "common": "Türkiye",
+  "official": "Republic of Türkiye",
+  "altSpellings": [
+   "TR",
+   "Turkiye",
+   "Republic of Turkey",
+   "Türkiye Cumhuriyeti"
+  ],
+  "capital": [
+   "Ankara"
+  ],
+  "borders": [
+   "AM",
+   "AZ",
+   "BG",
+   "GE",
+   "GR",
+   "IR",
+   "IQ",
+   "SY"
+  ],
+  "latlng": [
+   39,
+   35
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "TV": {
+  "cca3": "TUV",
+  "common": "Tuvalu",
+  "official": "Tuvalu",
+  "altSpellings": [
+   "TV"
+  ],
+  "capital": [
+   "Funafuti"
+  ],
+  "borders": [],
+  "latlng": [
+   -8,
+   178
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "TW": {
+  "cca3": "TWN",
+  "common": "Taiwan",
+  "official": "Republic of China (Taiwan)",
+  "altSpellings": [
+   "TW",
+   "Táiwān",
+   "Republic of China",
+   "中華民國",
+   "Zhōnghuá Mínguó",
+   "Chinese Taipei"
+  ],
+  "capital": [
+   "Taipei"
+  ],
+  "borders": [],
+  "latlng": [
+   23.5,
+   121
+  ],
+  "independent": false,
+  "unMember": false
+ },
+ "TZ": {
+  "cca3": "TZA",
+  "common": "Tanzania",
+  "official": "United Republic of Tanzania",
+  "altSpellings": [
+   "TZ",
+   "Tanzania, United Republic of",
+   "United Republic of Tanzania",
+   "Jamhuri ya Muungano wa Tanzania"
+  ],
+  "capital": [
+   "Dodoma"
+  ],
+  "borders": [
+   "BI",
+   "CD",
+   "KE",
+   "MW",
+   "MZ",
+   "RW",
+   "UG",
+   "ZM"
+  ],
+  "latlng": [
+   -6,
+   35
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "UG": {
+  "cca3": "UGA",
+  "common": "Uganda",
+  "official": "Republic of Uganda",
+  "altSpellings": [
+   "UG",
+   "Republic of Uganda",
+   "Jamhuri ya Uganda"
+  ],
+  "capital": [
+   "Kampala"
+  ],
+  "borders": [
+   "CD",
+   "KE",
+   "RW",
+   "SS",
+   "TZ"
+  ],
+  "latlng": [
+   1,
+   32
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "UA": {
+  "cca3": "UKR",
+  "common": "Ukraine",
+  "official": "Ukraine",
+  "altSpellings": [
+   "UA",
+   "Ukrayina"
+  ],
+  "capital": [
+   "Kyiv"
+  ],
+  "borders": [
+   "BY",
+   "HU",
+   "MD",
+   "PL",
+   "RO",
+   "RU",
+   "SK"
+  ],
+  "latlng": [
+   49,
+   32
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "UY": {
+  "cca3": "URY",
+  "common": "Uruguay",
+  "official": "Oriental Republic of Uruguay",
+  "altSpellings": [
+   "UY",
+   "Oriental Republic of Uruguay",
+   "República Oriental del Uruguay"
+  ],
+  "capital": [
+   "Montevideo"
+  ],
+  "borders": [
+   "AR",
+   "BR"
+  ],
+  "latlng": [
+   -33,
+   -56
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "US": {
+  "cca3": "USA",
+  "common": "United States",
+  "official": "United States of America",
+  "altSpellings": [
+   "US",
+   "USA",
+   "United States of America"
+  ],
+  "capital": [
+   "Washington D.C."
+  ],
+  "borders": [
+   "CA",
+   "MX"
+  ],
+  "latlng": [
+   38,
+   -97
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "UZ": {
+  "cca3": "UZB",
+  "common": "Uzbekistan",
+  "official": "Republic of Uzbekistan",
+  "altSpellings": [
+   "UZ",
+   "Republic of Uzbekistan",
+   "O‘zbekiston Respublikasi",
+   "Ўзбекистон Республикаси"
+  ],
+  "capital": [
+   "Tashkent"
+  ],
+  "borders": [
+   "AF",
+   "KZ",
+   "KG",
+   "TJ",
+   "TM"
+  ],
+  "latlng": [
+   41,
+   64
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "VA": {
+  "cca3": "VAT",
+  "common": "Vatican City",
+  "official": "Vatican City State",
+  "altSpellings": [
+   "VA",
+   "Holy See (Vatican City State)",
+   "Vatican City State",
+   "Vatican",
+   "Stato della Città del Vaticano"
+  ],
+  "capital": [
+   "Vatican City"
+  ],
+  "borders": [
+   "IT"
+  ],
+  "latlng": [
+   41.9,
+   12.45
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "VC": {
+  "cca3": "VCT",
+  "common": "Saint Vincent and the Grenadines",
+  "official": "Saint Vincent and the Grenadines",
+  "altSpellings": [
+   "VC"
+  ],
+  "capital": [
+   "Kingstown"
+  ],
+  "borders": [],
+  "latlng": [
+   13.25,
+   -61.2
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "VE": {
+  "cca3": "VEN",
+  "common": "Venezuela",
+  "official": "Bolivarian Republic of Venezuela",
+  "altSpellings": [
+   "VE",
+   "Bolivarian Republic of Venezuela",
+   "Venezuela, Bolivarian Republic of",
+   "República Bolivariana de Venezuela"
+  ],
+  "capital": [
+   "Caracas"
+  ],
+  "borders": [
+   "BR",
+   "CO",
+   "GY"
+  ],
+  "latlng": [
+   8,
+   -66
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "VG": {
+  "cca3": "VGB",
+  "common": "British Virgin Islands",
+  "official": "Virgin Islands",
+  "altSpellings": [
+   "VG",
+   "Virgin Islands, British"
+  ],
+  "capital": [
+   "Road Town"
+  ],
+  "borders": [],
+  "latlng": [
+   18.431383,
+   -64.62305
+  ],
+  "independent": false,
+  "unMember": false
+ },
+ "VI": {
+  "cca3": "VIR",
+  "common": "United States Virgin Islands",
+  "official": "Virgin Islands of the United States",
+  "altSpellings": [
+   "VI",
+   "Virgin Islands, U.S."
+  ],
+  "capital": [
+   "Charlotte Amalie"
+  ],
+  "borders": [],
+  "latlng": [
+   18.35,
+   -64.933333
+  ],
+  "independent": false,
+  "unMember": false
+ },
+ "VN": {
+  "cca3": "VNM",
+  "common": "Vietnam",
+  "official": "Socialist Republic of Vietnam",
+  "altSpellings": [
+   "VN",
+   "Socialist Republic of Vietnam",
+   "Cộng hòa Xã hội chủ nghĩa Việt Nam",
+   "Viet Nam"
+  ],
+  "capital": [
+   "Hanoi"
+  ],
+  "borders": [
+   "KH",
+   "CN",
+   "LA"
+  ],
+  "latlng": [
+   16.16666666,
+   107.83333333
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "VU": {
+  "cca3": "VUT",
+  "common": "Vanuatu",
+  "official": "Republic of Vanuatu",
+  "altSpellings": [
+   "VU",
+   "Republic of Vanuatu",
+   "Ripablik blong Vanuatu",
+   "République de Vanuatu"
+  ],
+  "capital": [
+   "Port Vila"
+  ],
+  "borders": [],
+  "latlng": [
+   -16,
+   167
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "WF": {
+  "cca3": "WLF",
+  "common": "Wallis and Futuna",
+  "official": "Territory of the Wallis and Futuna Islands",
+  "altSpellings": [
+   "WF",
+   "Territory of the Wallis and Futuna Islands",
+   "Territoire des îles Wallis et Futuna"
+  ],
+  "capital": [
+   "Mata-Utu"
+  ],
+  "borders": [],
+  "latlng": [
+   -13.3,
+   -176.2
+  ],
+  "independent": false,
+  "unMember": false
+ },
+ "WS": {
+  "cca3": "WSM",
+  "common": "Samoa",
+  "official": "Independent State of Samoa",
+  "altSpellings": [
+   "WS",
+   "Independent State of Samoa",
+   "Malo Saʻoloto Tutoʻatasi o Sāmoa"
+  ],
+  "capital": [
+   "Apia"
+  ],
+  "borders": [],
+  "latlng": [
+   -13.58333333,
+   -172.33333333
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "YE": {
+  "cca3": "YEM",
+  "common": "Yemen",
+  "official": "Republic of Yemen",
+  "altSpellings": [
+   "YE",
+   "Yemeni Republic",
+   "al-Jumhūriyyah al-Yamaniyyah"
+  ],
+  "capital": [
+   "Sana'a"
+  ],
+  "borders": [
+   "OM",
+   "SA"
+  ],
+  "latlng": [
+   15,
+   48
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "ZA": {
+  "cca3": "ZAF",
+  "common": "South Africa",
+  "official": "Republic of South Africa",
+  "altSpellings": [
+   "ZA",
+   "RSA",
+   "Suid-Afrika",
+   "Republic of South Africa"
+  ],
+  "capital": [
+   "Pretoria",
+   "Bloemfontein",
+   "Cape Town"
+  ],
+  "borders": [
+   "BW",
+   "LS",
+   "MZ",
+   "NA",
+   "SZ",
+   "ZW"
+  ],
+  "latlng": [
+   -29,
+   24
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "ZM": {
+  "cca3": "ZMB",
+  "common": "Zambia",
+  "official": "Republic of Zambia",
+  "altSpellings": [
+   "ZM",
+   "Republic of Zambia"
+  ],
+  "capital": [
+   "Lusaka"
+  ],
+  "borders": [
+   "AO",
+   "BW",
+   "CD",
+   "MW",
+   "MZ",
+   "NA",
+   "TZ",
+   "ZW"
+  ],
+  "latlng": [
+   -15,
+   30
+  ],
+  "independent": true,
+  "unMember": true
+ },
+ "ZW": {
+  "cca3": "ZWE",
+  "common": "Zimbabwe",
+  "official": "Republic of Zimbabwe",
+  "altSpellings": [
+   "ZW",
+   "Republic of Zimbabwe"
+  ],
+  "capital": [
+   "Harare"
+  ],
+  "borders": [
+   "BW",
+   "MZ",
+   "ZA",
+   "ZM"
+  ],
+  "latlng": [
+   -20,
+   30
+  ],
+  "independent": true,
+  "unMember": true
+ }
+}

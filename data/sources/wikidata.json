@@ -1,0 +1,10103 @@
+{
+ "MY": {
+  "qid": "Q833",
+  "fips": "MY",
+  "label": "Malaysia",
+  "altLabels": [
+   "Federation of Malaysia",
+   "Malaysia Federation"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q1865",
+    "name": "Kuala Lumpur",
+    "rank": "PreferredRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "KL",
+     "Federal Territory of Kuala Lumpur",
+     "K.L."
+    ],
+    "coord": [
+     101.695277777,
+     3.147777777
+    ]
+   },
+   {
+    "qid": "Q182378",
+    "name": "Putrajaya",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Federal Territory of Purajaya"
+    ],
+    "coord": [
+     101.69,
+     2.93
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "BN",
+   "ID",
+   "PH",
+   "SG",
+   "TH"
+  ]
+ },
+ "MM": {
+  "qid": "Q836",
+  "fips": "BM",
+  "label": "Myanmar",
+  "altLabels": [
+   "Birmania",
+   "MM",
+   "MMR",
+   "Republic of the Union of Myanmar",
+   "Union of Burma"
+  ],
+  "officialNames": [
+   "Republic of the Union of Myanmar",
+   "Socialist Republic of the Union of Burma",
+   "Union of Burma",
+   "Union of Myanmar"
+  ],
+  "capitals": [
+   {
+    "qid": "Q37400",
+    "name": "Naypyidaw",
+    "rank": "PreferredRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Nay Pyi Taw",
+     "Naypyitaw"
+    ],
+    "coord": [
+     96.115,
+     19.7475
+    ]
+   },
+   {
+    "qid": "Q37995",
+    "name": "Yangon",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [
+     "Rangoon City",
+     "Yangon City",
+     "Yangon Region"
+    ],
+    "coord": [
+     96.15611,
+     16.80528
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "BD",
+   "CN",
+   "IN",
+   "LA",
+   "TH"
+  ]
+ },
+ "NP": {
+  "qid": "Q837",
+  "fips": "NP",
+  "label": "Nepal",
+  "altLabels": [
+   "Bal-bo",
+   "Bal-po'i yul",
+   "Bal-yul",
+   "Balbo",
+   "Balpo",
+   "Balpo-yul",
+   "Federal Democratic Republic of Nepal",
+   "Naipala",
+   "Naipál",
+   "Naipála",
+   "Ne-pel",
+   "Necbal",
+   "Nehpal",
+   "Nei-pal",
+   "Nekbal",
+   "Nekpal",
+   "Nepall",
+   "Nepaul",
+   "Nepál",
+   "Nercerri",
+   "Ni-po-lo",
+   "Ni-po-louo",
+   "Niepal",
+   "Nipal",
+   "Népaal",
+   "Népál",
+   "Pa-eul-pou",
+   "Pa-le-pou",
+   "Pa-lo-pou",
+   "Pai-pou",
+   "Palpa",
+   "Palpou",
+   "Paï-pou"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q3037",
+    "name": "Kathmandu",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Kathmandu Valley",
+     "Yen",
+     "Katmandu",
+     "Yambu",
+     "Kantipur",
+     "Cadmendu",
+     "Catmandir",
+     "Catmeduour",
+     "City of Temples",
+     "Kadmendu",
+     "Kasthamandap",
+     "Káthmándú",
+     "Kathmandu Metropolitan City",
+     "Katmandir",
+     "Katmandou",
+     "Khatmandu"
+    ],
+    "coord": [
+     85.32,
+     27.71
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "CN",
+   "IN"
+  ]
+ },
+ "OM": {
+  "qid": "Q842",
+  "fips": "MU",
+  "label": "Oman",
+  "altLabels": [
+   "Sultanate of Oman",
+   "Uman",
+   "om",
+   "omn"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q3826",
+    "name": "Muscat",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Muskat",
+     "Maskat"
+    ],
+    "coord": [
+     58.592222222,
+     23.613888888
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "AE",
+   "IR",
+   "SA",
+   "YE"
+  ]
+ },
+ "PK": {
+  "qid": "Q843",
+  "fips": "PK",
+  "label": "Pakistan",
+  "altLabels": [
+   "Hồi Quốc",
+   "Islamic Republic of Pakistan",
+   "Republic of Pakistan",
+   "Tây Hồi",
+   "pk"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q1362",
+    "name": "Islamabad",
+    "rank": "PreferredRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     73.036944444,
+     33.698888888
+    ]
+   },
+   {
+    "qid": "Q93230",
+    "name": "Rawalpindi",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [
+     "Pindi",
+     "Rawal Pindi"
+    ],
+    "coord": [
+     73.0679,
+     33.6007
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "AF",
+   "CN",
+   "IN",
+   "IR"
+  ]
+ },
+ "QA": {
+  "qid": "Q846",
+  "fips": "QA",
+  "label": "Qatar",
+  "altLabels": [
+   "State of Qatar",
+   "qa",
+   "qat"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q3861",
+    "name": "Doha",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     51.529444444,
+     25.286111111
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "IR",
+   "SA"
+  ]
+ },
+ "SA": {
+  "qid": "Q851",
+  "fips": "SA",
+  "label": "Saudi Arabia",
+  "altLabels": [
+   "Kingdom of Saudi Arabia",
+   "Saudi"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q277505",
+    "name": "Diriyah",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [
+     "Dariyya",
+     "Dereyeh",
+     "Ad-Diriyah",
+     "AdDiriyah",
+     "Al-Diriyah",
+     "AlDiriyah"
+    ],
+    "coord": [
+     46.575555555,
+     24.733333333
+    ]
+   },
+   {
+    "qid": "Q3692",
+    "name": "Riyadh",
+    "rank": "PreferredRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Al Riyadh",
+     "Al-Riyadh",
+     "AlRiyadh",
+     "Reyadh",
+     "Ar-Riyadh"
+    ],
+    "coord": [
+     46.715,
+     24.638333333
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "AE",
+   "BH",
+   "EG",
+   "IQ",
+   "IR",
+   "JO",
+   "KW",
+   "OM",
+   "QA",
+   "YE"
+  ]
+ },
+ "LK": {
+  "qid": "Q854",
+  "fips": "CE",
+  "label": "Sri Lanka",
+  "altLabels": [
+   "Ceylan",
+   "Democratic Socialist Republic of Sri Lanka",
+   "Lanka, Sri",
+   "SRI",
+   "Serendib",
+   "Srilanka",
+   "Taprobane",
+   "ce",
+   "lk",
+   "lke",
+   "sri"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q35381",
+    "name": "Colombo",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     79.860555555,
+     6.926666666
+    ]
+   },
+   {
+    "qid": "Q41963",
+    "name": "Sri Jayawardenepura Kotte",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     79.916388888,
+     6.9
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "IN"
+  ]
+ },
+ "SY": {
+  "qid": "Q858",
+  "fips": "SY",
+  "label": "Syria",
+  "altLabels": [
+   "Syrian Arab Republic",
+   "Sūriyā"
+  ],
+  "officialNames": [
+   "Syria",
+   "Syrian Arab Republic"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3766",
+    "name": "Damascus",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Mint of Damascus",
+     "Jasmine city",
+     "Sham city"
+    ],
+    "coord": [
+     36.291944444,
+     33.513055555
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "IL",
+   "IQ",
+   "JO",
+   "LB",
+   "TR"
+  ]
+ },
+ "TJ": {
+  "qid": "Q863",
+  "fips": "TI",
+  "label": "Tajikistan",
+  "altLabels": [
+   "Republic of Tajikistan",
+   "tj"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q9365",
+    "name": "Dushanbe",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Stalinabad",
+     "Dyushambe"
+    ],
+    "coord": [
+     68.786388888,
+     38.573055555
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "AF",
+   "CN",
+   "KG",
+   "UZ"
+  ]
+ },
+ "TW": {
+  "qid": "Q865",
+  "fips": "TW",
+  "label": "Taiwan",
+  "altLabels": [
+   "China, Republic of",
+   "Chinese Republic",
+   "Chinese Taipei",
+   "Chunghwa Minkuo",
+   "Chunghwa Minkwo",
+   "Free China",
+   "Nationalist China",
+   "ROC",
+   "Republic of China",
+   "Republic of China (Taiwan)",
+   "TW",
+   "TWN",
+   "Taiwan",
+   "Taiwan ROC",
+   "The ROC"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q46451169",
+    "name": "Ch'ung-ch'ing",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [
+     "Chongqing",
+     "Chungking"
+    ],
+    "coord": [
+     106.55,
+     29.55
+    ]
+   },
+   {
+    "qid": "Q30002",
+    "name": "Chengdu",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [
+     "Chengtu",
+     "Chengdu Shi",
+     "Baghshūr",
+     "Cheng-tu",
+     "Cheng-tu Shih",
+     "Chengdou",
+     "Chingtu-fu",
+     "Sin-din-fu",
+     "Sindafu",
+     "Tchengtou",
+     "Tchingtou"
+    ],
+    "coord": [
+     104.063333333,
+     30.66
+    ]
+   },
+   {
+    "qid": "Q4164068",
+    "name": "Jingzhao",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     116.391388888,
+     39.905
+    ]
+   },
+   {
+    "qid": "Q46452338",
+    "name": "Kuang-chou",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [
+     "Canton",
+     "Guangzhou (ROC)"
+    ],
+    "coord": [
+     113.258976111,
+     23.128795
+    ]
+   },
+   {
+    "qid": "Q10906766",
+    "name": "Nan-ching",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [
+     "Nanking",
+     "Nanjing",
+     "Capital special city",
+     "Nanking special city"
+    ],
+    "coord": [
+     118.77864,
+     32.04316
+    ]
+   },
+   {
+    "qid": "Q24841127",
+    "name": "Nanjing Fu",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [],
+    "coord": null
+   },
+   {
+    "qid": "Q7334692",
+    "name": "Shuntian Fu",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [
+     "Metropolitian Prefecture of Shuntian"
+    ],
+    "coord": [
+     116.391388888,
+     39.905
+    ]
+   },
+   {
+    "qid": "Q1867",
+    "name": "Taipei",
+    "rank": "PreferredRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Taipei City",
+     "Tanshoui",
+     "The City of Azaleas",
+     "Taipak",
+     "Tâi-pak",
+     "Thòi-pet",
+     "Thoipet",
+     "Taihoku",
+     "City of Taipei",
+     "Tai Pei",
+     "Taibei"
+    ],
+    "coord": [
+     121.5625,
+     25.0375
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "CN",
+   "JP",
+   "PH"
+  ]
+ },
+ "TH": {
+  "qid": "Q869",
+  "fips": "TH",
+  "label": "Thailand",
+  "altLabels": [
+   "Kingdom of Siam",
+   "Kingdom of Thailand",
+   "Prathet Thai",
+   "Ratcha-anachak Thai",
+   "Thai",
+   "The Kingdom of Siam",
+   "The Kingdom of Thailand",
+   "th"
+  ],
+  "officialNames": [
+   "Kingdom of Thailand"
+  ],
+  "capitals": [
+   {
+    "qid": "Q1861",
+    "name": "Bangkok",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Bangkok, Thailand",
+     "Krung Thep",
+     "Krungthepmahanakhon Amonrattanakosin Mahintharayutthaya Mahadilokphop Noppharatratchathaniburirom Udomratchaniwetmahasathan Amonphimanawatansathit Sakkathattiyawitsanukamprasit",
+     "Sia-Yut'hia"
+    ],
+    "coord": [
+     100.516666666,
+     13.75
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "KH",
+   "LA",
+   "MM",
+   "MY"
+  ]
+ },
+ "TM": {
+  "qid": "Q874",
+  "fips": "TX",
+  "label": "Turkmenistan",
+  "altLabels": [
+   "Turkmenia",
+   "tm"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q23438",
+    "name": "Ashgabat",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "'Ishqabad",
+     "`Ishqabad",
+     "`Ishqábád",
+     "Ak-Gaudan",
+     "Aschchabad",
+     "Ashabad",
+     "Ashkabad",
+     "Ashkabat",
+     "Ashqabad",
+     "Askabad",
+     "Askhabad",
+     "Ishqabad",
+     "Ishqabat",
+     "Konjikala"
+    ],
+    "coord": [
+     58.383333333,
+     37.95
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "AF",
+   "IR",
+   "KZ",
+   "UZ"
+  ]
+ },
+ "AE": {
+  "qid": "Q878",
+  "fips": "AE",
+  "label": "United Arab Emirates",
+  "altLabels": [
+   "Emirates",
+   "U.A.E.",
+   "ae",
+   "the Emirates",
+   "the U.A.E.",
+   "the UAE",
+   "the United Arab Emirates"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q1519",
+    "name": "Abu Dhabi",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Abū Dhabi",
+     "Abudhabi"
+    ],
+    "coord": [
+     54.396944444,
+     24.451111111
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "IR",
+   "OM",
+   "SA"
+  ]
+ },
+ "VN": {
+  "qid": "Q881",
+  "fips": "VM",
+  "label": "Vietnam",
+  "altLabels": [
+   "SRV",
+   "Socialist Republic of Viet Nam",
+   "VIE",
+   "VNM"
+  ],
+  "officialNames": [
+   "Socialist Republic of Vietnam"
+  ],
+  "capitals": [
+   {
+    "qid": "Q1858",
+    "name": "Hanoi",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Tonkin",
+     "Thang Long",
+     "Dong Do",
+     "Đại La",
+     "Ha Noi",
+     "Hà Nội"
+    ],
+    "coord": [
+     105.84117,
+     21.0245
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "CN",
+   "KH",
+   "LA"
+  ]
+ },
+ "KR": {
+  "qid": "Q884",
+  "fips": "KS",
+  "label": "South Korea",
+  "altLabels": [
+   "Choson",
+   "Daehan Minguk",
+   "Daehanminguk",
+   "Hanguk",
+   "Korea (South)",
+   "Korea Republic",
+   "Rep. Korea",
+   "Republic of Korea",
+   "S. Korea",
+   "Silla"
+  ],
+  "officialNames": [
+   "Republic of Korea"
+  ],
+  "capitals": [
+   {
+    "qid": "Q8684",
+    "name": "Seoul",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Hanyang",
+     "Gyeongseong",
+     "Keijō",
+     "Wiryeseong",
+     "Hanseong",
+     "Keijou",
+     "Namgyeong",
+     "Seoul Special City",
+     "Sŏul T'ŭkpyŏlsi"
+    ],
+    "coord": [
+     126.99,
+     37.56
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "CN",
+   "JP",
+   "KP"
+  ]
+ },
+ "AF": {
+  "qid": "Q889",
+  "fips": "AF",
+  "label": "Afghanistan",
+  "altLabels": [
+   "Affghanistan",
+   "Affghanisthan",
+   "Affghaunistan",
+   "Afghania",
+   "Afghanisthan",
+   "Afghaunistan",
+   "Afghaunistaun"
+  ],
+  "officialNames": [
+   "Islamic Emirate of Afghanistan"
+  ],
+  "capitals": [
+   {
+    "qid": "Q5838",
+    "name": "Kabul",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Kabol",
+     "Cabul",
+     "Cabool",
+     "Caubul",
+     "Kaboul"
+    ],
+    "coord": [
+     69.165833333,
+     34.532777777
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "CN",
+   "IR",
+   "PK",
+   "TJ",
+   "TM",
+   "UZ"
+  ]
+ },
+ "BD": {
+  "qid": "Q902",
+  "fips": "BG",
+  "label": "Bangladesh",
+  "altLabels": [
+   "Bangla Desh",
+   "Country of Bengal",
+   "Land of Bengal",
+   "People's Republic of Bangladesh",
+   "bd"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q1354",
+    "name": "Dhaka",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Dacca",
+     "Dhaka City"
+    ],
+    "coord": [
+     90.394444444,
+     23.728888888
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "IN",
+   "MM"
+  ]
+ },
+ "ML": {
+  "qid": "Q912",
+  "fips": "ML",
+  "label": "Mali",
+  "altLabels": [
+   "Republic of Mali",
+   "ml"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q3703",
+    "name": "Bamako",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     -7.992222222,
+     12.645833333
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "BF",
+   "CI",
+   "DZ",
+   "GN",
+   "MR",
+   "NE",
+   "SN"
+  ]
+ },
+ "AO": {
+  "qid": "Q916",
+  "fips": "AO",
+  "label": "Angola",
+  "altLabels": [
+   "Ngola",
+   "Republic of Angola",
+   "ao"
+  ],
+  "officialNames": [
+   "People's Republic of Angola",
+   "Republic of Angola"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3897",
+    "name": "Luanda",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Loanda",
+     "Loanda, Angola",
+     "Luanda, Angola",
+     "Saint Paul of Loanda",
+     "Saint Paul of Luanda",
+     "São Paulo da Assunção de Loanda",
+     "Sao Paulo de Loanda",
+     "São Paulo de Loanda",
+     "Sao Paulo, Angola",
+     "São Paulo, Angola",
+     "St Paul of Loanda",
+     "St Paul of Luanda",
+     "St. Paul of Loanda",
+     "St. Paul of Luanda"
+    ],
+    "coord": [
+     13.23,
+     -8.815
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "CD",
+   "CG",
+   "GA",
+   "NA",
+   "ZM"
+  ]
+ },
+ "BT": {
+  "qid": "Q917",
+  "fips": "BT",
+  "label": "Bhutan",
+  "altLabels": [
+   "BHU",
+   "Kingdom of Bhutan"
+  ],
+  "officialNames": [
+   "Kingdom of Bhutan"
+  ],
+  "capitals": [
+   {
+    "qid": "Q9270",
+    "name": "Thimphu",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Thimpu",
+     "ཐིམ་ཕུ་"
+    ],
+    "coord": [
+     89.63367,
+     27.47135
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "CN",
+   "IN"
+  ]
+ },
+ "BN": {
+  "qid": "Q921",
+  "fips": "BX",
+  "label": "Brunei",
+  "altLabels": [
+   "Nation of Brunei, the Abode of Peace",
+   "Negara Brunei Darussalam",
+   "bn"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q9279",
+    "name": "Bandar Seri Begawan",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "BSB",
+     "Bandar",
+     "Seri Begawan",
+     "Bandar Brunei",
+     "Brunei Town"
+    ],
+    "coord": [
+     114.916666666,
+     4.916666666
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "MY"
+  ]
+ },
+ "TZ": {
+  "qid": "Q924",
+  "fips": "TZ",
+  "label": "Tanzania",
+  "altLabels": [
+   "Tanzania, United Republic of",
+   "United Republic of Tanganyika and Zanzibar",
+   "United Republic of Tanzania",
+   "tz",
+   "tza"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q1960",
+    "name": "Dar es Salaam",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     39.280277777,
+     -6.816111111
+    ]
+   },
+   {
+    "qid": "Q3866",
+    "name": "Dodoma",
+    "rank": "PreferredRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Dodoma City"
+    ],
+    "coord": [
+     35.746,
+     -6.1835
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "BI",
+   "CD",
+   "KE",
+   "MW",
+   "MZ",
+   "RW",
+   "SC",
+   "UG",
+   "ZM"
+  ]
+ },
+ "PH": {
+  "qid": "Q928",
+  "fips": "RP",
+  "label": "Philippines",
+  "altLabels": [
+   "Philippine Islands",
+   "RP",
+   "Republic of the Philippines",
+   "The Philippines"
+  ],
+  "officialNames": [
+   "Republic of the Philippines"
+  ],
+  "capitals": [
+   {
+    "qid": "Q1461",
+    "name": "Manila",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "City of Manila",
+     "Pearl of the Orient",
+     "Queen City of the Pacific and others"
+    ],
+    "coord": [
+     120.977222222,
+     14.595833333
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "CN",
+   "ID",
+   "JP",
+   "MY",
+   "PW",
+   "TW"
+  ]
+ },
+ "CF": {
+  "qid": "Q929",
+  "fips": "CT",
+  "label": "Central African Republic",
+  "altLabels": [
+   "Central Africa",
+   "cf"
+  ],
+  "officialNames": [
+   "Central African Republic"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3832",
+    "name": "Bangui",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     18.562833333,
+     4.37325
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "CD",
+   "CG",
+   "CM",
+   "SD",
+   "SS",
+   "TD"
+  ]
+ },
+ "TG": {
+  "qid": "Q945",
+  "fips": "TO",
+  "label": "Togo",
+  "altLabels": [
+   "Togolese Republic",
+   "tg"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q3792",
+    "name": "Lomé",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Lome",
+     "Lome, Togo",
+     "Lomé, Togo"
+    ],
+    "coord": [
+     1.215833333,
+     6.13
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "BF",
+   "BJ",
+   "GH"
+  ]
+ },
+ "TN": {
+  "qid": "Q948",
+  "fips": "TS",
+  "label": "Tunisia",
+  "altLabels": [
+   "Republic of Tunisia",
+   "Tunisian Republic",
+   "tn"
+  ],
+  "officialNames": [
+   "Republic of Tunisia",
+   "Tunisia"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3572",
+    "name": "Tunis",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     10.18,
+     36.800833333
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "DZ",
+   "LY"
+  ]
+ },
+ "ZM": {
+  "qid": "Q953",
+  "fips": "ZA",
+  "label": "Zambia",
+  "altLabels": [
+   "Republic of Zambia",
+   "Zed"
+  ],
+  "officialNames": [
+   "Zambia"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3881",
+    "name": "Lusaka",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     28.283333333,
+     -15.416666666
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "AO",
+   "BW",
+   "CD",
+   "MW",
+   "MZ",
+   "NA",
+   "TZ",
+   "ZW"
+  ]
+ },
+ "ZW": {
+  "qid": "Q954",
+  "fips": "ZI",
+  "label": "Zimbabwe",
+  "altLabels": [
+   "Republic of Zimbabwe",
+   "Rhodesia",
+   "Southern Rhodesia",
+   "Zimbabwe Rhodesia"
+  ],
+  "officialNames": [
+   "Rhodesia",
+   "Zimbabwe"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3921",
+    "name": "Harare",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Fort Salisbury",
+     "Salisbury, Rhodesia",
+     "Salisbury, Zimbabwe"
+    ],
+    "coord": [
+     31.052222222,
+     -17.829166666
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "BW",
+   "MZ",
+   "ZA",
+   "ZM"
+  ]
+ },
+ "SS": {
+  "qid": "Q958",
+  "fips": "OD",
+  "label": "South Sudan",
+  "altLabels": [
+   "Republic of South Sudan",
+   "Southern Sudan",
+   "ss"
+  ],
+  "officialNames": [
+   "Republic of South Sudan",
+   "South Sudan"
+  ],
+  "capitals": [
+   {
+    "qid": "Q1947",
+    "name": "Juba",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     31.5825,
+     4.853888888
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "CD",
+   "CF",
+   "ET",
+   "KE",
+   "SD",
+   "UG"
+  ]
+ },
+ "BJ": {
+  "qid": "Q962",
+  "fips": "BN",
+  "label": "Benin",
+  "altLabels": [
+   "Republic of Benin"
+  ],
+  "officialNames": [
+   "Republic of Benin"
+  ],
+  "capitals": [
+   {
+    "qid": "Q43595",
+    "name": "Cotonou",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [
+     "seat of government"
+    ],
+    "altNames": [
+     "Kútɔ̀nú"
+    ],
+    "coord": [
+     2.416666666,
+     6.366666666
+    ]
+   },
+   {
+    "qid": "Q3799",
+    "name": "Porto-Novo",
+    "rank": "PreferredRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Ajashe",
+     "Hogbonu"
+    ],
+    "coord": [
+     2.616666666,
+     6.483333333
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "BF",
+   "NE",
+   "NG",
+   "TG"
+  ]
+ },
+ "BW": {
+  "qid": "Q963",
+  "fips": "BC",
+  "label": "Botswana",
+  "altLabels": [
+   "Lefatshe la Botswana",
+   "Republic of Botswana",
+   "bw"
+  ],
+  "officialNames": [
+   "Republic of Botswana"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3919",
+    "name": "Gaborone",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Gabs",
+     "Gaberones",
+     "Motse-Mshate"
+    ],
+    "coord": [
+     25.908611111,
+     -24.656944444
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "NA",
+   "ZA",
+   "ZM",
+   "ZW"
+  ]
+ },
+ "BF": {
+  "qid": "Q965",
+  "fips": "UV",
+  "label": "Burkina Faso",
+  "altLabels": [
+   "Republic of Burkina Faso",
+   "Republic of Upper Volta (-1984)",
+   "bf"
+  ],
+  "officialNames": [
+   "Burkina Faso"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3777",
+    "name": "Ouagadougou",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Ouaga",
+     "Kumbee-Tenga",
+     "Wagadugu"
+    ],
+    "coord": [
+     -1.5275,
+     12.368611111
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "BJ",
+   "CI",
+   "GH",
+   "ML",
+   "NE",
+   "TG"
+  ]
+ },
+ "BI": {
+  "qid": "Q967",
+  "fips": "BY",
+  "label": "Burundi",
+  "altLabels": [
+   "Gouvernement du Burundi",
+   "Republic of Burundi",
+   "Republika y'Uburundi",
+   "bi"
+  ],
+  "officialNames": [
+   "Republic of Burundi"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3854",
+    "name": "Bujumbura",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [
+     "Usumbura",
+     "Buja"
+    ],
+    "coord": [
+     29.361111111,
+     -3.3825
+    ]
+   },
+   {
+    "qid": "Q167551",
+    "name": "Gitega",
+    "rank": "PreferredRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Kitega"
+    ],
+    "coord": [
+     29.925,
+     -3.428333333
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "CD",
+   "RW",
+   "TZ"
+  ]
+ },
+ "KM": {
+  "qid": "Q970",
+  "fips": "CN",
+  "label": "Comoros",
+  "altLabels": [
+   "Juzur al-Qamar",
+   "Juzur al-Qumur",
+   "Massiwa ya komori",
+   "Udzima wa Komori",
+   "Union des Comores",
+   "Union of the Comoros",
+   "al-Ittiḥād al-Qumurī",
+   "km",
+   "ouvoimoja wakomori",
+   "the Comoros"
+  ],
+  "officialNames": [
+   "Union of the Comoros"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3901",
+    "name": "Moroni",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Moroni, Comoros"
+    ],
+    "coord": [
+     43.253611111,
+     -11.703611111
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "FR",
+   "MG",
+   "MZ",
+   "SC",
+   "TZ"
+  ]
+ },
+ "CG": {
+  "qid": "Q971",
+  "fips": "CF",
+  "label": "Republic of the Congo",
+  "altLabels": [
+   "Congo (Brazzaville)",
+   "Congo Republic",
+   "Rep. Congo",
+   "Republic of Congo",
+   "Republique du Congo",
+   "République du Congo",
+   "cg"
+  ],
+  "officialNames": [
+   "Republic of the Congo"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3844",
+    "name": "Brazzaville",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     15.271111111,
+     -4.269444444
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "AO",
+   "CD",
+   "CF",
+   "CM",
+   "GA"
+  ]
+ },
+ "CD": {
+  "qid": "Q974",
+  "fips": "CG",
+  "label": "Democratic Republic of the Congo",
+  "altLabels": [
+   "COD",
+   "Congo (Kinshasa)",
+   "D.R.C.",
+   "DR Congo",
+   "DRC",
+   "Dem. Rep. Congo",
+   "Dem. Republic of Congo",
+   "Dem. Republic of the Congo",
+   "Democratic Republic of Congo",
+   "cd"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q3838",
+    "name": "Kinshasa",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Leopoldstad"
+    ],
+    "coord": [
+     15.311944444,
+     -4.321944444
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "AO",
+   "BI",
+   "CF",
+   "CG",
+   "CM",
+   "RW",
+   "SD",
+   "SS",
+   "TZ",
+   "UG",
+   "ZM"
+  ]
+ },
+ "DJ": {
+  "qid": "Q977",
+  "fips": "DJ",
+  "label": "Djibouti",
+  "altLabels": [
+   "Gabuuti",
+   "Jabuuti",
+   "Jībūtī",
+   "Republic of Djibouti",
+   "dj"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q3604",
+    "name": "Djibouti",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Djibouti City",
+     "Djibouti (city)"
+    ],
+    "coord": [
+     43.148055555,
+     11.595
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "ER",
+   "ET",
+   "SO"
+  ]
+ },
+ "GQ": {
+  "qid": "Q983",
+  "fips": "EK",
+  "label": "Equatorial Guinea",
+  "altLabels": [
+   "GEQ",
+   "Republic of Equatorial Guinea",
+   "gq"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q1140136",
+    "name": "Ciudad de la Paz",
+    "rank": "PreferredRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Oyala"
+    ],
+    "coord": [
+     10.822222222,
+     1.591666666
+    ]
+   },
+   {
+    "qid": "Q3818",
+    "name": "Malabo",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [
+     "Santa Isabel",
+     "Port Clarence"
+    ],
+    "coord": [
+     8.7737,
+     3.752063888
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "CM",
+   "GA",
+   "ST"
+  ]
+ },
+ "ER": {
+  "qid": "Q986",
+  "fips": "ER",
+  "label": "Eritrea",
+  "altLabels": [
+   "Ertrā",
+   "Iritriyā",
+   "State of Eritrea",
+   "er"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q3642",
+    "name": "Asmara",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Asmera"
+    ],
+    "coord": [
+     38.916666666,
+     15.333333333
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "DJ",
+   "ET",
+   "SD"
+  ]
+ },
+ "GA": {
+  "qid": "Q1000",
+  "fips": "GB",
+  "label": "Gabon",
+  "altLabels": [
+   "GAB",
+   "Gabonese Republic",
+   "Republique Gabonaise",
+   "République Gabonaise",
+   "ga"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q3825",
+    "name": "Libreville",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Libreville, Gabon"
+    ],
+    "coord": [
+     9.440277777,
+     0.407777777
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "AO",
+   "CG",
+   "CM",
+   "GQ",
+   "ST"
+  ]
+ },
+ "GM": {
+  "qid": "Q1005",
+  "fips": "GA",
+  "label": "The Gambia",
+  "altLabels": [
+   "Gambia",
+   "Islamic Republic of the Gambia",
+   "Republic of the Gambia"
+  ],
+  "officialNames": [
+   "Republic of The Gambia"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3726",
+    "name": "Banjul",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Bathurst",
+     "City of Banjul"
+    ],
+    "coord": [
+     -16.5775,
+     13.453055555
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "SN"
+  ]
+ },
+ "GN": {
+  "qid": "Q1006",
+  "fips": "GV",
+  "label": "Guinea",
+  "altLabels": [
+   "GUI",
+   "Guinea-Conakry",
+   "Republic of Guinea",
+   "gn"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q3733",
+    "name": "Conakry",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     -13.712222222,
+     9.509166666
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "CI",
+   "GW",
+   "LR",
+   "ML",
+   "SL",
+   "SN"
+  ]
+ },
+ "GW": {
+  "qid": "Q1007",
+  "fips": "PU",
+  "label": "Guinea-Bissau",
+  "altLabels": [
+   "GBS",
+   "Republic of Guinea-Bissau",
+   "gw"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q3739",
+    "name": "Bissau",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     -15.583333333,
+     11.86
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "GN",
+   "SN"
+  ]
+ },
+ "CI": {
+  "qid": "Q1008",
+  "fips": "IV",
+  "label": "Ivory Coast",
+  "altLabels": [
+   "Cote Ivoire",
+   "Cote d'Ivoire",
+   "Cote d'lvoire",
+   "Cote-d'Ivoire",
+   "Côte-d'Ivoire",
+   "Republic of Cote d'Ivoire",
+   "Republic of Côte d'Ivoire",
+   "Republic of Ivory Coast",
+   "Republic of the Ivory Coast",
+   "The Ivory Coast",
+   "ci"
+  ],
+  "officialNames": [
+   "Republic of Côte d’Ivoire"
+  ],
+  "capitals": [
+   {
+    "qid": "Q1515",
+    "name": "Abidjan",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     -4.026666666,
+     5.336388888
+    ]
+   },
+   {
+    "qid": "Q3768",
+    "name": "Yamoussoukro",
+    "rank": "PreferredRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     -5.274166666,
+     6.816111111
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "BF",
+   "GH",
+   "GN",
+   "LR",
+   "ML"
+  ]
+ },
+ "CM": {
+  "qid": "Q1009",
+  "fips": "CM",
+  "label": "Cameroon",
+  "altLabels": [
+   "Republic of Cameroon"
+  ],
+  "officialNames": [
+   "Republic of Cameroon"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3808",
+    "name": "Yaoundé",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Yaounde",
+     "Ongola",
+     "Yaounde, Cameroon",
+     "Yaoundé, Cameroon"
+    ],
+    "coord": [
+     11.518055555,
+     3.857777777
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "CF",
+   "CG",
+   "GA",
+   "GQ",
+   "NG",
+   "TD"
+  ]
+ },
+ "CV": {
+  "qid": "Q1011",
+  "fips": "CV",
+  "label": "Cape Verde",
+  "altLabels": [
+   "Cape Verde Islands",
+   "Republic of Cabo Verde",
+   "Republic of Cape Verde"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q3751",
+    "name": "Praia",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     -23.509155555,
+     14.917719444
+    ]
+   }
+  ],
+  "sharesBorderWith": []
+ },
+ "LS": {
+  "qid": "Q1013",
+  "fips": "LT",
+  "label": "Lesotho",
+  "altLabels": [
+   "Kingdom of Lesotho",
+   "LES",
+   "The Mountain Kingdom",
+   "ls"
+  ],
+  "officialNames": [
+   "Kingdom of Lesotho",
+   "Lesotho"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3909",
+    "name": "Maseru",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     27.48,
+     -29.31
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "ZA"
+  ]
+ },
+ "LR": {
+  "qid": "Q1014",
+  "fips": "LI",
+  "label": "Liberia",
+  "altLabels": [
+   "Liber",
+   "Republic of Liberia",
+   "lr"
+  ],
+  "officialNames": [
+   "Liberia"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3748",
+    "name": "Monrovia",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     -10.804722222,
+     6.310555555
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "CI",
+   "GN",
+   "SL"
+  ]
+ },
+ "LY": {
+  "qid": "Q1016",
+  "fips": "LY",
+  "label": "Libya",
+  "altLabels": [
+   "LBA",
+   "State of Libya",
+   "ly"
+  ],
+  "officialNames": [
+   "State of Libya"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3579",
+    "name": "Tripoli",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Tarabulus"
+    ],
+    "coord": [
+     13.1875,
+     32.8875
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "DZ",
+   "EG",
+   "NE",
+   "SD",
+   "TD",
+   "TN"
+  ]
+ },
+ "MG": {
+  "qid": "Q1019",
+  "fips": "MA",
+  "label": "Madagascar",
+  "altLabels": [
+   "Malagascar",
+   "Malagaskar",
+   "Republic of Madagascar",
+   "mg"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q3915",
+    "name": "Antananarivo",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Analamanga",
+     "Iarivo",
+     "Tananarive"
+    ],
+    "coord": [
+     47.525,
+     -18.91
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "FR",
+   "KM",
+   "MZ",
+   "SC"
+  ]
+ },
+ "MW": {
+  "qid": "Q1020",
+  "fips": "MI",
+  "label": "Malawi",
+  "altLabels": [
+   "MAW",
+   "Republic of Malawi",
+   "mw"
+  ],
+  "officialNames": [
+   "Malawi"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3876",
+    "name": "Lilongwe",
+    "rank": "PreferredRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     33.768055555,
+     -13.986388888
+    ]
+   },
+   {
+    "qid": "Q219117",
+    "name": "Zomba",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     35.318801,
+     -15.385957
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "MZ",
+   "TZ",
+   "ZM"
+  ]
+ },
+ "MR": {
+  "qid": "Q1025",
+  "fips": "MR",
+  "label": "Mauritania",
+  "altLabels": [
+   "Agawej",
+   "Gannaar",
+   "Gànnaar",
+   "Islamic Republic of Mauritania",
+   "Mauretania",
+   "Moritani",
+   "Muritanya",
+   "Murutaane",
+   "mr"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q3688",
+    "name": "Nouakchott",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Capital of Mauritania",
+     "Nawakshut",
+     "Nawākshūṭ",
+     "Nouakchot",
+     "Nouakchott, Mauritania",
+     "Noukchott",
+     "Nuwākshūṭ"
+    ],
+    "coord": [
+     -15.9785,
+     18.08581
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "DZ",
+   "EH",
+   "ML",
+   "SN"
+  ]
+ },
+ "MU": {
+  "qid": "Q1027",
+  "fips": "MP",
+  "label": "Mauritius",
+  "altLabels": [
+   "MRI",
+   "MU",
+   "Maurice",
+   "Moris",
+   "Republic of Mauritius"
+  ],
+  "officialNames": [
+   "Mauritius"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3929",
+    "name": "Port Louis",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Port-Louis",
+     "Polwi",
+     "Porlwi"
+    ],
+    "coord": [
+     57.498888888,
+     -20.161944444
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "FR",
+   "MV",
+   "SC"
+  ]
+ },
+ "MA": {
+  "qid": "Q1028",
+  "fips": "MO",
+  "label": "Morocco",
+  "altLabels": [
+   "Kingdom of Morocco",
+   "Lmaġrib",
+   "Maroc",
+   "Marocco",
+   "al-Maġrib"
+  ],
+  "officialNames": [
+   "Kingdom of Morocco",
+   "Morocco"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3551",
+    "name": "Rabat",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Rabbat"
+    ],
+    "coord": [
+     -6.841388888,
+     34.021111111
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "DZ",
+   "EH",
+   "ES"
+  ]
+ },
+ "MZ": {
+  "qid": "Q1029",
+  "fips": "MZ",
+  "label": "Mozambique",
+  "altLabels": [
+   "Moçambique",
+   "Republic of Mozambique",
+   "República de Moçambique",
+   "mz"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q3889",
+    "name": "Maputo",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Lourenço Marques",
+     "Cam Phumo"
+    ],
+    "coord": [
+     32.573333333,
+     -25.968888888
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "KM",
+   "MW",
+   "SZ",
+   "TZ",
+   "ZA",
+   "ZM",
+   "ZW"
+  ]
+ },
+ "NA": {
+  "qid": "Q1030",
+  "fips": "WA",
+  "label": "Namibia",
+  "altLabels": [
+   "Republic of Namibia",
+   "na"
+  ],
+  "officialNames": [
+   "Namibia"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3935",
+    "name": "Windhoek",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Windhuk",
+     "Otjomuise",
+     "Windhök",
+     "ǀAi-ǁGams"
+    ],
+    "coord": [
+     17.083611111,
+     -22.57
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "AO",
+   "BW",
+   "ZA",
+   "ZM"
+  ]
+ },
+ "NE": {
+  "qid": "Q1032",
+  "fips": "NG",
+  "label": "Niger",
+  "altLabels": [
+   "Republic Niger",
+   "Republic of Niger",
+   "Republic of the Niger",
+   "The Niger",
+   "ne"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q3674",
+    "name": "Niamey",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Niamey Urban Community"
+    ],
+    "coord": [
+     2.1175,
+     13.515
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "BF",
+   "BJ",
+   "DZ",
+   "LY",
+   "ML",
+   "NG",
+   "TD"
+  ]
+ },
+ "NG": {
+  "qid": "Q1033",
+  "fips": "NI",
+  "label": "Nigeria",
+  "altLabels": [
+   "Federal Republic of Nigeria",
+   "Naija"
+  ],
+  "officialNames": [
+   "Federal Republic of Nigeria",
+   "Nigeria"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3787",
+    "name": "Abuja",
+    "rank": "PreferredRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     7.491388888,
+     9.055555555
+    ]
+   },
+   {
+    "qid": "Q8673",
+    "name": "Lagos",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [
+     "Lagos City"
+    ],
+    "coord": [
+     3.393611111,
+     6.456111111
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "BJ",
+   "CM",
+   "NE",
+   "ST",
+   "TD"
+  ]
+ },
+ "UG": {
+  "qid": "Q1036",
+  "fips": "UG",
+  "label": "Uganda",
+  "altLabels": [
+   "+256",
+   "Ouganda",
+   "Pearl of Africa",
+   "Republic of Uganda",
+   "The Republic of Uganda",
+   "Ugandah",
+   "ug"
+  ],
+  "officialNames": [
+   "Uganda"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3894",
+    "name": "Kampala",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     32.581111111,
+     0.313611111
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "CD",
+   "KE",
+   "RW",
+   "SD",
+   "SS",
+   "TZ"
+  ]
+ },
+ "RW": {
+  "qid": "Q1037",
+  "fips": "RW",
+  "label": "Rwanda",
+  "altLabels": [
+   "Republic of Rwanda",
+   "The Land of a Thousand Hills"
+  ],
+  "officialNames": [
+   "Republic of Rwanda"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3859",
+    "name": "Kigali",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Kigali City",
+     "City of Kigali"
+    ],
+    "coord": [
+     30.115,
+     -1.9525
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "BI",
+   "CD",
+   "TZ",
+   "UG"
+  ]
+ },
+ "ST": {
+  "qid": "Q1039",
+  "fips": "TP",
+  "label": "São Tomé and Príncipe",
+  "altLabels": [
+   "Democratic Republic of São Tomé and Príncipe",
+   "Sao Tome & Principe",
+   "Sao Tome and Principe",
+   "São Tomé og Príncipe",
+   "st"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q3932",
+    "name": "São Tomé",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     6.728333333,
+     0.3375
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "GA",
+   "GQ",
+   "NG"
+  ]
+ },
+ "SN": {
+  "qid": "Q1041",
+  "fips": "SG",
+  "label": "Senegal",
+  "altLabels": [
+   "Republic of Senegal"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q3718",
+    "name": "Dakar",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     -17.432,
+     14.672555555
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "GM",
+   "GN",
+   "GW",
+   "ML",
+   "MR"
+  ]
+ },
+ "SC": {
+  "qid": "Q1042",
+  "fips": "SE",
+  "label": "Seychelles",
+  "altLabels": [
+   "Republic of Seychelles",
+   "SEY",
+   "sc"
+  ],
+  "officialNames": [
+   "Seychelles"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3940",
+    "name": "Victoria",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Port Victoria",
+     "Victoria, Seychelles"
+    ],
+    "coord": [
+     55.454444444,
+     -4.623611111
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "FR",
+   "KM",
+   "MG",
+   "MU",
+   "TZ"
+  ]
+ },
+ "SL": {
+  "qid": "Q1044",
+  "fips": "SL",
+  "label": "Sierra Leone",
+  "altLabels": [
+   "Republic of Sierra Leone",
+   "SLE",
+   "sl"
+  ],
+  "officialNames": [
+   "Sierra Leone"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3780",
+    "name": "Freetown",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     -13.235555555,
+     8.487222222
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "GN",
+   "LR"
+  ]
+ },
+ "SO": {
+  "qid": "Q1045",
+  "fips": "SO",
+  "label": "Somalia",
+  "altLabels": [
+   "Federal Republic of Somalia"
+  ],
+  "officialNames": [
+   "Federal Republic of Somalia"
+  ],
+  "capitals": [
+   {
+    "qid": "Q2449",
+    "name": "Mogadishu",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Hamar",
+     "Xamar",
+     "Maqadīshū",
+     "Mogadishu, Somalia",
+     "The Seat of the Shah"
+    ],
+    "coord": [
+     45.341944444,
+     2.039166666
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "DJ",
+   "ET",
+   "KE"
+  ]
+ },
+ "SD": {
+  "qid": "Q1049",
+  "fips": "SU",
+  "label": "Sudan",
+  "altLabels": [
+   "North Sudan",
+   "Republic of Sudan",
+   "Republic of the Sudan",
+   "SUD",
+   "Soudan",
+   "al-Sudan",
+   "as-Sudan",
+   "as-Sūdān",
+   "sd",
+   "the Sudan"
+  ],
+  "officialNames": [
+   "Sudan"
+  ],
+  "capitals": [
+   {
+    "qid": "Q1963",
+    "name": "Khartoum",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Khartum"
+    ],
+    "coord": [
+     32.52654,
+     15.60308
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "CD",
+   "CF",
+   "EG",
+   "ER",
+   "ET",
+   "KE",
+   "LY",
+   "SS",
+   "TD",
+   "UG"
+  ]
+ },
+ "SZ": {
+  "qid": "Q1050",
+  "fips": "WZ",
+  "label": "Eswatini",
+  "altLabels": [
+   "Kingdom of Swaziland",
+   "Umbuso weSwatini",
+   "eSwatini",
+   "sz"
+  ],
+  "officialNames": [
+   "Kingdom of Eswatini"
+  ],
+  "capitals": [
+   {
+    "qid": "Q101418",
+    "name": "Lobamba",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     31.206411,
+     -26.44648
+    ]
+   },
+   {
+    "qid": "Q3904",
+    "name": "Mbabane",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Mbabané"
+    ],
+    "coord": [
+     31.133333333,
+     -26.316666666
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "MZ",
+   "ZA"
+  ]
+ },
+ "PR": {
+  "qid": "Q1183",
+  "fips": "RQ",
+  "label": "Puerto Rico",
+  "altLabels": [
+   "Borikén",
+   "Borinquen",
+   "Boriquén",
+   "Commonwealth of Puerto Rico",
+   "Free Associated State of Puerto Rico",
+   "Island of Enchantment",
+   "Isle of Enchantment",
+   "Porto Rico",
+   "Territory of Porto Rico",
+   "Territory of Puerto Rico"
+  ],
+  "officialNames": [
+   "Commonwealth of Puerto Rico"
+  ],
+  "capitals": [
+   {
+    "qid": "Q41211",
+    "name": "San Juan",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "San Juan, Puerto Rico",
+     "San Juan Bautista",
+     "San Juan, PR",
+     "San Juan Bautista de Puerto Rico",
+     "San Juan de Puerto Rico",
+     "San Juan Municipio",
+     "San Juan PR"
+    ],
+    "coord": [
+     -66.116666666,
+     18.465277777
+    ]
+   }
+  ],
+  "sharesBorderWith": []
+ },
+ "XK": {
+  "qid": "Q1246",
+  "fips": "KV",
+  "label": "Kosovo",
+  "altLabels": [
+   "RKS",
+   "Republic of Kosovo"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q25270",
+    "name": "Pristina",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Prishtinë",
+     "Priştina",
+     "Prishtina",
+     "Priština"
+    ],
+    "coord": [
+     21.166666666,
+     42.666666666
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "AL",
+   "ME",
+   "MK",
+   "RS"
+  ]
+ },
+ "GI": {
+  "qid": "Q1410",
+  "fips": "GI",
+  "label": "Gibraltar",
+  "altLabels": [
+   "Gib",
+   "gi"
+  ],
+  "officialNames": [
+   "Gibraltar"
+  ],
+  "capitals": [
+   {
+    "qid": "Q1410",
+    "name": "Gibraltar",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "gi",
+     "Gib"
+    ],
+    "coord": [
+     -5.35,
+     36.14
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "ES"
+  ]
+ },
+ "GF": {
+  "qid": "Q3769",
+  "fips": "FG",
+  "label": "French Guiana",
+  "altLabels": [
+   "Guiana",
+   "Guiana, France",
+   "Guyane"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q44401",
+    "name": "Cayenne",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     -52.335,
+     4.938611111
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "BR",
+   "SR"
+  ]
+ },
+ "FO": {
+  "qid": "Q4628",
+  "fips": "FO",
+  "label": "Faroe Islands",
+  "altLabels": [
+   "Atlantic/Faroe",
+   "Faer Oer",
+   "Faeroe Is",
+   "Faeroe Islands",
+   "Faeroe Isles",
+   "Faeroer",
+   "Faeroerne",
+   "Faeroes",
+   "Faeroyene",
+   "Far Oer",
+   "Fareo islands",
+   "Faroe Island",
+   "Faroe Isles",
+   "Faroer",
+   "Faroes",
+   "Faroese Islands",
+   "Farre",
+   "Farre I.",
+   "Farre Is.",
+   "Farre Isl.",
+   "Farre Islands",
+   "Faröe Islands",
+   "Fær Øer",
+   "Færeyjar",
+   "Færoes",
+   "Færøer",
+   "Færøyene",
+   "Sheep Islands",
+   "fo",
+   "the Faeroe Islands",
+   "the Faroe Islands",
+   "🇫🇴"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q10704",
+    "name": "Tórshavn",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Thorshavn",
+     "Torshavn"
+    ],
+    "coord": [
+     -6.77135,
+     62.00981
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "IS"
+  ]
+ },
+ "AX": {
+  "qid": "Q5689",
+  "fips": "FI01",
+  "label": "Åland",
+  "altLabels": [
+   "Aaland",
+   "Aaland Islands",
+   "Aland Islands",
+   "Aland Isles",
+   "ax",
+   "Åland Islands",
+   "Åland region"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q48329",
+    "name": "Mariehamn",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Maarianhamina",
+     "Mariehamn (Finland)"
+    ],
+    "coord": [
+     19.94444444,
+     60.09861111
+    ]
+   }
+  ],
+  "sharesBorderWith": []
+ },
+ "KY": {
+  "qid": "Q5785",
+  "fips": "CJ",
+  "label": "Cayman Islands",
+  "altLabels": [
+   "CAY",
+   "Caymans",
+   "ky"
+  ],
+  "officialNames": [
+   "Cayman Islands"
+  ],
+  "capitals": [
+   {
+    "qid": "Q172996",
+    "name": "George Town",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Georgetown",
+     "George Town, Cayman Islands"
+    ],
+    "coord": [
+     -81.381666666,
+     19.296388888
+    ]
+   }
+  ],
+  "sharesBorderWith": []
+ },
+ "EH": {
+  "qid": "Q6250",
+  "fips": "WI",
+  "label": "Western Sahara",
+  "altLabels": [
+   "Southern Provinces",
+   "Spanish Sahara",
+   "West Sahara"
+  ],
+  "officialNames": [
+   "Western Sahara"
+  ],
+  "capitals": [],
+  "sharesBorderWith": [
+   "DZ",
+   "MA",
+   "MR"
+  ]
+ },
+ "HK": {
+  "qid": "Q8646",
+  "fips": "HK",
+  "label": "Hong Kong",
+  "altLabels": [
+   "HKSAR",
+   "Hong Kong SAR",
+   "Hong Kong SAR, China",
+   "Hong Kong Special Administrative Region",
+   "Hong Kong Special Administrative Region of the People's Republic of China",
+   "Hong Kong, China",
+   "Hongkong"
+  ],
+  "officialNames": [
+   "Hong Kong",
+   "Hong Kong Special Administrative Region of the People's Republic of China"
+  ],
+  "capitals": [
+   {
+    "qid": "Q963152",
+    "name": "Victoria",
+    "rank": "DeprecatedRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [
+     "Queenstown",
+     "Victoria City",
+     "City of Victoria"
+    ],
+    "coord": [
+     114.174444444,
+     22.278333333
+    ]
+   }
+  ],
+  "sharesBorderWith": []
+ },
+ "FK": {
+  "qid": "Q9648",
+  "fips": "FK",
+  "label": "Falkland Islands",
+  "altLabels": [
+   "Falklands",
+   "Malvinas Islands"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q12245",
+    "name": "Stanley",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Stanley Harbour",
+     "Port Stanley"
+    ],
+    "coord": [
+     -57.849556,
+     -51.693861
+    ]
+   }
+  ],
+  "sharesBorderWith": []
+ },
+ "IM": {
+  "qid": "Q9676",
+  "fips": "IM",
+  "label": "Isle of Man",
+  "altLabels": [
+   "I. M.",
+   "I. Man",
+   "I. Mann",
+   "I. Mannin",
+   "Isle of Mann",
+   "Man",
+   "Mann",
+   "Manx",
+   "the Isle of Man"
+  ],
+  "officialNames": [
+   "Isle of Man"
+  ],
+  "capitals": [
+   {
+    "qid": "Q18569",
+    "name": "Douglas",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Doolish",
+     "Douglas, Isle of Man"
+    ],
+    "coord": [
+     -4.4775,
+     54.15
+    ]
+   }
+  ],
+  "sharesBorderWith": []
+ },
+ "VI": {
+  "qid": "Q11703",
+  "fips": "VQ",
+  "label": "United States Virgin Islands",
+  "altLabels": [
+   "American Virgin Islands",
+   "US Virgin Islands",
+   "Virgin Islands of the United States",
+   "the United States Virgin Islands"
+  ],
+  "officialNames": [
+   "U.S. Virgin Islands"
+  ],
+  "capitals": [
+   {
+    "qid": "Q51681",
+    "name": "Charlotte Amalie",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Charlotte Amalie, U.S. Virgin Islands",
+     "Charlotte Amalie, American Virgin Islands",
+     "Charlotte Amalie, St. Thomas, U.S. Virgin Islands",
+     "Charlotte Amalie, United States Virgin Islands",
+     "Taphus"
+    ],
+    "coord": [
+     -64.95,
+     18.35
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "PR",
+   "VG"
+  ]
+ },
+ "MS": {
+  "qid": "Q13353",
+  "fips": "MH",
+  "label": "Montserrat",
+  "altLabels": [
+   "Island of Montserrat",
+   "ms"
+  ],
+  "officialNames": [
+   "Montserrat"
+  ],
+  "capitals": [
+   {
+    "qid": "Q31006",
+    "name": "Brades",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Brades Estate"
+    ],
+    "coord": [
+     -62.210555555,
+     16.792777777
+    ]
+   },
+   {
+    "qid": "Q30990",
+    "name": "Plymouth",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Plymouth, Montserrat"
+    ],
+    "coord": [
+     -62.215838888,
+     16.706416666
+    ]
+   }
+  ],
+  "sharesBorderWith": []
+ },
+ "MO": {
+  "qid": "Q14773",
+  "fips": "MC",
+  "label": "Macau",
+  "altLabels": [
+   "Aomen",
+   "Macao S.A.R.",
+   "Macao SAR",
+   "Macao SAR, China",
+   "Macao Special Administrative Region",
+   "Macao Special Administrative Region of the People's Republic of China",
+   "Macau SAR",
+   "Macau SAR, China",
+   "Macau Special Administrative Region",
+   "Macau Special Administrative Region of the People's Republic of China"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q841086",
+    "name": "Municipality of Macau",
+    "rank": "DeprecatedRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "City of Macau"
+    ],
+    "coord": [
+     113.53941667,
+     22.19327778
+    ]
+   }
+  ],
+  "sharesBorderWith": []
+ },
+ "GU": {
+  "qid": "Q16635",
+  "fips": "GQ",
+  "label": "Guam",
+  "altLabels": [
+   "Guahan",
+   "Guam (USA)",
+   "Guåhan",
+   "Guåhån",
+   "ISO 3166-1:GU",
+   "Island of Guam",
+   "Territory of Guam"
+  ],
+  "officialNames": [
+   "Guam"
+  ],
+  "capitals": [
+   {
+    "qid": "Q30988",
+    "name": "Hagåtña",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Agaña",
+     "Agaña, Guam",
+     "Hagatna",
+     "Hagatña",
+     "Hagatna, GU",
+     "Hagatna, Guam",
+     "San Ignacio de Agaña"
+    ],
+    "coord": [
+     144.75,
+     13.483333333
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "FM",
+   "MP"
+  ]
+ },
+ "AS": {
+  "qid": "Q16641",
+  "fips": "AQ",
+  "label": "American Samoa",
+  "altLabels": [
+   "American Sāmoa",
+   "East Samoa",
+   "ISO 3166-1:AS",
+   "Samoa (American)",
+   "Samoa, United States",
+   "Territory of American Samoa",
+   "U.S. Samoa",
+   "US Samoa",
+   "as"
+  ],
+  "officialNames": [
+   "American Samoa"
+  ],
+  "capitals": [
+   {
+    "qid": "Q51678",
+    "name": "Pago Pago",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     -170.700555555,
+     -14.279444444
+    ]
+   }
+  ],
+  "sharesBorderWith": []
+ },
+ "MP": {
+  "qid": "Q16644",
+  "fips": "CQ",
+  "label": "Northern Mariana Islands",
+  "altLabels": [
+   "Commonwealth of the Northern Maria Islands",
+   "Commonwealth of the Northern Mariana Islands",
+   "ISO 3166-1:MP",
+   "Northern Marianas",
+   "mp",
+   "nmi",
+   "the Northern Mariana Islands"
+  ],
+  "officialNames": [
+   "Commonwealth of the Northern Mariana Islands"
+  ],
+  "capitals": [
+   {
+    "qid": "Q49755159",
+    "name": "Saipan",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     145.7545,
+     15.21233
+    ]
+   }
+  ],
+  "sharesBorderWith": []
+ },
+ "GP": {
+  "qid": "Q17012",
+  "fips": "GP",
+  "label": "Guadeloupe",
+  "altLabels": [
+   "971",
+   "Gwada",
+   "Gwadloup",
+   "Karukera",
+   "gp"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q167024",
+    "name": "Basse-Terre",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Basse Terre",
+     "Bastè"
+    ],
+    "coord": [
+     -61.732777777,
+     15.996944444
+    ]
+   }
+  ],
+  "sharesBorderWith": []
+ },
+ "MQ": {
+  "qid": "Q17054",
+  "fips": "MB",
+  "label": "Martinique",
+  "altLabels": [
+   "Jouanacaëra",
+   "Madiana",
+   "Madinina",
+   "Martinica",
+   "Matinik",
+   "Matinino",
+   "Matnik",
+   "Territorial Collectivity of Martinique",
+   "Wanakaera"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q81621",
+    "name": "Fort-de-France",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Fodfwans",
+     "Fort de France",
+     "Fort of France",
+     "Fort-Royal"
+    ],
+    "coord": [
+     -61.066666666,
+     14.6
+    ]
+   }
+  ],
+  "sharesBorderWith": []
+ },
+ "YT": {
+  "qid": "Q17063",
+  "fips": "MF",
+  "label": "Mayotte",
+  "altLabels": [
+   "Department of Mayotte"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q846048",
+    "name": "Dzaoudzi",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     45.2725,
+     -12.788333333
+    ]
+   },
+   {
+    "qid": "Q132676",
+    "name": "Mamoudzou",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Mambutzou",
+     "Mamoutzou",
+     "Mamutzu",
+     "Momoju"
+    ],
+    "coord": [
+     45.231666666,
+     -12.781388888
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "KM",
+   "MG"
+  ]
+ },
+ "RE": {
+  "qid": "Q17070",
+  "fips": "RE",
+  "label": "Réunion",
+  "altLabels": [
+   ".re",
+   "Bourbon Island",
+   "ISO 3166-1:RE",
+   "La Reunion",
+   "La Réunion",
+   "La Réunion Island",
+   "Reunion Island",
+   "re",
+   "Île de Bourbon",
+   "Île de La Réunion",
+   "Île de la Réunion"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q47045",
+    "name": "Saint-Denis",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Saint Denis, Réunion",
+     "Saint-Denis de La Réunion",
+     "Saint-Denis-de-la-Réunion"
+    ],
+    "coord": [
+     55.448055555,
+     -20.878888888
+    ]
+   }
+  ],
+  "sharesBorderWith": []
+ },
+ "TC": {
+  "qid": "Q18221",
+  "fips": "TK",
+  "label": "Turks and Caicos Islands",
+  "altLabels": [
+   "TCI",
+   "Turks & Caicos",
+   "Turks and Caicos",
+   "tc"
+  ],
+  "officialNames": [
+   "Turks and Caicos Islands"
+  ],
+  "capitals": [
+   {
+    "qid": "Q34205",
+    "name": "Cockburn Town",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     -71.141388888,
+     21.460277777
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "BS",
+   "DO",
+   "HT"
+  ]
+ },
+ "AW": {
+  "qid": "Q21203",
+  "fips": "AA",
+  "label": "Aruba",
+  "altLabels": [
+   "Country of Aruba",
+   "Island of Aruba",
+   "aw"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q131243",
+    "name": "Oranjestad",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Oranjestad, Aruba"
+    ],
+    "coord": [
+     -70.035833333,
+     12.518611111
+    ]
+   }
+  ],
+  "sharesBorderWith": []
+ },
+ "BM": {
+  "qid": "Q23635",
+  "fips": "BD",
+  "label": "Bermuda",
+  "altLabels": [
+   "Atlantic/Bermuda",
+   "Barmuda",
+   "Barmuda I.",
+   "Barmuda Isl.",
+   "Barmuda Islands",
+   "Barmudas",
+   "Bermoothes",
+   "Bermuda Islands",
+   "Bermudian Islands",
+   "Colony of Bermuda",
+   "Devil's Isles",
+   "Isle of Devils",
+   "Somers Islands",
+   "Somers Isles",
+   "Summer's Isles",
+   "Summers' Isles",
+   "Territory of Bermuda",
+   "The Somers Isles",
+   "Virgineola",
+   "bm"
+  ],
+  "officialNames": [
+   "Bermuda"
+  ],
+  "capitals": [
+   {
+    "qid": "Q30985",
+    "name": "Hamilton",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Hamilton, Bermuda"
+    ],
+    "coord": [
+     -64.783055555,
+     32.295
+    ]
+   }
+  ],
+  "sharesBorderWith": []
+ },
+ "AI": {
+  "qid": "Q25228",
+  "fips": "AV",
+  "label": "Anguilla",
+  "altLabels": [
+   "Malliouhana",
+   "ai"
+  ],
+  "officialNames": [
+   "Anguilla"
+  ],
+  "capitals": [
+   {
+    "qid": "Q30994",
+    "name": "The Valley",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     -63.051666666,
+     18.220833333
+    ]
+   }
+  ],
+  "sharesBorderWith": []
+ },
+ "GG": {
+  "qid": "Q25230",
+  "fips": "GK",
+  "label": "Guernsey",
+  "altLabels": [
+   "Bailliage de Guernesey",
+   "Bailliage dé Guernési",
+   "GB-GSY",
+   "GBG",
+   "Giernési",
+   "Great Britain Guernsey",
+   "Lisia",
+   "XA-GG",
+   "gg"
+  ],
+  "officialNames": [
+   "Bailiwick of Guernsey"
+  ],
+  "capitals": [
+   {
+    "qid": "Q174262",
+    "name": "Saint Peter Port",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Parish of St Peter Port"
+    ],
+    "coord": [
+     -2.55194,
+     49.46
+    ]
+   }
+  ],
+  "sharesBorderWith": []
+ },
+ "CW": {
+  "qid": "Q25279",
+  "fips": "UC",
+  "label": "Curaçao",
+  "altLabels": [
+   "Country of Curaçao",
+   "Curacau",
+   "Curazao",
+   "Curaçoa",
+   "Curaςao",
+   "Curocao",
+   "ISO 3166-1:CW",
+   "Island Territory of Curaçao"
+  ],
+  "officialNames": [
+   "Curaçao"
+  ],
+  "capitals": [
+   {
+    "qid": "Q132679",
+    "name": "Willemstad",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Williamtown",
+     "Willemtown"
+    ],
+    "coord": [
+     -68.935,
+     12.108
+    ]
+   }
+  ],
+  "sharesBorderWith": []
+ },
+ "ZA": {
+  "qid": "Q258",
+  "fips": "SF",
+  "label": "South Africa",
+  "altLabels": [
+   "R.S.A.",
+   "RSA",
+   "Republic of South Africa",
+   "SA",
+   "zaf"
+  ],
+  "officialNames": [
+   "Republic of South Africa"
+  ],
+  "capitals": [
+   {
+    "qid": "Q37701",
+    "name": "Bloemfontein",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     26.216666666,
+     -29.1
+    ]
+   },
+   {
+    "qid": "Q5465",
+    "name": "Cape Town",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Cape",
+     "Kaap",
+     "Cape Town, South Africa",
+     "iKapa",
+     "Mother City",
+     "Tavern of the Seas",
+     "West side"
+    ],
+    "coord": [
+     18.423888888,
+     -33.925277777
+    ]
+   },
+   {
+    "qid": "Q3926",
+    "name": "Pretoria",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Pretoria, Gauteng",
+     "Pretoria, Gauteng, South Africa",
+     "Pretoria, S Africa",
+     "Pretoria, S. Africa",
+     "Pretoria, South Africa"
+    ],
+    "coord": [
+     28.188055555,
+     -25.746388888
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "BW",
+   "LS",
+   "MZ",
+   "NA",
+   "SZ",
+   "ZW"
+  ]
+ },
+ "DZ": {
+  "qid": "Q262",
+  "fips": "AG",
+  "label": "Algeria",
+  "altLabels": [
+   "Djazaïr",
+   "Dzayer",
+   "People's Democratic Republic of Algeria"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q3561",
+    "name": "Algiers",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     3.058611111,
+     36.776388888
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "EH",
+   "ES",
+   "IT",
+   "LY",
+   "MA",
+   "ML",
+   "MR",
+   "NE",
+   "TN"
+  ]
+ },
+ "UZ": {
+  "qid": "Q265",
+  "fips": "UZ",
+  "label": "Uzbekistan",
+  "altLabels": [
+   "Republic of Uzbekistan"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q269",
+    "name": "Tashkent",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Chach",
+     "Shosh",
+     "Binkath",
+     "Choch",
+     "Shash",
+     "Tashkand",
+     "Toshkent"
+    ],
+    "coord": [
+     69.279722222,
+     41.311111111
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "AF",
+   "KG",
+   "KZ",
+   "TJ",
+   "TM"
+  ]
+ },
+ "CL": {
+  "qid": "Q298",
+  "fips": "CI",
+  "label": "Chile",
+  "altLabels": [
+   "CHI",
+   "Republic of Chile"
+  ],
+  "officialNames": [
+   "Republic of Chile"
+  ],
+  "capitals": [
+   {
+    "qid": "Q2887",
+    "name": "Santiago",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Greater Santiago",
+     "Santiago, Chile"
+    ],
+    "coord": [
+     -70.65,
+     -33.4375
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "AR",
+   "BO",
+   "PE"
+  ]
+ },
+ "SG": {
+  "qid": "Q334",
+  "fips": "SN",
+  "label": "Singapore",
+  "altLabels": [
+   "Garden City",
+   "Lion City",
+   "Republic of Singapore",
+   "S'pore",
+   "Singapore City",
+   "sg"
+  ],
+  "officialNames": [
+   "Republic of Singapore"
+  ],
+  "capitals": [
+   {
+    "qid": "Q334",
+    "name": "Singapore",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Garden City",
+     "sg",
+     "Lion City",
+     "Singapore City",
+     "Republic of Singapore",
+     "S'pore"
+    ],
+    "coord": [
+     103.8,
+     1.3
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "ID",
+   "MY"
+  ]
+ },
+ "LI": {
+  "qid": "Q347",
+  "fips": "LS",
+  "label": "Liechtenstein",
+  "altLabels": [
+   "FL",
+   "Principality of Liechtenstein",
+   "li"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q1844",
+    "name": "Vaduz",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Vaduz, Liechtenstein"
+    ],
+    "coord": [
+     9.522222222,
+     47.140555555
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "AT",
+   "CH"
+  ]
+ },
+ "BH": {
+  "qid": "Q398",
+  "fips": "BA",
+  "label": "Bahrain",
+  "altLabels": [
+   "Bahrein Islands",
+   "Dawlat al-Bahrain",
+   "ISO 3166-1:BH",
+   "Kingdom of Bahrain",
+   "Mamlakat al-Baḥrayn",
+   "bh"
+  ],
+  "officialNames": [
+   "Kingdom of Bahrain"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3882",
+    "name": "Manama",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "al-Manāmah"
+    ],
+    "coord": [
+     50.583333333,
+     26.216666666
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "IR",
+   "SA"
+  ]
+ },
+ "AM": {
+  "qid": "Q399",
+  "fips": "AM",
+  "label": "Armenia",
+  "altLabels": [
+   "Hayastani Hanrapetut’yun",
+   "Republic of Armenia",
+   "Հայաստան"
+  ],
+  "officialNames": [
+   "Republic of Armenia"
+  ],
+  "capitals": [
+   {
+    "qid": "Q1953",
+    "name": "Yerevan",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Iravan",
+     "Ravan",
+     "Erivan",
+     "Irevan",
+     "The Pink City",
+     "Revan"
+    ],
+    "coord": [
+     44.514444444,
+     40.181388888
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "AZ",
+   "GE",
+   "IR",
+   "TR"
+  ]
+ },
+ "RS": {
+  "qid": "Q403",
+  "fips": "RI",
+  "label": "Serbia",
+  "altLabels": [
+   "RS",
+   "Republic of Serbia"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q3711",
+    "name": "Belgrade",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Belgrade, Serbia",
+     "City of Belgrade"
+    ],
+    "coord": [
+     20.456944444,
+     44.817777777
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "AL",
+   "BA",
+   "BG",
+   "HR",
+   "HU",
+   "ME",
+   "MK",
+   "RO",
+   "XK"
+  ]
+ },
+ "AU": {
+  "qid": "Q408",
+  "fips": "AS",
+  "label": "Australia",
+  "altLabels": [
+   "'Straya",
+   "Aussieland",
+   "Commonwealth of Australia",
+   "Down Under",
+   "New Holland",
+   "New Hollandia",
+   "Nova Hollandia",
+   "Oz",
+   "Stralia",
+   "Straya",
+   "Stria",
+   "The Commonwealth of Australia"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q3114",
+    "name": "Canberra",
+    "rank": "PreferredRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Canberra, Australia",
+     "Canberra, Australian Capital Territory"
+    ],
+    "coord": [
+     149.126944444,
+     -35.293055555
+    ]
+   },
+   {
+    "qid": "Q3141",
+    "name": "Melbourne",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [
+     "Naarm",
+     "Greater Melbourne",
+     "Melbourne, AUS",
+     "Melbourne, Australia",
+     "Melbourne, VIC",
+     "Melbourne, VIC, Australia",
+     "Melbourne, Victoria",
+     "Melbourne, Victoria, Australia",
+     "Melbs",
+     "Narrm"
+    ],
+    "coord": [
+     144.963055555,
+     -37.814166666
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "ID",
+   "NC",
+   "NZ",
+   "PG",
+   "SB",
+   "TL",
+   "VU"
+  ]
+ },
+ "AR": {
+  "qid": "Q414",
+  "fips": "AR",
+  "label": "Argentina",
+  "altLabels": [
+   "Argentine Republic",
+   "Republic of Argentina",
+   "Republica Argentina"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q1486",
+    "name": "Buenos Aires",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Ciudad Autonoma de Buenos Aires",
+     "Ciudad de Buenos Aires"
+    ],
+    "coord": [
+     -58.381944444,
+     -34.599722222
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "BO",
+   "BR",
+   "CL",
+   "GB",
+   "PY",
+   "UY"
+  ]
+ },
+ "PE": {
+  "qid": "Q419",
+  "fips": "PE",
+  "label": "Peru",
+  "altLabels": [
+   "Republic of Peru",
+   "Republica del Peru",
+   "pe",
+   "per"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q2868",
+    "name": "Lima",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "City of the Kings"
+    ],
+    "coord": [
+     -77.0375,
+     -12.06
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "BO",
+   "BR",
+   "CL",
+   "CO",
+   "EC"
+  ]
+ },
+ "KP": {
+  "qid": "Q423",
+  "fips": "KN",
+  "label": "North Korea",
+  "altLabels": [
+   "DPR Korea",
+   "DPRK",
+   "Democratic People's Republic of Korea",
+   "N. Korea",
+   "kp"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q18808",
+    "name": "Pyongyang",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Ryugyong",
+     "Capital of Revolution",
+     "P’yŏng-yang",
+     "Pyeongyang"
+    ],
+    "coord": [
+     125.7475,
+     39.016666666
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "CN",
+   "KR",
+   "RU"
+  ]
+ },
+ "KH": {
+  "qid": "Q424",
+  "fips": "CB",
+  "label": "Cambodia",
+  "altLabels": [
+   "Camboya",
+   "Campuchia",
+   "Kambodzha",
+   "Kamboja",
+   "Kampuchea",
+   "Kingdom of Cambodia",
+   "kh"
+  ],
+  "officialNames": [
+   "Kingdom of Cambodia"
+  ],
+  "capitals": [
+   {
+    "qid": "Q1850",
+    "name": "Phnom Penh",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     104.921027777,
+     11.569583333
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "LA",
+   "TH",
+   "VN"
+  ]
+ },
+ "TL": {
+  "qid": "Q574",
+  "fips": "TT",
+  "label": "Timor-Leste",
+  "altLabels": [
+   "Democratic Republic of Timor-Leste",
+   "East Timor"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q9310",
+    "name": "Dili",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "City of Dili"
+    ],
+    "coord": [
+     125.578333333,
+     -8.553611111
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "AU",
+   "ID"
+  ]
+ },
+ "TD": {
+  "qid": "Q657",
+  "fips": "CD",
+  "label": "Chad",
+  "altLabels": [
+   "CHA",
+   "GUM",
+   "Republic of Chad",
+   "td"
+  ],
+  "officialNames": [
+   "Republic of Chad"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3659",
+    "name": "N'Djamena",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "N'Djaména",
+     "NDjamena"
+    ],
+    "coord": [
+     15.05,
+     12.11
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "CF",
+   "CM",
+   "LY",
+   "NE",
+   "NG",
+   "SD"
+  ]
+ },
+ "NZ": {
+  "qid": "Q664",
+  "fips": "NZ",
+  "label": "New Zealand",
+  "altLabels": [
+   "Aotearoa New Zealand",
+   "Dominion of New Zealand",
+   "NZ",
+   "NZL"
+  ],
+  "officialNames": [
+   "New Zealand"
+  ],
+  "capitals": [
+   {
+    "qid": "Q37100",
+    "name": "Auckland",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [
+     "Auckland, New Zealand"
+    ],
+    "coord": [
+     174.765277777,
+     -36.849166666
+    ]
+   },
+   {
+    "qid": "Q7081990",
+    "name": "Okiato",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [
+     "Russell",
+     "Old Russell"
+    ],
+    "coord": [
+     174.122,
+     -35.304
+    ]
+   },
+   {
+    "qid": "Q23661",
+    "name": "Wellington",
+    "rank": "PreferredRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Port Nick",
+     "Wellington, New Zealand",
+     "Pōneke",
+     "Port Nicholson",
+     "Te Whanga-nui-a-Tara",
+     "Te Whanganui-a-Tara",
+     "Wellington metropolitan area",
+     "Wellington, NZ"
+    ],
+    "coord": [
+     174.777222222,
+     -41.288888888
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "AU"
+  ]
+ },
+ "IN": {
+  "qid": "Q668",
+  "fips": "IN",
+  "label": "India",
+  "altLabels": [
+   "Al Hind",
+   "Bharat Ganarajya",
+   "Bharata",
+   "Bharatvarsh",
+   "Hindoostan",
+   "Hindustan",
+   "Indostan",
+   "Republic of India",
+   "Tenjiku",
+   "Tianzhu"
+  ],
+  "officialNames": [
+   "Republic of India"
+  ],
+  "capitals": [
+   {
+    "qid": "Q987",
+    "name": "New Delhi",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Nai Dilli",
+     "Nayi Dilli",
+     "NDMC area",
+     "New Delhi Municipal Council Area"
+    ],
+    "coord": [
+     77.208888888,
+     28.613888888
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "AF",
+   "BD",
+   "BT",
+   "CN",
+   "ID",
+   "LK",
+   "MM",
+   "NP",
+   "PK"
+  ]
+ },
+ "TV": {
+  "qid": "Q672",
+  "fips": "TV",
+  "label": "Tuvalu",
+  "altLabels": [
+   "Ellice Islands",
+   "TUV",
+   "tv"
+  ],
+  "officialNames": [
+   "Tuvalu"
+  ],
+  "capitals": [
+   {
+    "qid": "Q34126",
+    "name": "Funafuti",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Funafuti Island"
+    ],
+    "coord": [
+     179.117361111,
+     -8.504777777
+    ]
+   }
+  ],
+  "sharesBorderWith": []
+ },
+ "TO": {
+  "qid": "Q678",
+  "fips": "TN",
+  "label": "Tonga",
+  "altLabels": [
+   "Friendly Islands",
+   "Kingdom of Tonga",
+   "Tonga Islands",
+   "to"
+  ],
+  "officialNames": [
+   "Tonga"
+  ],
+  "capitals": [
+   {
+    "qid": "Q38834",
+    "name": "Nukuʻalofa",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Nuku'alofa"
+    ],
+    "coord": [
+     -175.201808,
+     -21.1343401
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "US"
+  ]
+ },
+ "WS": {
+  "qid": "Q683",
+  "fips": "WS",
+  "label": "Samoa",
+  "altLabels": [
+   "Independent State of Samoa",
+   "SAM",
+   "Western Samoa",
+   "ws"
+  ],
+  "officialNames": [
+   "Samoa",
+   "Western Samoa"
+  ],
+  "capitals": [
+   {
+    "qid": "Q36260",
+    "name": "Apia",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     -171.833333333,
+     -13.833333333
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "US"
+  ]
+ },
+ "SB": {
+  "qid": "Q685",
+  "fips": "BP",
+  "label": "Solomon Islands",
+  "altLabels": [
+   "SOL",
+   "sb",
+   "the Solomon Islands"
+  ],
+  "officialNames": [
+   "Solomon Islands"
+  ],
+  "capitals": [
+   {
+    "qid": "Q40921",
+    "name": "Honiara",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     159.95,
+     -9.433333
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "AU",
+   "FJ",
+   "FR",
+   "PG",
+   "VU"
+  ]
+ },
+ "VU": {
+  "qid": "Q686",
+  "fips": "NH",
+  "label": "Vanuatu",
+  "altLabels": [
+   "Republic of Vanuatu",
+   "VAN",
+   "van",
+   "vu",
+   "vut"
+  ],
+  "officialNames": [
+   "Republic of Vanuatu",
+   "Vanuatu"
+  ],
+  "capitals": [
+   {
+    "qid": "Q37806",
+    "name": "Port Vila",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     168.316667,
+     -17.73333
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "AU",
+   "SB"
+  ]
+ },
+ "PG": {
+  "qid": "Q691",
+  "fips": "PP",
+  "label": "Papua New Guinea",
+  "altLabels": [
+   "Independent State of Papua New Guinea"
+  ],
+  "officialNames": [
+   "Papua New Guinea"
+  ],
+  "capitals": [
+   {
+    "qid": "Q36526",
+    "name": "Port Moresby",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     147.149444444,
+     -9.478888888
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "AU",
+   "FM",
+   "ID",
+   "SB"
+  ]
+ },
+ "PW": {
+  "qid": "Q695",
+  "fips": "PS",
+  "label": "Palau",
+  "altLabels": [
+   "Belau",
+   "Peeloo",
+   "Pelew",
+   "Pelew islands",
+   "Pellew",
+   "Republic of Belau",
+   "Republic of Palau",
+   "pw"
+  ],
+  "officialNames": [
+   "Palau"
+  ],
+  "capitals": [
+   {
+    "qid": "Q527748",
+    "name": "Koror",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     134.48042,
+     7.34333
+    ]
+   },
+   {
+    "qid": "Q515229",
+    "name": "Ngerulmud",
+    "rank": "PreferredRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     134.624167,
+     7.500556
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "FM",
+   "ID",
+   "PH"
+  ]
+ },
+ "NR": {
+  "qid": "Q697",
+  "fips": "NR",
+  "label": "Nauru",
+  "altLabels": [
+   "Naoero",
+   "Pleasant Island",
+   "Republic of Naoero",
+   "Republic of Nauru"
+  ],
+  "officialNames": [
+   "Republic of Naoero"
+  ],
+  "capitals": [
+   {
+    "qid": "Q31026",
+    "name": "Yaren District",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Yaren",
+     "Makwa",
+     "Moqua"
+    ],
+    "coord": [
+     166.920867,
+     -0.5477
+    ]
+   }
+  ],
+  "sharesBorderWith": []
+ },
+ "FM": {
+  "qid": "Q702",
+  "fips": "FM",
+  "label": "Federated States of Micronesia",
+  "altLabels": [
+   "FSM",
+   "Fed. Sts. Micronesia",
+   "Fed. Sts. of Micronesia",
+   "Federated States of Micronesia, FSM",
+   "Micronesia",
+   "fm"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q514165",
+    "name": "Kolonia",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     158.208055555,
+     6.963888888
+    ]
+   },
+   {
+    "qid": "Q42751",
+    "name": "Palikir",
+    "rank": "PreferredRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     158.185,
+     6.917777777
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "PG",
+   "PW",
+   "US"
+  ]
+ },
+ "MH": {
+  "qid": "Q709",
+  "fips": "RM",
+  "label": "Marshall Islands",
+  "altLabels": [
+   "Republic of the Marshall Islands",
+   "mh"
+  ],
+  "officialNames": [
+   "Marshall Islands"
+  ],
+  "capitals": [
+   {
+    "qid": "Q12919",
+    "name": "Majuro",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Mājro",
+     "Majuro, Marshall Islands"
+    ],
+    "coord": [
+     171.3802,
+     7.0918
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "FM",
+   "KI",
+   "NR",
+   "US"
+  ]
+ },
+ "KI": {
+  "qid": "Q710",
+  "fips": "KR",
+  "label": "Kiribati",
+  "altLabels": [
+   "Republic of Kiribati",
+   "ki"
+  ],
+  "officialNames": [
+   "Republic of Kiribati"
+  ],
+  "capitals": [
+   {
+    "qid": "Q131233",
+    "name": "South Tarawa",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     172.966666666,
+     1.333333333
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "FR",
+   "US"
+  ]
+ },
+ "MN": {
+  "qid": "Q711",
+  "fips": "MG",
+  "label": "Mongolia",
+  "altLabels": [
+   "Mongol State",
+   "State of Mongolia"
+  ],
+  "officialNames": [
+   "Mongolia"
+  ],
+  "capitals": [
+   {
+    "qid": "Q23430",
+    "name": "Ulaanbaatar",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "East Hüree",
+     "Hüree",
+     "Ih Huree",
+     "Ikh Khüree",
+     "Khan of Urga",
+     "Khüree",
+     "Niislel Hüree",
+     "Örgöö",
+     "Wulan Batuo",
+     "Kulun"
+    ],
+    "coord": [
+     106.905515,
+     47.921357
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "CN",
+   "RU"
+  ]
+ },
+ "FJ": {
+  "qid": "Q712",
+  "fips": "FJ",
+  "label": "Fiji",
+  "altLabels": [
+   "Fijī",
+   "Fijī Gaṇarājya",
+   "Matanitu Tugalala o Viti",
+   "Republic of Fiji",
+   "Republic of the Fiji Islands",
+   "Viti",
+   "fj"
+  ],
+  "officialNames": [
+   "Fiji",
+   "Republic of Fiji"
+  ],
+  "capitals": [
+   {
+    "qid": "Q38807",
+    "name": "Suva",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     178.44,
+     -18.126666666
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "SB"
+  ]
+ },
+ "VE": {
+  "qid": "Q717",
+  "fips": "VE",
+  "label": "Venezuela",
+  "altLabels": [
+   "BR Venezuela",
+   "Bolivarian Republic of Venezuela",
+   "Republic of Venezuela"
+  ],
+  "officialNames": [
+   "Bolivarian Republic of Venezuela"
+  ],
+  "capitals": [
+   {
+    "qid": "Q1533",
+    "name": "Caracas",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Carracas",
+     "CCS",
+     "Santiago de León de Caracas"
+    ],
+    "coord": [
+     -66.914444444,
+     10.506111111
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "BR",
+   "CO",
+   "DM",
+   "DO",
+   "FR",
+   "GB",
+   "GD",
+   "GY",
+   "KN",
+   "LC",
+   "TT",
+   "US",
+   "VC"
+  ]
+ },
+ "SR": {
+  "qid": "Q730",
+  "fips": "NS",
+  "label": "Suriname",
+  "altLabels": [
+   "Dutch Guiana",
+   "Republic of Surinam",
+   "Republic of Suriname",
+   "Surinam",
+   "Surrinam",
+   "sr"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q3001",
+    "name": "Paramaribo",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Parbo"
+    ],
+    "coord": [
+     -55.166666666,
+     5.866666666
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "BR",
+   "FR",
+   "GY"
+  ]
+ },
+ "PY": {
+  "qid": "Q733",
+  "fips": "PA",
+  "label": "Paraguay",
+  "altLabels": [
+   "Heart of South America",
+   "Republic of Paraguay"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q2933",
+    "name": "Asunción",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Assumption",
+     "Asu",
+     "Asuncion"
+    ],
+    "coord": [
+     -57.634444444,
+     -25.28
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "AR",
+   "BO",
+   "BR"
+  ]
+ },
+ "GY": {
+  "qid": "Q734",
+  "fips": "GY",
+  "label": "Guyana",
+  "altLabels": [
+   "Co-operative Republic of Guyana",
+   "Republic of Guyana",
+   "gy"
+  ],
+  "officialNames": [
+   "Co-operative Republic of Guyana",
+   "Guyana"
+  ],
+  "capitals": [
+   {
+    "qid": "Q10717",
+    "name": "Georgetown",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Garden City of the Caribbean",
+     "Georgetown, British Guiana"
+    ],
+    "coord": [
+     -58.150833333,
+     6.805833333
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "BR",
+   "SR",
+   "VE"
+  ]
+ },
+ "EC": {
+  "qid": "Q736",
+  "fips": "EC",
+  "label": "Ecuador",
+  "altLabels": [
+   "Republic of Ecuador",
+   "Republic of Equator",
+   "Republic of the Equator",
+   "The Ecuadorian State"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q2900",
+    "name": "Quito",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Kitu",
+     "Quito, Ecuador"
+    ],
+    "coord": [
+     -78.5125,
+     -0.22
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "CO",
+   "PE"
+  ]
+ },
+ "CO": {
+  "qid": "Q739",
+  "fips": "CO",
+  "label": "Colombia",
+  "altLabels": [
+   "Colombiá",
+   "Republic of Colombia",
+   "The Republic of Colombia"
+  ],
+  "officialNames": [
+   "Republic of Colombia"
+  ],
+  "capitals": [
+   {
+    "qid": "Q2841",
+    "name": "Bogotá",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Bogota, Colombia",
+     "Bogotá, D.C.",
+     "Santafé de Bogotá"
+    ],
+    "coord": [
+     -74.08175,
+     4.60971
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "BR",
+   "EC",
+   "NI",
+   "PA",
+   "PE",
+   "VE"
+  ]
+ },
+ "BO": {
+  "qid": "Q750",
+  "fips": "BL",
+  "label": "Bolivia",
+  "altLabels": [
+   "Bolivia (Plurinational State of)",
+   "Plurinational State of Bolivia",
+   "Republic of Bolivia"
+  ],
+  "officialNames": [
+   "Plurinational State of Bolivia"
+  ],
+  "capitals": [
+   {
+    "qid": "Q1491",
+    "name": "La Paz",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Chuqi Yapu",
+     "Chuqiyapu",
+     "Nuestra Señora de La Paz"
+    ],
+    "coord": [
+     -68.133333333,
+     -16.495833333
+    ]
+   },
+   {
+    "qid": "Q2907",
+    "name": "Sucre",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "La Plata",
+     "Chuquisaca",
+     "Charcas",
+     "The Illustrious and Heroic Sucre"
+    ],
+    "coord": [
+     -65.26,
+     -19.0475
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "AR",
+   "BR",
+   "CL",
+   "PE",
+   "PY"
+  ]
+ },
+ "TT": {
+  "qid": "Q754",
+  "fips": "TD",
+  "label": "Trinidad and Tobago",
+  "altLabels": [
+   "Republic of Trinidad and Tobago",
+   "Trinidad & Tobago",
+   "tt"
+  ],
+  "officialNames": [
+   "Trinidad and Tobago"
+  ],
+  "capitals": [
+   {
+    "qid": "Q39178",
+    "name": "Port of Spain",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Cumucurapo",
+     "Port-of-Spain",
+     "Puerto España"
+    ],
+    "coord": [
+     -61.516666666,
+     10.666666666
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "VE"
+  ]
+ },
+ "VC": {
+  "qid": "Q757",
+  "fips": "VC",
+  "label": "Saint Vincent and the Grenadines",
+  "altLabels": [
+   "Saint Vincent",
+   "St Vincent",
+   "St Vincent and the Grenadines",
+   "St. Vincent",
+   "St. Vincent and the Grenadines",
+   "vc",
+   "vct"
+  ],
+  "officialNames": [
+   "Saint Vincent and the Grenadines"
+  ],
+  "capitals": [
+   {
+    "qid": "Q41474",
+    "name": "Kingstown",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     -61.22742,
+     13.15527
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "VE"
+  ]
+ },
+ "LC": {
+  "qid": "Q760",
+  "fips": "ST",
+  "label": "Saint Lucia",
+  "altLabels": [
+   "Hewanorra",
+   "Iyonola",
+   "St Lucia",
+   "St. Lucia",
+   "lc",
+   "lca"
+  ],
+  "officialNames": [
+   "Saint Lucia"
+  ],
+  "capitals": [
+   {
+    "qid": "Q41699",
+    "name": "Castries",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     -60.989444444,
+     14.010833333
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "VE"
+  ]
+ },
+ "KN": {
+  "qid": "Q763",
+  "fips": "SC",
+  "label": "Saint Kitts and Nevis",
+  "altLabels": [
+   "Federation of Saint Christopher and Nevis",
+   "Federation of Saint Kitts and Nevis",
+   "Kitts & Nevis",
+   "Kitts and Nevis",
+   "Saint Christopher and Nevis",
+   "St Kitts & Nevis",
+   "St Kitts and Nevis",
+   "St. Kitts & Nevis",
+   "St. Kitts and Nevis"
+  ],
+  "officialNames": [
+   "Saint Kitts and Nevis"
+  ],
+  "capitals": [
+   {
+    "qid": "Q41295",
+    "name": "Basseterre",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     -62.734166666,
+     17.298333333
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "GB",
+   "VE"
+  ]
+ },
+ "JM": {
+  "qid": "Q766",
+  "fips": "JM",
+  "label": "Jamaica",
+  "altLabels": [
+   "Commonwealth of Jamaica",
+   "JA"
+  ],
+  "officialNames": [
+   "Jamaica"
+  ],
+  "capitals": [
+   {
+    "qid": "Q34692",
+    "name": "Kingston",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Kingston, Jamaica",
+     "Kingston, Surrey"
+    ],
+    "coord": [
+     -76.793055555,
+     17.971388888
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "GB"
+  ]
+ },
+ "GD": {
+  "qid": "Q769",
+  "fips": "GJ",
+  "label": "Grenada",
+  "altLabels": [
+   "GRN",
+   "gd"
+  ],
+  "officialNames": [
+   "Grenada"
+  ],
+  "capitals": [
+   {
+    "qid": "Q41547",
+    "name": "St. George's",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Saint George's",
+     "Saint Georges",
+     "Saint George's, Grenada",
+     "Saint Georges, Granada",
+     "St Georges, Granada",
+     "St. George's, Grenada"
+    ],
+    "coord": [
+     -61.753055555,
+     12.0525
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "VE"
+  ]
+ },
+ "GT": {
+  "qid": "Q774",
+  "fips": "GT",
+  "label": "Guatemala",
+  "altLabels": [
+   "GT",
+   "GTM",
+   "Republic of Guatemala",
+   "gt"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q1555",
+    "name": "Guatemala City",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Guatemala",
+     "City of Guatemala",
+     "Guate",
+     "Guatemala (Guatemala)",
+     "New Guatemala of Assumption",
+     "Nueva Guatemala de la Asunción"
+    ],
+    "coord": [
+     -90.513333333,
+     14.641666666
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "BZ",
+   "HN",
+   "MX",
+   "SV"
+  ]
+ },
+ "BS": {
+  "qid": "Q778",
+  "fips": "BF",
+  "label": "The Bahamas",
+  "altLabels": [
+   "Bahama Islands",
+   "Bahamas",
+   "Bahamas, The",
+   "Commonwealth of The Bahamas",
+   "Commonwealth of the Bahamas",
+   "bs"
+  ],
+  "officialNames": [
+   "Commonwealth of the Bahamas"
+  ],
+  "capitals": [
+   {
+    "qid": "Q2467",
+    "name": "Nassau",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "City of Nassau"
+    ],
+    "coord": [
+     -77.338611111,
+     25.078055555
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "GB",
+   "TC",
+   "US"
+  ]
+ },
+ "AG": {
+  "qid": "Q781",
+  "fips": "AC",
+  "label": "Antigua and Barbuda",
+  "altLabels": [
+   "Antigua & Barbuda",
+   "Antigua-Barbuda",
+   "Antigua–Barbuda"
+  ],
+  "officialNames": [
+   "Antigua and Barbuda"
+  ],
+  "capitals": [
+   {
+    "qid": "Q36262",
+    "name": "St. John's",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "St. John's City",
+     "Saint John's, Antigua and Barbuda",
+     "St John's"
+    ],
+    "coord": [
+     -61.844722222,
+     17.121111111
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "GB"
+  ]
+ },
+ "HN": {
+  "qid": "Q783",
+  "fips": "HO",
+  "label": "Honduras",
+  "altLabels": [
+   "HON",
+   "Honduran Republic",
+   "Republic of Honduras",
+   "hn"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q3238",
+    "name": "Tegucigalpa",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     -87.204705555,
+     14.105783333
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "GT",
+   "NI",
+   "SV"
+  ]
+ },
+ "DM": {
+  "qid": "Q784",
+  "fips": "DO",
+  "label": "Dominica",
+  "altLabels": [
+   "Commonwealth of Dominica",
+   "DOM",
+   "Island of Dominica",
+   "The Commonwealth of Dominica",
+   "Wai'tu kubuli",
+   "Wai‘tu kubuli",
+   "dm"
+  ],
+  "officialNames": [
+   "Commonwealth of Dominica",
+   "Dominica"
+  ],
+  "capitals": [
+   {
+    "qid": "Q36281",
+    "name": "Roseau",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     -61.383333333,
+     15.3
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "VE"
+  ]
+ },
+ "JE": {
+  "qid": "Q785",
+  "fips": "JE",
+  "label": "Jersey",
+  "altLabels": [
+   "Bailliage de Jerri",
+   "Bailliage de Jersey",
+   "Bailliage de Jèrri",
+   "Balliwick of Jersey",
+   "I. Iersey",
+   "I. Jersey",
+   "Iersey",
+   "Iersey I.",
+   "Isle of Jersey",
+   "Jerri",
+   "Jersey I.",
+   "Jersey Island",
+   "Jèrri",
+   "je"
+  ],
+  "officialNames": [
+   "Jersey"
+  ],
+  "capitals": [
+   {
+    "qid": "Q147738",
+    "name": "Saint Helier",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Saint-Helier",
+     "Saint-Hélier",
+     "Saint Helier, Jersey",
+     "Saint Helyi",
+     "Saint Hélyi",
+     "St Helier",
+     "St. Helier"
+    ],
+    "coord": [
+     -2.11,
+     49.185833333
+    ]
+   }
+  ],
+  "sharesBorderWith": []
+ },
+ "DO": {
+  "qid": "Q786",
+  "fips": "DR",
+  "label": "Dominican Republic",
+  "altLabels": [
+   "DomRep",
+   "Dominicana",
+   "RD",
+   "Republica Dominicana",
+   "República Dominicana"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q34820",
+    "name": "Santo Domingo",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "San Domingo",
+     "Santo Domingo de Guzman",
+     "Santo Domingo, Dominican Republic"
+    ],
+    "coord": [
+     -69.936111111,
+     18.4625
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "HT",
+   "TC",
+   "US",
+   "VE"
+  ]
+ },
+ "HT": {
+  "qid": "Q790",
+  "fips": "HA",
+  "label": "Haiti",
+  "altLabels": [
+   "Ayiti",
+   "HAI",
+   "Haitian Republic",
+   "Hayti",
+   "Republic of Haiti",
+   "ht"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q34261",
+    "name": "Port-au-Prince",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     -72.340277777,
+     18.546944444
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "DO",
+   "TC",
+   "US"
+  ]
+ },
+ "SV": {
+  "qid": "Q792",
+  "fips": "ES",
+  "label": "El Salvador",
+  "altLabels": [
+   "ESA",
+   "Republic of El Salvador",
+   "Salvador",
+   "sv"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q3110",
+    "name": "San Salvador",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     -89.191155555,
+     13.697597222
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "GT",
+   "HN"
+  ]
+ },
+ "IR": {
+  "qid": "Q794",
+  "fips": "IR",
+  "label": "Iran",
+  "altLabels": [
+   "IRI",
+   "Islamic Rep. Iran",
+   "Islamic Republic of Iran",
+   "ir"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q3616",
+    "name": "Tehran",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Ṭihrán"
+    ],
+    "coord": [
+     51.389722222,
+     35.688888888
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "AE",
+   "AF",
+   "AM",
+   "AZ",
+   "BH",
+   "IQ",
+   "KW",
+   "OM",
+   "PK",
+   "QA",
+   "SA",
+   "TM",
+   "TR"
+  ]
+ },
+ "IQ": {
+  "qid": "Q796",
+  "fips": "IZ",
+  "label": "Iraq",
+  "altLabels": [
+   "Republic of Iraq",
+   "iq"
+  ],
+  "officialNames": [
+   "Republic of Iraq"
+  ],
+  "capitals": [
+   {
+    "qid": "Q1530",
+    "name": "Baghdad",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Baghdād",
+     "Bagdat"
+    ],
+    "coord": [
+     44.366111111,
+     33.315277777
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "IR",
+   "JO",
+   "KW",
+   "SA",
+   "SY",
+   "TR"
+  ]
+ },
+ "CR": {
+  "qid": "Q800",
+  "fips": "CS",
+  "label": "Costa Rica",
+  "altLabels": [
+   "Republic of Costa Rica",
+   "cr"
+  ],
+  "officialNames": [
+   "Republic of Costa Rica"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3070",
+    "name": "San José",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     -84.079613888,
+     9.932738888
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "NI",
+   "PA"
+  ]
+ },
+ "IL": {
+  "qid": "Q801",
+  "fips": "IS",
+  "label": "Israel",
+  "altLabels": [
+   "State of Israel",
+   "Yisrael",
+   "il"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q1218",
+    "name": "Jerusalem",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Aelia Capitolina",
+     "J'lem",
+     "Mint of Aelia Capitolina"
+    ],
+    "coord": [
+     35.234156,
+     31.776679
+    ]
+   },
+   {
+    "qid": "Q33935",
+    "name": "Tel Aviv",
+    "rank": "DeprecatedRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [
+     "Tel aviv",
+     "Tel Aviv City",
+     "Tel Aviv Jaffa",
+     "Tel Aviv-Jaffa",
+     "Tel Aviv-Jafo",
+     "Tel Aviv-Yaffo",
+     "Tel Aviv, Israel",
+     "Tel-aviv",
+     "Tel-Aviv",
+     "Tel-Aviv Jaffa",
+     "Tel-Aviv Yafo",
+     "Tel Aviv-Yafo",
+     "TLV"
+    ],
+    "coord": [
+     34.78,
+     32.08
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "EG",
+   "JO",
+   "LB",
+   "SY"
+  ]
+ },
+ "PA": {
+  "qid": "Q804",
+  "fips": "PM",
+  "label": "Panama",
+  "altLabels": [
+   "Republic of Panama",
+   "pa"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q3306",
+    "name": "Panama City",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Panama",
+     "Panamá",
+     "Ciudad de Panama",
+     "Ciudad de Panamá"
+    ],
+    "coord": [
+     -79.534722222,
+     8.971111111
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "CO",
+   "CR",
+   "US"
+  ]
+ },
+ "YE": {
+  "qid": "Q805",
+  "fips": "YM",
+  "label": "Yemen",
+  "altLabels": [
+   "Rep. Yemen",
+   "Republic of Yemen",
+   "ye"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q131694",
+    "name": "Aden",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     45.033333333,
+     12.8
+    ]
+   },
+   {
+    "qid": "Q2471",
+    "name": "Sanaa",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Sana",
+     "Ṣanʿāʾ",
+     "Sana'a",
+     "San'a'",
+     "Ṣanʻāʼ"
+    ],
+    "coord": [
+     44.2,
+     15.35
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "OM",
+   "SA"
+  ]
+ },
+ "JO": {
+  "qid": "Q810",
+  "fips": "JO",
+  "label": "Jordan",
+  "altLabels": [
+   "Giordania",
+   "HKJ",
+   "Hashemite Kingdom of Jordan",
+   "ISO 3166-1:JO",
+   "Kingdom of Jordan",
+   "State of Jordan",
+   "Yarden"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q3805",
+    "name": "Amman",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Philadelphia",
+     "Ammon",
+     "Aman",
+     "Amman, Jordan",
+     "Mint of Philadelphia",
+     "ʿAmmān"
+    ],
+    "coord": [
+     35.933333333,
+     31.95
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "IL",
+   "IQ",
+   "PS",
+   "SA",
+   "SY"
+  ]
+ },
+ "NI": {
+  "qid": "Q811",
+  "fips": "NU",
+  "label": "Nicaragua",
+  "altLabels": [
+   "NCA",
+   "NI",
+   "NIC",
+   "Republic of Nicaragua",
+   "ni"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q131546626",
+    "name": "Managua",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Managua",
+     "Santiago de Managua",
+     "Managua (City)",
+     "City of Managua (City)",
+     "City of Managua",
+     "Managua City"
+    ],
+    "coord": [
+     -86.273725,
+     12.154680555
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "CO",
+   "CR",
+   "HN"
+  ]
+ },
+ "KG": {
+  "qid": "Q813",
+  "fips": "KG",
+  "label": "Kyrgyzstan",
+  "altLabels": [
+   "Kyrgyz Republic",
+   "kg"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q9361",
+    "name": "Bishkek",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Pishpek"
+    ],
+    "coord": [
+     74.566666666,
+     42.866666666
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "CN",
+   "KZ",
+   "TJ",
+   "UZ"
+  ]
+ },
+ "KW": {
+  "qid": "Q817",
+  "fips": "KU",
+  "label": "Kuwait",
+  "altLabels": [
+   "State of Kuwait",
+   "kw"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q35178",
+    "name": "Kuwait City",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Kuwait",
+     "Al Kuwait",
+     "al-Kuwait"
+    ],
+    "coord": [
+     47.98,
+     29.375
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "IQ",
+   "IR",
+   "SA"
+  ]
+ },
+ "LA": {
+  "qid": "Q819",
+  "fips": "LA",
+  "label": "Laos",
+  "altLabels": [
+   "Lao PDR",
+   "Lao People's Democratic Republic",
+   "la"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q9326",
+    "name": "Vientiane",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Viangchan",
+     "Bientani",
+     "Nakhon Viangchan",
+     "urban Vientiane",
+     "Viang chan",
+     "Vieṅ Čan",
+     "Vien Chang",
+     "Vienchan",
+     "Vieng-Cæn",
+     "Vieṅg-Čăn",
+     "Viengchan",
+     "Vientane",
+     "Vyentyan",
+     "Wei-t'ien",
+     "Wiangcan",
+     "Wīangčhan"
+    ],
+    "coord": [
+     102.63,
+     17.98
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "CN",
+   "KH",
+   "MM",
+   "TH",
+   "VN"
+  ]
+ },
+ "LB": {
+  "qid": "Q822",
+  "fips": "LE",
+  "label": "Lebanon",
+  "altLabels": [
+   "Lebanese Republic",
+   "Lubnan",
+   "Republic of Lebanon",
+   "State of Lebanon",
+   "lb"
+  ],
+  "officialNames": [
+   "Lebanese Republic",
+   "Lebanon"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3820",
+    "name": "Beirut",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Beyrout"
+    ],
+    "coord": [
+     35.513055555,
+     33.886944444
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "IL",
+   "SY"
+  ]
+ },
+ "MV": {
+  "qid": "Q826",
+  "fips": "MV",
+  "label": "Maldives",
+  "altLabels": [
+   "MDV",
+   "Republic of Maldives",
+   "mv"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q9347",
+    "name": "Malé",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Malé City"
+    ],
+    "coord": [
+     73.508333333,
+     4.175
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "GB"
+  ]
+ },
+ "MF": {
+  "qid": "Q126125",
+  "fips": "RN",
+  "label": "Saint-Martin",
+  "altLabels": [
+   "Collectivity of Saint Martin",
+   "FR-MF",
+   "Saint Martin (France)",
+   "Saint Martin (French part)",
+   "St Martin",
+   "St. Martin",
+   "St. Martin (French part)",
+   "mf"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q200605",
+    "name": "Marigot",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     -63.084722222,
+     18.066666666
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "SX"
+  ]
+ },
+ "BQ": {
+  "qid": "Q27561",
+  "fips": null,
+  "label": "Caribbean Netherlands",
+  "altLabels": [
+   "BES islands",
+   "Bonaire, Saint Eustatius and Saba"
+  ],
+  "officialNames": [],
+  "capitals": [],
+  "sharesBorderWith": []
+ },
+ "SH": {
+  "qid": "Q192184",
+  "fips": "SH",
+  "label": "Saint Helena, Ascension and Tristan da Cunha",
+  "altLabels": [
+   "Saint Helena and Dependencies",
+   "Saint Helena, Ascension, and Tristan da Cunha"
+  ],
+  "officialNames": [
+   "St Helena, Ascension & Tristan da Cunha"
+  ],
+  "capitals": [
+   {
+    "qid": "Q30970",
+    "name": "Jamestown",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Jamestown, Saint Helena"
+    ],
+    "coord": [
+     -5.717916666,
+     -15.925138888
+    ]
+   }
+  ],
+  "sharesBorderWith": []
+ },
+ "PS": {
+  "qid": "Q219060",
+  "fips": null,
+  "label": "Palestine",
+  "altLabels": [
+   "PSE",
+   "State of Palestine"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q212938",
+    "name": "East Jerusalem",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Arab Jerusalem",
+     "Eastern Jerusalem"
+    ],
+    "coord": [
+     35.23388,
+     31.78336
+    ]
+   },
+   {
+    "qid": "Q1218",
+    "name": "Jerusalem",
+    "rank": "DeprecatedRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Aelia Capitolina",
+     "J'lem",
+     "Mint of Aelia Capitolina"
+    ],
+    "coord": [
+     35.234156,
+     31.776679
+    ]
+   },
+   {
+    "qid": "Q158119",
+    "name": "Ramallah",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     35.201666666,
+     31.896944444
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "EG",
+   "IL",
+   "JO"
+  ]
+ },
+ "CY": {
+  "qid": "Q229",
+  "fips": null,
+  "label": "Cyprus",
+  "altLabels": [
+   "Greek Administration of Southern Cyprus",
+   "Greek Cypriot State",
+   "Republic of Cyprus"
+  ],
+  "officialNames": [
+   "Republic of Cyprus"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3856",
+    "name": "Nicosia",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Leuteon",
+     "Nicosie",
+     "Lefkosia",
+     "Leucosia",
+     "Ledra",
+     "Ledrae",
+     "Ledroi",
+     "Ledron",
+     "Lefkosa",
+     "Leucopolis",
+     "Leucotheon",
+     "Leukoi Theoi"
+    ],
+    "coord": [
+     33.365,
+     35.1725
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "GB",
+   "IL",
+   "TR"
+  ]
+ },
+ "SJ": {
+  "qid": "Q842829",
+  "fips": null,
+  "label": "Svalbard and Jan Mayen",
+  "altLabels": [
+   "sj",
+   "🇸🇯"
+  ],
+  "officialNames": [],
+  "capitals": [],
+  "sharesBorderWith": []
+ },
+ "CA": {
+  "qid": "Q16",
+  "fips": "CA",
+  "label": "Canada",
+  "altLabels": [
+   "CA",
+   "CAN"
+  ],
+  "officialNames": [
+   "Canada"
+  ],
+  "capitals": [
+   {
+    "qid": "Q1930",
+    "name": "Ottawa",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "City of Ottawa",
+     "Ottawa, ON",
+     "Ottawa, Ontario"
+    ],
+    "coord": [
+     -75.695,
+     45.424722222
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "US"
+  ]
+ },
+ "JP": {
+  "qid": "Q17",
+  "fips": "JA",
+  "label": "Japan",
+  "altLabels": [
+   "Iapan",
+   "Iapon",
+   "Land of Rising Sun",
+   "Land of the Rising Sun",
+   "Nihon-koku",
+   "Nippon-koku",
+   "State of Japan"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q215646",
+    "name": "Edo",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [
+     "Yedo",
+     "Yeddo"
+    ],
+    "coord": [
+     139.774444444,
+     35.683888888
+    ]
+   },
+   {
+    "qid": "Q6031707",
+    "name": "Fukuhara-kyō",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     135.16833333,
+     34.68527778
+    ]
+   },
+   {
+    "qid": "Q751907",
+    "name": "Heian-kyō",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [
+     "Miyako",
+     "Keishi",
+     "Kioto",
+     "Heian-kyo",
+     "Meaco",
+     "Kyō",
+     "Kyō no Miyako",
+     "Miaco",
+     "Heian kyo",
+     "Heiankyo"
+    ],
+    "coord": [
+     135.76666667,
+     35
+    ]
+   },
+   {
+    "qid": "Q862509",
+    "name": "Heijō-kyō",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [
+     "Heijo-kyo",
+     "Heizei-kyo",
+     "Heizei-kyō",
+     "Nara no miyako"
+    ],
+    "coord": [
+     135.79472222,
+     34.69111111
+    ]
+   },
+   {
+    "qid": "Q1052803",
+    "name": "Nagaoka-kyō",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     135.703232,
+     34.943204
+    ]
+   },
+   {
+    "qid": "Q262438",
+    "name": "Shigaraki Palace",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     136.084444444,
+     34.934722222
+    ]
+   },
+   {
+    "qid": "Q1490",
+    "name": "Tokyo",
+    "rank": "PreferredRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Tokio",
+     "Edo",
+     "Tokei",
+     "Tokyo, Japan",
+     "Tokyo Prefecture",
+     "Jedo",
+     "Tôkyô",
+     "Tokyo (Japan)",
+     "Tokyo Metropolis",
+     "Tokyo Metropolitan prefecture",
+     "Tokyo-to",
+     "Tôkyô-to",
+     "Tōkyō-to",
+     "Yedo"
+    ],
+    "coord": [
+     139.691666666,
+     35.689444444
+    ]
+   },
+   {
+    "qid": "Q1207735",
+    "name": "Tokyo City",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [
+     "City of Tokyo",
+     "Tokyo-shi",
+     "Tōkyō-shi"
+    ],
+    "coord": [
+     139.76472222,
+     35.67666667
+    ]
+   },
+   {
+    "qid": "Q1189121",
+    "name": "Tokyo Prefecture",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [
+     "Tokyo-fu",
+     "Tōkyō-fu"
+    ],
+    "coord": [
+     139.77,
+     35.68
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "CN",
+   "KR",
+   "PH",
+   "RU",
+   "TW",
+   "US"
+  ]
+ },
+ "NO": {
+  "qid": "Q20",
+  "fips": "NO",
+  "label": "Norway",
+  "altLabels": [
+   "Kingdom of Norway"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q585",
+    "name": "Oslo",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Oslo, Norway",
+     "NOOSL"
+    ],
+    "coord": [
+     10.738888888,
+     59.913333333
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "FI",
+   "RU",
+   "SE"
+  ]
+ },
+ "IE": {
+  "qid": "Q27",
+  "fips": "EI",
+  "label": "Ireland",
+  "altLabels": [
+   "Irish Republic",
+   "Republic of Ireland",
+   "Southern Ireland"
+  ],
+  "officialNames": [
+   "Ireland"
+  ],
+  "capitals": [
+   {
+    "qid": "Q1761",
+    "name": "Dublin",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "City of Dublin",
+     "Dublin city",
+     "Dublin, Ireland"
+    ],
+    "coord": [
+     -6.260277777,
+     53.349722222
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "GB"
+  ]
+ },
+ "HU": {
+  "qid": "Q28",
+  "fips": "HU",
+  "label": "Hungary",
+  "altLabels": [],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q1781",
+    "name": "Budapest",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Budín",
+     "Pest",
+     "Budapest, Hungary",
+     "Buda",
+     "Budim",
+     "Ofen",
+     "Alt-Ofen",
+     "Buda Pest",
+     "Buda-Pest",
+     "Buda-Pesth",
+     "Budapešť",
+     "Budapesta",
+     "Budapeszt",
+     "Budon",
+     "Pešť",
+     "Pešta"
+    ],
+    "coord": [
+     19.040833333,
+     47.498333333
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "AT",
+   "HR",
+   "RO",
+   "RS",
+   "SI",
+   "SK",
+   "UA"
+  ]
+ },
+ "ES": {
+  "qid": "Q29",
+  "fips": "SP",
+  "label": "Spain",
+  "altLabels": [
+   "Kingdom of Spain"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q2807",
+    "name": "Madrid",
+    "rank": "PreferredRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     -3.703333333,
+     40.416944444
+    ]
+   },
+   {
+    "qid": "Q116170766",
+    "name": "Madrid city",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [
+     "Madrid",
+     "Madrid, Spain",
+     "Madrid town",
+     "town of Madrid"
+    ],
+    "coord": [
+     -3.68760088,
+     40.40841191
+    ]
+   },
+   {
+    "qid": "Q31844059",
+    "name": "Toledo city",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [
+     "Toledo",
+     "imperial city",
+     "City of Toledo",
+     "The Imperial City",
+     "Toledo city"
+    ],
+    "coord": [
+     -4.02263,
+     39.8581
+    ]
+   },
+   {
+    "qid": "Q31925679",
+    "name": "Valladolid city",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [
+     "Valladolid",
+     "City of Valladolid"
+    ],
+    "coord": [
+     -4.72334924,
+     41.65232777
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "AD",
+   "FR",
+   "GI",
+   "MA",
+   "PT"
+  ]
+ },
+ "US": {
+  "qid": "Q30",
+  "fips": "US",
+  "label": "United States",
+  "altLabels": [
+   "'Murica",
+   "Merica",
+   "Murica",
+   "U. S.",
+   "U. S. A.",
+   "U.S. of America",
+   "US of A",
+   "US of America",
+   "United States of America",
+   "the States",
+   "the U.S.",
+   "the U.S. of A",
+   "the U.S. of America",
+   "the U.S.A.",
+   "the US",
+   "the US of A",
+   "the US of America",
+   "the USA",
+   "the United States",
+   "the United States of America"
+  ],
+  "officialNames": [
+   "the United States of America"
+  ],
+  "capitals": [
+   {
+    "qid": "Q60",
+    "name": "New York City",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [
+     "City of New York",
+     "Empire City",
+     "Center of the Universe",
+     "New York, NY",
+     "NY City",
+     "New York (city)",
+     "New York, N.Y.",
+     "New York City, New York",
+     "Capital of the World",
+     "city of New York",
+     "N. Y., N. Y.",
+     "New York (NY)",
+     "New York City (NYC)",
+     "New York City, New York, United States",
+     "New York City, NY",
+     "New York City, United States",
+     "New York City, United States of America",
+     "New York City, USA",
+     "New York, New York, USA",
+     "NY, NY",
+     "the five boroughs"
+    ],
+    "coord": [
+     -74.006111111,
+     40.712777777
+    ]
+   },
+   {
+    "qid": "Q1345",
+    "name": "Philadelphia",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [
+     "City of Philadelphia",
+     "City of Brotherly Love",
+     "Cradle of Liberty",
+     "Philadelphia, PA",
+     "Philadelphia, Pa"
+    ],
+    "coord": [
+     -75.163611111,
+     39.952777777
+    ]
+   },
+   {
+    "qid": "Q61",
+    "name": "Washington, D.C.",
+    "rank": "PreferredRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "The District",
+     "D.C.",
+     "City of Washington, D.C.",
+     "Washington City, D.C.",
+     "Nation's Capital (D.C.)",
+     "Federal City (D.C.)",
+     "District of Columbia",
+     "D.C. Washington",
+     "Washington, District of Columbia"
+    ],
+    "coord": [
+     -77.036666666,
+     38.895
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "CA",
+   "MX"
+  ]
+ },
+ "BE": {
+  "qid": "Q31",
+  "fips": "BE",
+  "label": "Belgium",
+  "altLabels": [
+   "Kingdom of Belgium"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q239",
+    "name": "Brussels",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "City of Brussels",
+     "Brussels (municipality)",
+     "Brussels City"
+    ],
+    "coord": [
+     4.351666666,
+     50.846666666
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "DE",
+   "FR",
+   "LU",
+   "NL"
+  ]
+ },
+ "LU": {
+  "qid": "Q32",
+  "fips": "LU",
+  "label": "Luxembourg",
+  "altLabels": [
+   "Grand Duchy of Luxembourg"
+  ],
+  "officialNames": [
+   "Grand Duchy of Luxembourg"
+  ],
+  "capitals": [
+   {
+    "qid": "Q1842",
+    "name": "Luxembourg",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Luxemburg",
+     "City of Luxembourg",
+     "Luxembourg City"
+    ],
+    "coord": [
+     6.13,
+     49.611388888
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "BE",
+   "DE",
+   "FR"
+  ]
+ },
+ "FI": {
+  "qid": "Q33",
+  "fips": "FI",
+  "label": "Finland",
+  "altLabels": [
+   "Finnia",
+   "Land of Thousand Lakes",
+   "Republic of Finland",
+   "Republiken Finland",
+   "Suomen tasavalta",
+   "fi"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q1757",
+    "name": "Helsinki",
+    "rank": "PreferredRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Hesa",
+     "Helsingia",
+     "Helsingin kaupunki",
+     "Stadi"
+    ],
+    "coord": [
+     24.9375,
+     60.170833333
+    ]
+   },
+   {
+    "qid": "Q38511",
+    "name": "Turku",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [
+     "Åbo",
+     "Abo",
+     "Aboa"
+    ],
+    "coord": [
+     22.266944444,
+     60.451666666
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "NO",
+   "RU",
+   "SE"
+  ]
+ },
+ "SE": {
+  "qid": "Q34",
+  "fips": "SW",
+  "label": "Sweden",
+  "altLabels": [
+   "Kingdom of Sweden",
+   "Swedish Kingdom",
+   "se"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q1754",
+    "name": "Stockholm",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Sthlm",
+     "STHLM"
+    ],
+    "coord": [
+     18.068611111,
+     59.329444444
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "DK",
+   "FI",
+   "NO"
+  ]
+ },
+ "DK": {
+  "qid": "Q35",
+  "fips": null,
+  "label": "Denmark",
+  "altLabels": [
+   "Danemark",
+   "Dania",
+   "Danmark",
+   "Denmark proper",
+   "TAN",
+   "dk",
+   "metropolitan Denmark"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q1748",
+    "name": "Copenhagen",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Kopenhagen",
+     "CPH",
+     "KBH",
+     "Copenhagen, Denmark",
+     "Hafn",
+     "Kobenhavn",
+     "Köbenhavn",
+     "Kbh."
+    ],
+    "coord": [
+     12.568888888,
+     55.676111111
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "DE",
+   "NO",
+   "SE"
+  ]
+ },
+ "PL": {
+  "qid": "Q36",
+  "fips": "PL",
+  "label": "Poland",
+  "altLabels": [
+   "Republic of Poland"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q51432",
+    "name": "Gniezno",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [
+     "Gnesna"
+    ],
+    "coord": [
+     17.6,
+     52.533333333
+    ]
+   },
+   {
+    "qid": "Q31487",
+    "name": "Kraków",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [
+     "Cracovie",
+     "Krakiv",
+     "Krakova",
+     "Krakoy",
+     "Krakuv",
+     "Royal Capital City of Kraków",
+     "Royal City of Kraków",
+     "Krako",
+     "Krakov",
+     "Kroke",
+     "Krakkó"
+    ],
+    "coord": [
+     19.937222222,
+     50.061388888
+    ]
+   },
+   {
+    "qid": "Q270",
+    "name": "Warsaw",
+    "rank": "PreferredRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     21.011111111,
+     52.23
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "BY",
+   "CZ",
+   "DE",
+   "LT",
+   "RU",
+   "SK",
+   "UA"
+  ]
+ },
+ "LT": {
+  "qid": "Q37",
+  "fips": "LH",
+  "label": "Lithuania",
+  "altLabels": [
+   "Republic of Lithuania"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q4115712",
+    "name": "Kaunas",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [
+     "Kauen",
+     "Kovna",
+     "Kovne",
+     "Kovno",
+     "Kowno"
+    ],
+    "coord": [
+     23.933333333,
+     54.9
+    ]
+   },
+   {
+    "qid": "Q216",
+    "name": "Vilnius",
+    "rank": "PreferredRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Vilnyus",
+     "Vilnia",
+     "Viļņa",
+     "Vilnė",
+     "Viĺnia",
+     "Vilno"
+    ],
+    "coord": [
+     25.28,
+     54.687222222
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "BY",
+   "LV",
+   "PL",
+   "RU",
+   "SE"
+  ]
+ },
+ "IT": {
+  "qid": "Q38",
+  "fips": "IT",
+  "label": "Italy",
+  "altLabels": [
+   "Italian Republic",
+   "Republic of Italy"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q2044",
+    "name": "Florence",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [
+     "Florence, Italy",
+     "Florence Municipality",
+     "Florence, Tuscany"
+    ],
+    "coord": [
+     11.254166666,
+     43.771388888
+    ]
+   },
+   {
+    "qid": "Q220",
+    "name": "Rome",
+    "rank": "PreferredRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Capital of the World",
+     "The Capital of the World",
+     "The City of Marble",
+     "City of Marble",
+     "Eternal City",
+     "The Eternal City",
+     "Rome, Italy",
+     "City of Seven Hills"
+    ],
+    "coord": [
+     12.482777777,
+     41.893055555
+    ]
+   },
+   {
+    "qid": "Q495",
+    "name": "Turin",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [
+     "Turin, Italy"
+    ],
+    "coord": [
+     7.676111111,
+     45.079166666
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "AT",
+   "CH",
+   "FR",
+   "MT",
+   "SI",
+   "SM",
+   "VA"
+  ]
+ },
+ "CH": {
+  "qid": "Q39",
+  "fips": "SZ",
+  "label": "Switzerland",
+  "altLabels": [
+   "Confoederatio Helvetica",
+   "Swiss",
+   "Swiss Confederation"
+  ],
+  "officialNames": [
+   "Swiss Confederation"
+  ],
+  "capitals": [
+   {
+    "qid": "Q70",
+    "name": "Bern",
+    "rank": "PreferredRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Berne",
+     "Berna",
+     "city of Bern"
+    ],
+    "coord": [
+     7.44743,
+     46.94798
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "AT",
+   "DE",
+   "FR",
+   "IT",
+   "LI"
+  ]
+ },
+ "AT": {
+  "qid": "Q40",
+  "fips": "AU",
+  "label": "Austria",
+  "altLabels": [
+   "Republic of Austria"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q1741",
+    "name": "Vienna",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Vienna, Austria"
+    ],
+    "coord": [
+     16.3725,
+     48.208333333
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "CH",
+   "CZ",
+   "DE",
+   "HU",
+   "IT",
+   "LI",
+   "SI",
+   "SK"
+  ]
+ },
+ "GR": {
+  "qid": "Q41",
+  "fips": "GR",
+  "label": "Greece",
+  "altLabels": [
+   "Greek Republic",
+   "Hellas, Greece",
+   "Hellenic Republic",
+   "el",
+   "gr"
+  ],
+  "officialNames": [
+   "Hellenic Republic"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3720429",
+    "name": "Aegina",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     23.4275,
+     37.74667
+    ]
+   },
+   {
+    "qid": "Q1524",
+    "name": "Athens",
+    "rank": "PreferredRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Athenae",
+     "Athens city"
+    ],
+    "coord": [
+     23.728055555,
+     37.984166666
+    ]
+   },
+   {
+    "qid": "Q202337",
+    "name": "Nafplio",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [
+     "Nauplio",
+     "Anapli",
+     "Nafplion"
+    ],
+    "coord": [
+     22.8,
+     37.565833333
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "AL",
+   "BG",
+   "MK",
+   "TR"
+  ]
+ },
+ "TR": {
+  "qid": "Q43",
+  "fips": "TU",
+  "label": "Turkey",
+  "altLabels": [
+   "Republic of Turkey",
+   "Republic of Türkiye"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q3640",
+    "name": "Ankara",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     32.83869,
+     39.93576
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "AM",
+   "AZ",
+   "BG",
+   "GE",
+   "GR",
+   "IQ",
+   "IR",
+   "SY"
+  ]
+ },
+ "PT": {
+  "qid": "Q45",
+  "fips": "PO",
+  "label": "Portugal",
+  "altLabels": [
+   "POR",
+   "Portuguese Republic"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q45412",
+    "name": "Coimbra",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [
+     "Coimbra Municipality"
+    ],
+    "coord": [
+     -8.428888888,
+     40.211111111
+    ]
+   },
+   {
+    "qid": "Q597",
+    "name": "Lisbon",
+    "rank": "PreferredRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     -9.139016,
+     38.708042
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "ES"
+  ]
+ },
+ "UY": {
+  "qid": "Q77",
+  "fips": "UY",
+  "label": "Uruguay",
+  "altLabels": [
+   "Eastern Republic of Uruguay",
+   "Oriental Republic of Uruguay",
+   "URU",
+   "uy"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q1335",
+    "name": "Montevideo",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Montevideo, Uruguay"
+    ],
+    "coord": [
+     -56.191311111,
+     -34.905916666
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "AR",
+   "BR"
+  ]
+ },
+ "EG": {
+  "qid": "Q79",
+  "fips": "EG",
+  "label": "Egypt",
+  "altLabels": [
+   "Arab Rep. Egypt",
+   "Arab Republic of Egypt",
+   "Misr",
+   "Rep. Egypt",
+   "Republic of Egypt"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q85",
+    "name": "Cairo",
+    "rank": "PreferredRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Qahira",
+     "Cairo, Egypt"
+    ],
+    "coord": [
+     31.235833333,
+     30.044444444
+    ]
+   },
+   {
+    "qid": "Q5715",
+    "name": "Memphis",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [
+     "Man",
+     "Mint of Memphis",
+     "Hekaptah",
+     "Hut-ka-Ptah",
+     "Memphis, Egypt"
+    ],
+    "coord": [
+     31.250917,
+     29.844667
+    ]
+   },
+   {
+    "qid": "Q1153959",
+    "name": "Thinis",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [
+     "Tjenu"
+    ],
+    "coord": [
+     31.9,
+     26.333333333
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "IL",
+   "LY",
+   "PS",
+   "SD"
+  ]
+ },
+ "MX": {
+  "qid": "Q96",
+  "fips": "MX",
+  "label": "Mexico",
+  "altLabels": [
+   "MXN",
+   "Mexican Republic",
+   "Mexican United States",
+   "US of M",
+   "United Mexican States",
+   "United States of Mexico",
+   "mx"
+  ],
+  "officialNames": [
+   "United Mexican States"
+  ],
+  "capitals": [
+   {
+    "qid": "Q1489",
+    "name": "Mexico City",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Mexico",
+     "City of Mexico",
+     "Mexico City, Mexico",
+     "Mexico D.F."
+    ],
+    "coord": [
+     -99.13589,
+     19.353773
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "BZ",
+   "GT",
+   "US"
+  ]
+ },
+ "KE": {
+  "qid": "Q114",
+  "fips": "KE",
+  "label": "Kenya",
+  "altLabels": [
+   "Republic of Kenya",
+   "ke"
+  ],
+  "officialNames": [
+   "Republic of Kenya"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3870",
+    "name": "Nairobi",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Kenya capital",
+     "Kenya capital city",
+     "Kenya's capital",
+     "Kenyan capital",
+     "Nairobi, Kenya"
+    ],
+    "coord": [
+     36.817222222,
+     -1.286388888
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "ET",
+   "SD",
+   "SO",
+   "SS",
+   "TZ",
+   "UG"
+  ]
+ },
+ "ET": {
+  "qid": "Q115",
+  "fips": "ET",
+  "label": "Ethiopia",
+  "altLabels": [
+   "Federal Democratic Republic of Ethiopia",
+   "et"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q3624",
+    "name": "Addis Ababa",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Addis Abäba",
+     "Finfinne"
+    ],
+    "coord": [
+     38.7525,
+     9.035833333
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "DJ",
+   "ER",
+   "KE",
+   "SD",
+   "SO",
+   "SS"
+  ]
+ },
+ "GH": {
+  "qid": "Q117",
+  "fips": "GH",
+  "label": "Ghana",
+  "altLabels": [],
+  "officialNames": [
+   "Ghana"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3761",
+    "name": "Accra",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Akra"
+    ],
+    "coord": [
+     -0.1969,
+     5.55602
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "BF",
+   "CI",
+   "TG"
+  ]
+ },
+ "FR": {
+  "qid": "Q142",
+  "fips": "FR",
+  "label": "France",
+  "altLabels": [
+   "French Republic"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q3561",
+    "name": "Algiers",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     3.058611111,
+     36.776388888
+    ]
+   },
+   {
+    "qid": "Q183910",
+    "name": "Bayeux",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [
+     "Bayeau",
+     "Bayeaux"
+    ],
+    "coord": [
+     -0.703888888,
+     49.278611111
+    ]
+   },
+   {
+    "qid": "Q1479",
+    "name": "Bordeaux",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [
+     "Burdigala",
+     "Bordele",
+     "Bordeu",
+     "Bordèu",
+     "Commune-Franklin"
+    ],
+    "coord": [
+     -0.579444444,
+     44.837777777
+    ]
+   },
+   {
+    "qid": "Q3844",
+    "name": "Brazzaville",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     15.271111111,
+     -4.269444444
+    ]
+   },
+   {
+    "qid": "Q84",
+    "name": "London",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [
+     "Augusta",
+     "Lunden",
+     "LDN",
+     "Londinium",
+     "Trinovantum",
+     "Big Smoke",
+     "London, England",
+     "Lond.",
+     "Londinio",
+     "London, United Kingdom",
+     "Kaerlud",
+     "Karelundein",
+     "Llan Dian",
+     "Llyn Dain",
+     "Loñ",
+     "Lon.",
+     "Loñ.",
+     "Londini",
+     "Londiniensium",
+     "Londinion",
+     "London U.K.",
+     "London UK",
+     "London, UK",
+     "Loniniensi",
+     "Lundenburgh",
+     "Lundenburh",
+     "Lundenwic",
+     "the Big Smoke"
+    ],
+    "coord": [
+     -0.1275,
+     51.507222222
+    ]
+   },
+   {
+    "qid": "Q90",
+    "name": "Paris",
+    "rank": "PreferredRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Lutetia",
+     "City of Light",
+     "City of Love"
+    ],
+    "coord": [
+     2.352222222,
+     48.856666666
+    ]
+   },
+   {
+    "qid": "Q288",
+    "name": "Tours",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [
+     "Tours, Centre",
+     "Tours, France",
+     "Tours, Indre-et-Loire"
+    ],
+    "coord": [
+     0.688333333,
+     47.392777777
+    ]
+   },
+   {
+    "qid": "Q621",
+    "name": "Versailles",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [
+     "Berceau-de-la-Liberté",
+     "Versailles, Yvelines"
+    ],
+    "coord": [
+     2.135,
+     48.805
+    ]
+   },
+   {
+    "qid": "Q93351",
+    "name": "Vichy",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     3.425833333,
+     46.126944444
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "AD",
+   "BE",
+   "BR",
+   "CH",
+   "DE",
+   "ES",
+   "IT",
+   "LU",
+   "MC",
+   "SR"
+  ]
+ },
+ "GB": {
+  "qid": "Q145",
+  "fips": "UK",
+  "label": "United Kingdom",
+  "altLabels": [
+   "G B",
+   "Great Britain",
+   "Great Britain and Northern Ireland",
+   "U K",
+   "United Kingdom of Great Britain and Northern Ireland",
+   "the UK",
+   "the United Kingdom",
+   "the United Kingdom of Great Britain and Northern Ireland"
+  ],
+  "officialNames": [
+   "United Kingdom of Great Britain and Northern Ireland"
+  ],
+  "capitals": [
+   {
+    "qid": "Q84",
+    "name": "London",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Augusta",
+     "Lunden",
+     "LDN",
+     "Londinium",
+     "Trinovantum",
+     "Big Smoke",
+     "London, England",
+     "Lond.",
+     "Londinio",
+     "London, United Kingdom",
+     "Kaerlud",
+     "Karelundein",
+     "Llan Dian",
+     "Llyn Dain",
+     "Loñ",
+     "Lon.",
+     "Loñ.",
+     "Londini",
+     "Londiniensium",
+     "Londinion",
+     "London U.K.",
+     "London UK",
+     "London, UK",
+     "Loniniensi",
+     "Lundenburgh",
+     "Lundenburh",
+     "Lundenwic",
+     "the Big Smoke"
+    ],
+    "coord": [
+     -0.1275,
+     51.507222222
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "IE"
+  ]
+ },
+ "CN": {
+  "qid": "Q148",
+  "fips": "CH",
+  "label": "People's Republic of China",
+  "altLabels": [
+   "China PR",
+   "Communist China",
+   "P.R.C.",
+   "PR China",
+   "Red China",
+   "The PRC",
+   "cn",
+   "the People's Republic of China"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q956",
+    "name": "Beijing",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "BJ",
+     "Chi",
+     "Khanbalik",
+     "Khanbaliq",
+     "Ji",
+     "Pekin",
+     "Shun-t'ien",
+     "Zhongdu",
+     "Beiping",
+     "Yanjing",
+     "Jicheng",
+     "Shuntian",
+     "Beijing Shi",
+     "Pei-p'ing",
+     "Peip'ing",
+     "Peiping",
+     "Chungtu",
+     "Shuntian Fu",
+     "Bākgīng",
+     "Beeijing",
+     "Chung-tu",
+     "Pak-kiann",
+     "Pe-king",
+     "Pei-ching",
+     "Pei-ping",
+     "Poh-cin",
+     "Shun-tien",
+     "Shuntianfu",
+     "Yan-ching",
+     "Yanking",
+     "Chi-ch'eng",
+     "Chi-ch’êng",
+     "Chi-cheng",
+     "Bei Jing Shi",
+     "Peking Shi"
+    ],
+    "coord": [
+     116.407526,
+     39.90403
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "AF",
+   "BT",
+   "IN",
+   "JP",
+   "KG",
+   "KP",
+   "KR",
+   "KZ",
+   "LA",
+   "MM",
+   "MN",
+   "NP",
+   "PK",
+   "RU",
+   "TJ",
+   "VN"
+  ]
+ },
+ "BR": {
+  "qid": "Q155",
+  "fips": "BR",
+  "label": "Brazil",
+  "altLabels": [
+   "Federative Republic of Brazil"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q2844",
+    "name": "Brasília",
+    "rank": "PreferredRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     -47.882777777,
+     -15.793888888
+    ]
+   },
+   {
+    "qid": "Q8678",
+    "name": "Rio de Janeiro",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [
+     "City of Río de Janeiro",
+     "Rio de Janeiro city",
+     "Río de Janeiro City"
+    ],
+    "coord": [
+     -43.205555555,
+     -22.911111111
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "AR",
+   "BO",
+   "CO",
+   "FR",
+   "GF",
+   "GY",
+   "PE",
+   "PY",
+   "SR",
+   "UY",
+   "VE"
+  ]
+ },
+ "RU": {
+  "qid": "Q159",
+  "fips": "RS",
+  "label": "Russia",
+  "altLabels": [
+   "Russian Federation"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q649",
+    "name": "Moscow",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Moscow, Russia",
+     "Москва",
+     "City of Moscow",
+     "Moscow, Russian Federation",
+     "Moscow, Russian SFSR",
+     "Moscow, Soviet Union",
+     "Moscow, USSR",
+     "Moskovĭ",
+     "Moskva Federal City, Russia",
+     "Moskva, Rossiya",
+     "Moskva, Russia",
+     "Moskve",
+     "Moskvë",
+     "Moskvi",
+     "Mosky"
+    ],
+    "coord": [
+     37.6175,
+     55.750555555
+    ]
+   },
+   {
+    "qid": "Q656",
+    "name": "Saint Petersburg",
+    "rank": "DeprecatedRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [
+     "Petersburg",
+     "St Petersburg",
+     "Sankt-Peterburg",
+     "St.Petersburg"
+    ],
+    "coord": [
+     30.316666666,
+     59.95
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "AZ",
+   "BY",
+   "CN",
+   "EE",
+   "FI",
+   "GE",
+   "JP",
+   "KP",
+   "KZ",
+   "LT",
+   "LV",
+   "MN",
+   "NO",
+   "PL",
+   "SE",
+   "UA",
+   "US"
+  ]
+ },
+ "DE": {
+  "qid": "Q183",
+  "fips": "GM",
+  "label": "Germany",
+  "altLabels": [
+   "BRD",
+   "DE",
+   "DEU",
+   "FRG",
+   "Federal Republic of Germany"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q64",
+    "name": "Berlin",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Berlin, Germany",
+     "DE-BE"
+    ],
+    "coord": [
+     13.383333333,
+     52.516666666
+    ]
+   },
+   {
+    "qid": "Q586",
+    "name": "Bonn",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [
+     "Bonn, Germany",
+     "Bonn, West Germany",
+     "Federal City of Bonn"
+    ],
+    "coord": [
+     7.102222222,
+     50.735277777
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "AT",
+   "BE",
+   "CH",
+   "CZ",
+   "DK",
+   "FR",
+   "LU",
+   "NL",
+   "PL"
+  ]
+ },
+ "BY": {
+  "qid": "Q184",
+  "fips": "BO",
+  "label": "Belarus",
+  "altLabels": [
+   "Belorussia",
+   "Bielaruś",
+   "Bielorussia",
+   "Byeloruss",
+   "Byelorussia",
+   "Republic of Belarus",
+   "Respublika Belarus'",
+   "Respublika Bielaruś",
+   "White Russia",
+   "White Ruthenia",
+   "by"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q2280",
+    "name": "Minsk",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Mińsk",
+     "Mensk",
+     "Miensk",
+     "Minskas",
+     "Менск",
+     "Минск",
+     "Мінск"
+    ],
+    "coord": [
+     27.561837,
+     53.902246
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "LT",
+   "LV",
+   "PL",
+   "RU",
+   "UA"
+  ]
+ },
+ "IS": {
+  "qid": "Q189",
+  "fips": "IC",
+  "label": "Iceland",
+  "altLabels": [
+   "Icelandic republic",
+   "Isl.",
+   "Republic of Iceland",
+   "Ysland"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q1764",
+    "name": "Reykjavík",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Reykjavik",
+     "Reykjavikurborg",
+     "Reykjavíkurborg"
+    ],
+    "coord": [
+     -21.935,
+     64.1475
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "FO",
+   "GL"
+  ]
+ },
+ "EE": {
+  "qid": "Q191",
+  "fips": "EN",
+  "label": "Estonia",
+  "altLabels": [
+   "Eesti Vabariik",
+   "Estland",
+   "Republic of Estonia",
+   "ee"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q1770",
+    "name": "Tallinn",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Revel",
+     "Kolywan",
+     "Lindanäs",
+     "Lyndanisse",
+     "Reuel",
+     "Rewel",
+     "Tallinn, Estonia"
+    ],
+    "coord": [
+     24.745,
+     59.437222222
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "LV",
+   "RU"
+  ]
+ },
+ "LV": {
+  "qid": "Q211",
+  "fips": "LG",
+  "label": "Latvia",
+  "altLabels": [
+   "Latveja",
+   "Latvejas Republika",
+   "Latvian Republic",
+   "Latvija",
+   "Latvijas Republika",
+   "Leţmо̄",
+   "Leţmо̄ Vabāmо̄",
+   "Republic of Latvia",
+   "lv"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q1773",
+    "name": "Riga",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Rige",
+     "Rija",
+     "Riia",
+     "Rīgõ"
+    ],
+    "coord": [
+     24.106944444,
+     56.9475
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "BY",
+   "EE",
+   "LT",
+   "RU",
+   "SE"
+  ]
+ },
+ "UA": {
+  "qid": "Q212",
+  "fips": "UP",
+  "label": "Ukraine",
+  "altLabels": [
+   "Ukr.",
+   "Ukrainia",
+   "Ukraïna"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q1899",
+    "name": "Kyiv",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Kiou",
+     "Kief",
+     "Kiew",
+     "Kieff",
+     "Kiof",
+     "Kioff",
+     "Kiovia",
+     "Kiow",
+     "Kiowia",
+     "Kiyev",
+     "Kyïv",
+     "Kyiw",
+     "Kyjiw",
+     "Kyїv"
+    ],
+    "coord": [
+     30.523611111,
+     50.45
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "BY",
+   "HU",
+   "MD",
+   "PL",
+   "RO",
+   "RU",
+   "SK"
+  ]
+ },
+ "CZ": {
+  "qid": "Q213",
+  "fips": "EZ",
+  "label": "Czech Republic",
+  "altLabels": [
+   "Czechia",
+   "the Czech Republic"
+  ],
+  "officialNames": [
+   "Czech Republic"
+  ],
+  "capitals": [
+   {
+    "qid": "Q1085",
+    "name": "Prague",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "City of Prague",
+     "Hlavní město Praha"
+    ],
+    "coord": [
+     14.421388888,
+     50.0875
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "AT",
+   "DE",
+   "PL",
+   "SK"
+  ]
+ },
+ "SK": {
+  "qid": "Q214",
+  "fips": "LO",
+  "label": "Slovakia",
+  "altLabels": [
+   "SK",
+   "SVK",
+   "Slovak Republic"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q1780",
+    "name": "Bratislava",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     17.1093063,
+     48.1516988
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "AT",
+   "CZ",
+   "HU",
+   "PL",
+   "UA"
+  ]
+ },
+ "SI": {
+  "qid": "Q215",
+  "fips": "SI",
+  "label": "Slovenia",
+  "altLabels": [
+   "Republic of Slovenia",
+   "Slovenija",
+   "si",
+   "slo",
+   "svn"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q437",
+    "name": "Ljubljana",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Ljubljana, Slovenia",
+     "Labacum",
+     "Lublana"
+    ],
+    "coord": [
+     14.506111111,
+     46.051388888
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "AT",
+   "HR",
+   "HU",
+   "IT"
+  ]
+ },
+ "MD": {
+  "qid": "Q217",
+  "fips": "MD",
+  "label": "Moldova",
+  "altLabels": [
+   "Republic of Moldova"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q21197",
+    "name": "Chișinău",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Chişinău",
+     "Kischinew",
+     "Kishinev",
+     "Chisinau",
+     "Chisnau",
+     "Keshenev",
+     "Keshinov",
+     "Khisinau",
+     "Kischiniov",
+     "Kiscinev",
+     "Kishinef",
+     "Kishinëv",
+     "Kişinev",
+     "Kišinìv",
+     "Kiszyniów",
+     "Kyshyniv"
+    ],
+    "coord": [
+     28.835277777,
+     47.022777777
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "RO",
+   "UA"
+  ]
+ },
+ "RO": {
+  "qid": "Q218",
+  "fips": "RO",
+  "label": "Romania",
+  "altLabels": [
+   "Roumania",
+   "Rumania"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q19660",
+    "name": "Bucharest",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Bucharest, Romania",
+     "București",
+     "Little Paris",
+     "Bucuresti",
+     "Bucureşti",
+     "Paris of the East"
+    ],
+    "coord": [
+     26.097777777,
+     44.413361111
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "BG",
+   "HU",
+   "MD",
+   "RS",
+   "UA"
+  ]
+ },
+ "BG": {
+  "qid": "Q219",
+  "fips": "BU",
+  "label": "Bulgaria",
+  "altLabels": [
+   "Bulgarian Republic",
+   "Republic of Bulgaria"
+  ],
+  "officialNames": [
+   "Republic of Bulgaria"
+  ],
+  "capitals": [
+   {
+    "qid": "Q472",
+    "name": "Sofia",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Serdica",
+     "Sredets",
+     "Sredez",
+     "Sofija"
+    ],
+    "coord": [
+     23.321726,
+     42.697886
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "GR",
+   "MK",
+   "RO",
+   "RS",
+   "TR"
+  ]
+ },
+ "MK": {
+  "qid": "Q221",
+  "fips": "MK",
+  "label": "North Macedonia",
+  "altLabels": [
+   "FYR Macedonia",
+   "Former Yugoslav Republic of Macedonia",
+   "MK",
+   "MKD",
+   "Macedonia",
+   "Makedonia",
+   "NM",
+   "Republic of Macedonia",
+   "Republic of North Macedonia"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q384",
+    "name": "Skopje",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Shkup",
+     "Shkupi",
+     "Skoplje",
+     "Üsküb",
+     "Escópia"
+    ],
+    "coord": [
+     21.431666666,
+     41.996111111
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "AL",
+   "BG",
+   "GR",
+   "RS",
+   "XK"
+  ]
+ },
+ "AL": {
+  "qid": "Q222",
+  "fips": "AL",
+  "label": "Albania",
+  "altLabels": [
+   "People's Republic of Albania",
+   "People's Socialist Republic of Albania",
+   "Republic of Albania",
+   "Republika Popullore Socialiste e Shqiperise",
+   "Republika Popullore e Shqiperise",
+   "Shqipërisë"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q19689",
+    "name": "Tirana",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     19.818055555,
+     41.328333333
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "GR",
+   "ME",
+   "MK",
+   "RS",
+   "XK"
+  ]
+ },
+ "GL": {
+  "qid": "Q223",
+  "fips": "GL",
+  "label": "Greenland",
+  "altLabels": [
+   "Greenlandia",
+   "Groenland"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q226",
+    "name": "Nuuk",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Nuk",
+     "Godthåb",
+     "Nûk"
+    ],
+    "coord": [
+     -51.733333333,
+     64.175
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "CA",
+   "IS",
+   "NO"
+  ]
+ },
+ "HR": {
+  "qid": "Q224",
+  "fips": "HR",
+  "label": "Croatia",
+  "altLabels": [
+   "RH",
+   "Republic of Croatia"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q1435",
+    "name": "Zagreb",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     15.977222222,
+     45.813055555
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "BA",
+   "HU",
+   "ME",
+   "RS",
+   "SI"
+  ]
+ },
+ "BA": {
+  "qid": "Q225",
+  "fips": "BK",
+  "label": "Bosnia and Herzegovina",
+  "altLabels": [
+   "B&H",
+   "Bosnia & Herzegovina",
+   "Bosnia and Hercegovina",
+   "Bosnia-Herzegovina",
+   "ba"
+  ],
+  "officialNames": [
+   "Bosnia and Herzegovina"
+  ],
+  "capitals": [
+   {
+    "qid": "Q11194",
+    "name": "Sarajevo",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Bosna-Serai",
+     "City of Sarajevo"
+    ],
+    "coord": [
+     18.413055555,
+     43.856388888
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "HR",
+   "ME",
+   "RS"
+  ]
+ },
+ "AZ": {
+  "qid": "Q227",
+  "fips": "AJ",
+  "label": "Azerbaijan",
+  "altLabels": [
+   "Republic of Azerbaijan"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q9248",
+    "name": "Baku",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Baki",
+     "Baky",
+     "City of Winds"
+    ],
+    "coord": [
+     49.835183333,
+     40.366655555
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "AM",
+   "GE",
+   "IR",
+   "RU",
+   "TR"
+  ]
+ },
+ "AD": {
+  "qid": "Q228",
+  "fips": "AN",
+  "label": "Andorra",
+  "altLabels": [
+   "Principality of Andorra",
+   "Principality of the Valleys of Andorra"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q1863",
+    "name": "Andorra la Vella",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     1.522222222,
+     42.507222222
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "ES",
+   "FR"
+  ]
+ },
+ "GE": {
+  "qid": "Q230",
+  "fips": "GG",
+  "label": "Georgia",
+  "altLabels": [
+   "Georgia (Sakartvelo)",
+   "Georgia (country)",
+   "Republic of Georgia",
+   "Sakartvelo"
+  ],
+  "officialNames": [
+   "Georgia"
+  ],
+  "capitals": [
+   {
+    "qid": "Q172415",
+    "name": "Kutaisi",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     42.705555555,
+     42.271666666
+    ]
+   },
+   {
+    "qid": "Q994",
+    "name": "Tbilisi",
+    "rank": "PreferredRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Tiflis",
+     "Tbilisi, Georgia",
+     "Tbilissi",
+     "Tpilisi",
+     "Tpilissi"
+    ],
+    "coord": [
+     44.7925,
+     41.7225
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "AM",
+   "AZ",
+   "RU",
+   "TR"
+  ]
+ },
+ "KZ": {
+  "qid": "Q232",
+  "fips": "KZ",
+  "label": "Kazakhstan",
+  "altLabels": [
+   "Republic of Kazakhstan",
+   "Republic of Qazaqstan",
+   "kz"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q35493",
+    "name": "Almaty",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [
+     "Verny",
+     "Vernyy",
+     "Almati",
+     "Fort Vernoe",
+     "Fort Verny",
+     "Vernoe",
+     "Almáti",
+     "City of Almaty",
+     "Fort Vernyi",
+     "Fort Zailiyskoe",
+     "V́ernîy",
+     "Vernoye",
+     "Vyernoe",
+     "Vyernoye",
+     "Vyernyi",
+     "Zailiyskoe",
+     "Gurban Almatu",
+     "Gurban-almatu"
+    ],
+    "coord": [
+     76.915,
+     43.24
+    ]
+   },
+   {
+    "qid": "Q1520",
+    "name": "Astana",
+    "rank": "PreferredRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Nur-Sultan",
+     "Akmolinsk",
+     "Aqmola",
+     "Akmola",
+     "Tselinograd"
+    ],
+    "coord": [
+     71.433333333,
+     51.133333333
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "CN",
+   "KG",
+   "RU",
+   "TM",
+   "UZ"
+  ]
+ },
+ "MT": {
+  "qid": "Q233",
+  "fips": "MT",
+  "label": "Malta",
+  "altLabels": [
+   "Republic of Malta"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q23800",
+    "name": "Valletta",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "La Valleta",
+     "Capital of Malta",
+     "Citta Umilissima",
+     "Città Umilissima",
+     "Il-Belt Valletta"
+    ],
+    "coord": [
+     14.5125,
+     35.897777777
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "IT"
+  ]
+ },
+ "MC": {
+  "qid": "Q235",
+  "fips": "MN",
+  "label": "Monaco",
+  "altLabels": [
+   "Fort-Hercule",
+   "Mùnegu",
+   "Principality and Diocese of Monaco",
+   "Principality of Monaco",
+   "Principato di Monaco",
+   "Principatu de Mu̍negu",
+   "Principauté de Monaco",
+   "Prinçipatu de Mùnegu",
+   "mc"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q235",
+    "name": "Monaco",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "mc",
+     "Fort-Hercule",
+     "Mùnegu",
+     "Principality and Diocese of Monaco",
+     "Principality of Monaco",
+     "Principato di Monaco",
+     "Principatu de Mu̍negu",
+     "Prinçipatu de Mùnegu",
+     "Principauté de Monaco"
+    ],
+    "coord": [
+     7.42,
+     43.731111111
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "FR"
+  ]
+ },
+ "ME": {
+  "qid": "Q236",
+  "fips": "MJ",
+  "label": "Montenegro",
+  "altLabels": [
+   "Cernogoria",
+   "Republic of Montenegro"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q23564",
+    "name": "Podgorica",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Burguriçe",
+     "Capital of Montenegro"
+    ],
+    "coord": [
+     19.262777777,
+     42.441388888
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "AL",
+   "BA",
+   "HR",
+   "RS",
+   "XK"
+  ]
+ },
+ "VA": {
+  "qid": "Q237",
+  "fips": "VT",
+  "label": "Vatican City",
+  "altLabels": [
+   "Città del Vaticano",
+   "Holy See",
+   "Papal State",
+   "State of Vatican City",
+   "Stato della Città del Vaticano",
+   "Status Civitatis Vaticanae",
+   "The Vatican",
+   "Vatican",
+   "Vatican City State"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q237",
+    "name": "Vatican City",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Città del Vaticano",
+     "State of Vatican City",
+     "Stato della Città del Vaticano",
+     "Status Civitatis Vaticanae",
+     "Vatican City State",
+     "Vatican",
+     "The Vatican",
+     "Holy See",
+     "Papal State"
+    ],
+    "coord": [
+     12.453,
+     41.904
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "IT"
+  ]
+ },
+ "SM": {
+  "qid": "Q238",
+  "fips": "SM",
+  "label": "San Marino",
+  "altLabels": [
+   "Most Serene Republic of San Marino",
+   "sm"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q1848",
+    "name": "San Marino",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "City of San Marino"
+    ],
+    "coord": [
+     12.44845,
+     43.932011111
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "IT"
+  ]
+ },
+ "CU": {
+  "qid": "Q241",
+  "fips": "CU",
+  "label": "Cuba",
+  "altLabels": [
+   "Republic of Cuba",
+   "cu"
+  ],
+  "officialNames": [
+   "Republic of Cuba"
+  ],
+  "capitals": [
+   {
+    "qid": "Q1563",
+    "name": "Havana",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Habana",
+     "Havana, Cuba",
+     "La Habana"
+    ],
+    "coord": [
+     -82.358888888,
+     23.136666666
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "GB",
+   "US"
+  ]
+ },
+ "BZ": {
+  "qid": "Q242",
+  "fips": "BH",
+  "label": "Belize",
+  "altLabels": [
+   "bz"
+  ],
+  "officialNames": [
+   "Belize"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3043",
+    "name": "Belmopan",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "The Garden City",
+     "City of Promise",
+     "The Planned City"
+    ],
+    "coord": [
+     -88.7675,
+     17.25
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "GT",
+   "MX"
+  ]
+ },
+ "BB": {
+  "qid": "Q244",
+  "fips": "BB",
+  "label": "Barbados",
+  "altLabels": [
+   "BAR",
+   "Barbadoes",
+   "bb"
+  ],
+  "officialNames": [
+   "Barbados"
+  ],
+  "capitals": [
+   {
+    "qid": "Q36168",
+    "name": "Bridgetown",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     -59.616666666,
+     13.0975
+    ]
+   }
+  ],
+  "sharesBorderWith": []
+ },
+ "ID": {
+  "qid": "Q252",
+  "fips": "ID",
+  "label": "Indonesia",
+  "altLabels": [
+   "Republic of Indonesia",
+   "id"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q7248",
+    "name": "Bukittinggi",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [
+     "Kota Bukittinggi",
+     "Fort de Kock",
+     "Bukittinggi City"
+    ],
+    "coord": [
+     100.375277777,
+     -0.309722222
+    ]
+   },
+   {
+    "qid": "Q3630",
+    "name": "Jakarta",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [
+     "Jakarta, Indonesia",
+     "Jakarta Province",
+     "Specific Region of Jakarta",
+     "Specific Capital Region of Jakarta",
+     "Jakarta Specific Region"
+    ],
+    "coord": [
+     106.826944444,
+     -6.175277777
+    ]
+   },
+   {
+    "qid": "Q110601629",
+    "name": "Nusantara",
+    "rank": "DeprecatedRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Ibu Kota Nusantara",
+     "IKN",
+     "Nusantara Capital City"
+    ],
+    "coord": [
+     116.708833333,
+     -0.972972222
+    ]
+   },
+   {
+    "qid": "Q7568",
+    "name": "Yogyakarta",
+    "rank": "NormalRank",
+    "ended": true,
+    "roles": [],
+    "altNames": [
+     "Yogyakarta City"
+    ],
+    "coord": [
+     110.391280229,
+     -7.800456766
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "AU",
+   "IN",
+   "MY",
+   "PG",
+   "PH",
+   "PW",
+   "SG",
+   "TH",
+   "TL",
+   "VN"
+  ]
+ },
+ "VG": {
+  "qid": "Q25305",
+  "fips": "VI",
+  "label": "British Virgin Islands",
+  "altLabels": [
+   "B.V.I.",
+   "IVB",
+   "Virgin Islands of the United Kingdom",
+   "Virgin Islands, United Kingdom",
+   "vg"
+  ],
+  "officialNames": [
+   "British Virgin Islands"
+  ],
+  "capitals": [
+   {
+    "qid": "Q179431",
+    "name": "Road Town",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Road Harbour Town",
+     "Road Town, British Virgin Islands"
+    ],
+    "coord": [
+     -64.616666666,
+     18.433333333
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "VI"
+  ]
+ },
+ "BL": {
+  "qid": "Q25362",
+  "fips": "TB",
+  "label": "Saint Barthélemy",
+  "altLabels": [
+   "Collectivite de Saint-Barthelemy",
+   "Collectivity of Saint Barthelemy",
+   "Collectivity of Saint Barthélemy",
+   "Collectivité de Saint-Barthélemy",
+   "Ile Saint-Barthelemy",
+   "Ile Saint-Barthélemy",
+   "Ouanalao",
+   "Saint Barth",
+   "Saint Barths",
+   "Saint Barthélémy",
+   "Saint Barts",
+   "Saint Bartz",
+   "Saint-Barthélémy",
+   "St barthelemy",
+   "St barths",
+   "St barts",
+   "St. Barth",
+   "St. Barthelemy",
+   "St. Barths",
+   "St. Barthélemy",
+   "St. Barts",
+   "Île Saint-Barthélemy"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q34112",
+    "name": "Gustavia",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     -62.849166666,
+     17.898611111
+    ]
+   }
+  ],
+  "sharesBorderWith": []
+ },
+ "SX": {
+  "qid": "Q26273",
+  "fips": "NN",
+  "label": "Sint Maarten",
+  "altLabels": [
+   "NL-SX",
+   "Saint Martin",
+   "Saint Martin (Dutch part)",
+   "Sint Maarten (Dutch part)",
+   "Sint Martin",
+   "St Martin",
+   "sxm"
+  ],
+  "officialNames": [
+   "Sint Maarten"
+  ],
+  "capitals": [
+   {
+    "qid": "Q30958",
+    "name": "Philipsburg",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     -63.043333333,
+     18.024166666
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "FR",
+   "MF"
+  ]
+ },
+ "CK": {
+  "qid": "Q26988",
+  "fips": "CW",
+  "label": "Cook Islands",
+  "altLabels": [
+   "Cook Group",
+   "Hervey Islands",
+   "ck"
+  ],
+  "officialNames": [
+   "Cook Islands"
+  ],
+  "capitals": [
+   {
+    "qid": "Q170482",
+    "name": "Avarua",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     -159.771,
+     -21.207
+    ]
+   }
+  ],
+  "sharesBorderWith": []
+ },
+ "NL": {
+  "qid": "Q55",
+  "fips": null,
+  "label": "Netherlands",
+  "altLabels": [
+   "Nederlanden",
+   "de Nederlanden",
+   "the Netherlands"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q727",
+    "name": "Amsterdam",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Mokum",
+     "Amsterdam, Netherlands",
+     "A'dam",
+     "Amsterdam, NL",
+     "Amsterdam, North Holland"
+    ],
+    "coord": [
+     4.883333333,
+     52.366666666
+    ]
+   },
+   {
+    "qid": "Q36600",
+    "name": "The Hague",
+    "rank": "DeprecatedRank",
+    "ended": false,
+    "roles": [
+     "seat of government"
+    ],
+    "altNames": [
+     "La Haye",
+     "Den Haag"
+    ],
+    "coord": [
+     4.31,
+     52.08
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "BE",
+   "DE"
+  ]
+ },
+ "PF": {
+  "qid": "Q30971",
+  "fips": "FP",
+  "label": "French Polynesia",
+  "altLabels": [
+   "French Establishments in Oceania",
+   "French Oceania",
+   "French Settlements in Oceania",
+   "Territory of French Polynesia",
+   "pf"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q130800",
+    "name": "Papeete",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     -149.568888888,
+     -17.539722222
+    ]
+   }
+  ],
+  "sharesBorderWith": []
+ },
+ "NF": {
+  "qid": "Q31057",
+  "fips": "NF",
+  "label": "Norfolk Island",
+  "altLabels": [
+   "Norfolk Island, Australia",
+   "Norfolk Island, Other Territories",
+   "Norfolk Island, Other Territories, Australia",
+   "Territory of Norfolk Island"
+  ],
+  "officialNames": [
+   "Territory of Norfolk Island"
+  ],
+  "capitals": [
+   {
+    "qid": "Q30963",
+    "name": "Kingston",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Kingston, Norfolk Island"
+    ],
+    "coord": [
+     167.966666666,
+     -29.05
+    ]
+   }
+  ],
+  "sharesBorderWith": []
+ },
+ "CX": {
+  "qid": "Q31063",
+  "fips": "KT",
+  "label": "Christmas Island",
+  "altLabels": [
+   "Christmas Island, Other Territories",
+   "Christmas Island, Other Territories, Australia",
+   "Territory of Christmas Island",
+   "cx"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q30980",
+    "name": "Flying Fish Cove",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Settlement",
+     "The Settlement"
+    ],
+    "coord": [
+     105.678055555,
+     -10.421666666
+    ]
+   }
+  ],
+  "sharesBorderWith": []
+ },
+ "NC": {
+  "qid": "Q33788",
+  "fips": "NC",
+  "label": "New Caledonia",
+  "altLabels": [
+   "New Cal",
+   "Territory of New Caledonia and Dependencies"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q9733",
+    "name": "Nouméa",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Noumea"
+    ],
+    "coord": [
+     166.45,
+     -22.266666666
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "AU"
+  ]
+ },
+ "NU": {
+  "qid": "Q34020",
+  "fips": "NE",
+  "label": "Niue",
+  "altLabels": [
+   "nu"
+  ],
+  "officialNames": [
+   "Niue"
+  ],
+  "capitals": [
+   {
+    "qid": "Q30966",
+    "name": "Alofi",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Alofi, Niue"
+    ],
+    "coord": [
+     -169.921,
+     -19.056
+    ]
+   }
+  ],
+  "sharesBorderWith": []
+ },
+ "PM": {
+  "qid": "Q34617",
+  "fips": "SB",
+  "label": "Saint Pierre and Miquelon",
+  "altLabels": [
+   "FR-PM",
+   "Saint Pierre & Miquelon",
+   "Saint-Pierre & Miquelon",
+   "Saint-Pierre and Miquelon",
+   "St Pierre & Miquelon",
+   "St Pierre and Miquelon",
+   "St-Pierre & Miquelon",
+   "St. Pierre & Miquelon",
+   "St. Pierre and Miquelon",
+   "St.-Pierre & Miquelon",
+   "St.-Pierre and Miquelon",
+   "Territorial Collectivity of Saint Pierre and Miquelon",
+   "pm"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q185678",
+    "name": "Saint-Pierre",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "Saint Pierre",
+     "St Pierre",
+     "Saint Pierre Commune",
+     "Saint Pierre en l'Ile",
+     "Saint Pierre en l'Île",
+     "Saint Pierre on the Isle",
+     "Saint-Pierre Commune",
+     "Saint-Pierre-en-l'Ile",
+     "Saint-Pierre-en-l'Île",
+     "Saint-Pierre, Saint-Pierre et Miquelon",
+     "St Pierre Commune",
+     "St Pierre en l'Ile",
+     "St Pierre en l'Île",
+     "St Pierre on the Isle",
+     "St-Pierre",
+     "St-Pierre Commune",
+     "St-Pierre-en-l'Ile",
+     "St-Pierre-en-l'Île",
+     "St. Pierre",
+     "St. Pierre Commune",
+     "St. Pierre en l'Ile",
+     "St. Pierre en l'Île",
+     "St. Pierre on the Isle",
+     "St.-Pierre",
+     "St.-Pierre Commune",
+     "St.-Pierre-en-l'Ile",
+     "St.-Pierre-en-l'Île"
+    ],
+    "coord": [
+     -56.177777777,
+     46.777777777
+    ]
+   }
+  ],
+  "sharesBorderWith": [
+   "CA"
+  ]
+ },
+ "WF": {
+  "qid": "Q35555",
+  "fips": "WF",
+  "label": "Wallis and Futuna",
+  "altLabels": [
+   "Wallis & Futuna",
+   "Wallis and Futuna Islands"
+  ],
+  "officialNames": [],
+  "capitals": [
+   {
+    "qid": "Q31002",
+    "name": "Mata-Utu",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     -176.1737,
+     -13.2827
+    ]
+   }
+  ],
+  "sharesBorderWith": []
+ },
+ "PN": {
+  "qid": "Q35672",
+  "fips": "PC",
+  "label": "Pitcairn Islands",
+  "altLabels": [
+   "Occas Island",
+   "Pitcairn, Henderson, Ducie and Oeno Islands",
+   "pn"
+  ],
+  "officialNames": [
+   "Pitcairn"
+  ],
+  "capitals": [
+   {
+    "qid": "Q48273",
+    "name": "Adamstown",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [],
+    "coord": [
+     -130.1,
+     -25.066666666
+    ]
+   }
+  ],
+  "sharesBorderWith": []
+ },
+ "CC": {
+  "qid": "Q36004",
+  "fips": "CK",
+  "label": "Cocos (Keeling) Islands",
+  "altLabels": [
+   "Territory of the Cocos (Keeling) Islands",
+   "cc"
+  ],
+  "officialNames": [
+   "Cocos Islands"
+  ],
+  "capitals": [
+   {
+    "qid": "Q48675",
+    "name": "West Island",
+    "rank": "NormalRank",
+    "ended": false,
+    "roles": [],
+    "altNames": [
+     "West Island, Cocos (Keeling) Islands",
+     "West Island, Other Territories",
+     "West Island, Other Territories, Australia",
+     "West Keeling Island"
+    ],
+    "coord": [
+     96.828333333,
+     -12.186944444
+    ]
+   }
+  ],
+  "sharesBorderWith": []
+ },
+ "TK": {
+  "qid": "Q36823",
+  "fips": "TL",
+  "label": "Tokelau",
+  "altLabels": [
+   "Tokelau Islands",
+   "Union Islands",
+   "tk"
+  ],
+  "officialNames": [
+   "Tokelau"
+  ],
+  "capitals": [],
+  "sharesBorderWith": []
+ }
+}

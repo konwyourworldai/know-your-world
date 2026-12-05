@@ -1,0 +1,7714 @@
+{
+ "version": 1,
+ "entities": [
+  {
+   "id": "AF",
+   "iso3": "AFG",
+   "kind": "country",
+   "name": "Afghanistan",
+   "aliases": [
+    "Islamic Republic of Afghanistan",
+    "Afġānistān",
+    "Islamic Emirate of Afghanistan",
+    "Islamic Republic of Afghanistan (prior to 15 August 2021); current country name disputed"
+   ],
+   "region": "south-asia",
+   "capitals": [
+    {
+     "name": "Kabul",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      69.165833333,
+      34.532777777
+     ]
+    }
+   ],
+   "borders": [
+    "CN",
+    "IR",
+    "PK",
+    "TJ",
+    "TM",
+    "UZ"
+   ],
+   "flag": "af.svg",
+   "wikidata": "Q889",
+   "facts": {}
+  },
+  {
+   "id": "AX",
+   "iso3": "ALA",
+   "kind": "territory",
+   "name": "Åland Islands",
+   "aliases": [
+    "Aaland",
+    "Aland",
+    "Ahvenanmaa"
+   ],
+   "region": "northern-europe",
+   "capitals": [
+    {
+     "name": "Mariehamn",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      19.94444444,
+      60.09861111
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "ax.svg",
+   "wikidata": "Q5689",
+   "sovereign": "FI",
+   "statusLabel": "autonomous region of Finland",
+   "facts": {}
+  },
+  {
+   "id": "AL",
+   "iso3": "ALB",
+   "kind": "country",
+   "name": "Albania",
+   "aliases": [
+    "Republic of Albania",
+    "Shqipëri",
+    "Shqipëria",
+    "Shqipnia"
+   ],
+   "region": "balkans",
+   "capitals": [
+    {
+     "name": "Tirana",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      19.818055555,
+      41.328333333
+     ]
+    }
+   ],
+   "borders": [
+    "GR",
+    "ME",
+    "MK",
+    "XK"
+   ],
+   "flag": "al.svg",
+   "wikidata": "Q222",
+   "facts": {}
+  },
+  {
+   "id": "DZ",
+   "iso3": "DZA",
+   "kind": "country",
+   "name": "Algeria",
+   "aliases": [
+    "People's Democratic Republic of Algeria",
+    "Dzayer",
+    "Algérie"
+   ],
+   "region": "north-africa",
+   "capitals": [
+    {
+     "name": "Algiers",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      3.058611111,
+      36.776388888
+     ]
+    }
+   ],
+   "borders": [
+    "EH",
+    "LY",
+    "MA",
+    "ML",
+    "MR",
+    "NE",
+    "TN"
+   ],
+   "flag": "dz.svg",
+   "wikidata": "Q262",
+   "facts": {}
+  },
+  {
+   "id": "AS",
+   "iso3": "ASM",
+   "kind": "territory",
+   "name": "American Samoa",
+   "aliases": [
+    "Amerika Sāmoa",
+    "Amelika Sāmoa",
+    "Sāmoa Amelika"
+   ],
+   "region": "pacific-islands",
+   "capitals": [
+    {
+     "name": "Pago Pago",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -170.700555555,
+      -14.279444444
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "as.svg",
+   "wikidata": "Q16641",
+   "sovereign": "US",
+   "statusLabel": "territory of the United States",
+   "facts": {}
+  },
+  {
+   "id": "AD",
+   "iso3": "AND",
+   "kind": "country",
+   "name": "Andorra",
+   "aliases": [
+    "Principality of Andorra",
+    "Principat d'Andorra"
+   ],
+   "region": "southern-europe",
+   "capitals": [
+    {
+     "name": "Andorra la Vella",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      1.522222222,
+      42.507222222
+     ]
+    }
+   ],
+   "borders": [
+    "ES",
+    "FR"
+   ],
+   "flag": "ad.svg",
+   "wikidata": "Q228",
+   "facts": {}
+  },
+  {
+   "id": "AO",
+   "iso3": "AGO",
+   "kind": "country",
+   "name": "Angola",
+   "aliases": [
+    "Republic of Angola",
+    "República de Angola",
+    "ʁɛpublika de an'ɡɔla",
+    "People's Republic of Angola"
+   ],
+   "region": "southern-africa",
+   "capitals": [
+    {
+     "name": "Luanda",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      13.23,
+      -8.815
+     ]
+    }
+   ],
+   "borders": [
+    "CD",
+    "CG",
+    "NA",
+    "ZM"
+   ],
+   "flag": "ao.svg",
+   "wikidata": "Q916",
+   "facts": {}
+  },
+  {
+   "id": "AI",
+   "iso3": "AIA",
+   "kind": "territory",
+   "name": "Anguilla",
+   "aliases": [],
+   "region": "caribbean",
+   "capitals": [
+    {
+     "name": "The Valley",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -63.051666666,
+      18.220833333
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "ai.svg",
+   "wikidata": "Q25228",
+   "sovereign": "GB",
+   "statusLabel": "territory of the United Kingdom",
+   "facts": {}
+  },
+  {
+   "id": "AG",
+   "iso3": "ATG",
+   "kind": "country",
+   "name": "Antigua and Barbuda",
+   "aliases": [
+    "Antigua"
+   ],
+   "region": "caribbean",
+   "capitals": [
+    {
+     "name": "St. John's",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [
+      "Saint John's"
+     ],
+     "coord": [
+      -61.844722222,
+      17.121111111
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "ag.svg",
+   "wikidata": "Q781",
+   "facts": {}
+  },
+  {
+   "id": "AR",
+   "iso3": "ARG",
+   "kind": "country",
+   "name": "Argentina",
+   "aliases": [
+    "Argentine Republic",
+    "República Argentina"
+   ],
+   "region": "south-america",
+   "capitals": [
+    {
+     "name": "Buenos Aires",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -58.381944444,
+      -34.599722222
+     ]
+    }
+   ],
+   "borders": [
+    "BO",
+    "BR",
+    "CL",
+    "PY",
+    "UY"
+   ],
+   "flag": "ar.svg",
+   "wikidata": "Q414",
+   "facts": {}
+  },
+  {
+   "id": "AM",
+   "iso3": "ARM",
+   "kind": "country",
+   "name": "Armenia",
+   "aliases": [
+    "Republic of Armenia",
+    "Hayastan"
+   ],
+   "region": "caucasus-central-asia",
+   "capitals": [
+    {
+     "name": "Yerevan",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      44.514444444,
+      40.181388888
+     ]
+    }
+   ],
+   "borders": [
+    "AZ",
+    "GE",
+    "IR",
+    "TR"
+   ],
+   "flag": "am.svg",
+   "wikidata": "Q399",
+   "facts": {}
+  },
+  {
+   "id": "AW",
+   "iso3": "ABW",
+   "kind": "territory",
+   "name": "Aruba",
+   "aliases": [
+    "Country of Aruba"
+   ],
+   "region": "caribbean",
+   "capitals": [
+    {
+     "name": "Oranjestad",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -70.035833333,
+      12.518611111
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "aw.svg",
+   "wikidata": "Q21203",
+   "sovereign": "NL",
+   "statusLabel": "part of the Kingdom of the Netherlands",
+   "facts": {}
+  },
+  {
+   "id": "AU",
+   "iso3": "AUS",
+   "kind": "country",
+   "name": "Australia",
+   "aliases": [
+    "Commonwealth of Australia"
+   ],
+   "region": "australia-new-zealand",
+   "capitals": [
+    {
+     "name": "Canberra",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      149.126944444,
+      -35.293055555
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "au.svg",
+   "wikidata": "Q408",
+   "facts": {}
+  },
+  {
+   "id": "AT",
+   "iso3": "AUT",
+   "kind": "country",
+   "name": "Austria",
+   "aliases": [
+    "Republic of Austria",
+    "Osterreich",
+    "Oesterreich"
+   ],
+   "region": "western-europe",
+   "capitals": [
+    {
+     "name": "Vienna",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      16.3725,
+      48.208333333
+     ]
+    }
+   ],
+   "borders": [
+    "CH",
+    "CZ",
+    "DE",
+    "HU",
+    "IT",
+    "LI",
+    "SI",
+    "SK"
+   ],
+   "flag": "at.svg",
+   "wikidata": "Q40",
+   "facts": {}
+  },
+  {
+   "id": "AZ",
+   "iso3": "AZE",
+   "kind": "country",
+   "name": "Azerbaijan",
+   "aliases": [
+    "Republic of Azerbaijan",
+    "Azərbaycan Respublikası"
+   ],
+   "region": "caucasus-central-asia",
+   "capitals": [
+    {
+     "name": "Baku",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      49.835183333,
+      40.366655555
+     ]
+    }
+   ],
+   "borders": [
+    "AM",
+    "GE",
+    "IR",
+    "RU",
+    "TR"
+   ],
+   "flag": "az.svg",
+   "wikidata": "Q227",
+   "facts": {}
+  },
+  {
+   "id": "BS",
+   "iso3": "BHS",
+   "kind": "country",
+   "name": "Bahamas",
+   "aliases": [
+    "The Bahamas",
+    "Commonwealth of the Bahamas"
+   ],
+   "region": "caribbean",
+   "capitals": [
+    {
+     "name": "Nassau",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -77.338611111,
+      25.078055555
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "bs.svg",
+   "wikidata": "Q778",
+   "facts": {}
+  },
+  {
+   "id": "BH",
+   "iso3": "BHR",
+   "kind": "country",
+   "name": "Bahrain",
+   "aliases": [
+    "Kingdom of Bahrain",
+    "Mamlakat al-Baḥrayn"
+   ],
+   "region": "middle-east",
+   "capitals": [
+    {
+     "name": "Manama",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      50.583333333,
+      26.216666666
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "bh.svg",
+   "wikidata": "Q398",
+   "facts": {}
+  },
+  {
+   "id": "BD",
+   "iso3": "BGD",
+   "kind": "country",
+   "name": "Bangladesh",
+   "aliases": [
+    "People's Republic of Bangladesh",
+    "Gônôprôjatôntri Bangladesh"
+   ],
+   "region": "south-asia",
+   "capitals": [
+    {
+     "name": "Dhaka",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      90.394444444,
+      23.728888888
+     ]
+    }
+   ],
+   "borders": [
+    "IN",
+    "MM"
+   ],
+   "flag": "bd.svg",
+   "wikidata": "Q902",
+   "facts": {}
+  },
+  {
+   "id": "BB",
+   "iso3": "BRB",
+   "kind": "country",
+   "name": "Barbados",
+   "aliases": [],
+   "region": "caribbean",
+   "capitals": [
+    {
+     "name": "Bridgetown",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -59.616666666,
+      13.0975
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "bb.svg",
+   "wikidata": "Q244",
+   "facts": {}
+  },
+  {
+   "id": "BY",
+   "iso3": "BLR",
+   "kind": "country",
+   "name": "Belarus",
+   "aliases": [
+    "Republic of Belarus",
+    "Bielaruś"
+   ],
+   "region": "eastern-europe",
+   "capitals": [
+    {
+     "name": "Minsk",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      27.561837,
+      53.902246
+     ]
+    }
+   ],
+   "borders": [
+    "LT",
+    "LV",
+    "PL",
+    "RU",
+    "UA"
+   ],
+   "flag": "by.svg",
+   "wikidata": "Q184",
+   "facts": {}
+  },
+  {
+   "id": "BE",
+   "iso3": "BEL",
+   "kind": "country",
+   "name": "Belgium",
+   "aliases": [
+    "Kingdom of Belgium",
+    "België",
+    "Belgien",
+    "Belgique",
+    "Koninkrijk België",
+    "Royaume de Belgique",
+    "Königreich Belgien"
+   ],
+   "region": "western-europe",
+   "capitals": [
+    {
+     "name": "Brussels",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      4.351666666,
+      50.846666666
+     ]
+    }
+   ],
+   "borders": [
+    "DE",
+    "FR",
+    "LU",
+    "NL"
+   ],
+   "flag": "be.svg",
+   "wikidata": "Q31",
+   "facts": {}
+  },
+  {
+   "id": "BZ",
+   "iso3": "BLZ",
+   "kind": "country",
+   "name": "Belize",
+   "aliases": [],
+   "region": "central-america",
+   "capitals": [
+    {
+     "name": "Belmopan",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -88.7675,
+      17.25
+     ]
+    }
+   ],
+   "borders": [
+    "GT",
+    "MX"
+   ],
+   "flag": "bz.svg",
+   "wikidata": "Q242",
+   "facts": {}
+  },
+  {
+   "id": "BJ",
+   "iso3": "BEN",
+   "kind": "country",
+   "name": "Benin",
+   "aliases": [
+    "Republic of Benin",
+    "République du Bénin"
+   ],
+   "region": "west-africa",
+   "capitals": [
+    {
+     "name": "Porto-Novo",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      2.616666666,
+      6.483333333
+     ]
+    },
+    {
+     "name": "Cotonou",
+     "role": "seat of government",
+     "accepted": false,
+     "aliases": [],
+     "coord": [
+      2.416666666,
+      6.366666666
+     ]
+    }
+   ],
+   "borders": [
+    "BF",
+    "NE",
+    "NG",
+    "TG"
+   ],
+   "flag": "bj.svg",
+   "wikidata": "Q962",
+   "facts": {}
+  },
+  {
+   "id": "BM",
+   "iso3": "BMU",
+   "kind": "territory",
+   "name": "Bermuda",
+   "aliases": [
+    "The Islands of Bermuda",
+    "The Bermudas",
+    "Somers Isles"
+   ],
+   "region": "north-america",
+   "capitals": [
+    {
+     "name": "Hamilton",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -64.783055555,
+      32.295
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "bm.svg",
+   "wikidata": "Q23635",
+   "sovereign": "GB",
+   "statusLabel": "territory of the United Kingdom",
+   "facts": {}
+  },
+  {
+   "id": "BT",
+   "iso3": "BTN",
+   "kind": "country",
+   "name": "Bhutan",
+   "aliases": [
+    "Kingdom of Bhutan"
+   ],
+   "region": "south-asia",
+   "capitals": [
+    {
+     "name": "Thimphu",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      89.63367,
+      27.47135
+     ]
+    }
+   ],
+   "borders": [
+    "CN",
+    "IN"
+   ],
+   "flag": "bt.svg",
+   "wikidata": "Q917",
+   "facts": {}
+  },
+  {
+   "id": "BO",
+   "iso3": "BOL",
+   "kind": "country",
+   "name": "Bolivia",
+   "aliases": [
+    "Plurinational State of Bolivia",
+    "Buliwya",
+    "Wuliwya",
+    "Bolivia, Plurinational State of",
+    "Estado Plurinacional de Bolivia",
+    "Buliwya Mamallaqta",
+    "Wuliwya Suyu",
+    "Tetã Volívia"
+   ],
+   "region": "south-america",
+   "capitals": [
+    {
+     "name": "Sucre",
+     "role": "constitutional capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -65.26,
+      -19.0475
+     ]
+    },
+    {
+     "name": "La Paz",
+     "role": "seat of government",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -68.133333333,
+      -16.495833333
+     ]
+    }
+   ],
+   "borders": [
+    "AR",
+    "BR",
+    "CL",
+    "PE",
+    "PY"
+   ],
+   "flag": "bo.svg",
+   "wikidata": "Q750",
+   "facts": {}
+  },
+  {
+   "id": "BA",
+   "iso3": "BIH",
+   "kind": "country",
+   "name": "Bosnia and Herzegovina",
+   "aliases": [
+    "Bosnia",
+    "Bosnia-Herzegovina"
+   ],
+   "region": "balkans",
+   "capitals": [
+    {
+     "name": "Sarajevo",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      18.413055555,
+      43.856388888
+     ]
+    }
+   ],
+   "borders": [
+    "HR",
+    "ME",
+    "RS"
+   ],
+   "flag": "ba.svg",
+   "wikidata": "Q225",
+   "facts": {}
+  },
+  {
+   "id": "BW",
+   "iso3": "BWA",
+   "kind": "country",
+   "name": "Botswana",
+   "aliases": [
+    "Republic of Botswana",
+    "Lefatshe la Botswana"
+   ],
+   "region": "southern-africa",
+   "capitals": [
+    {
+     "name": "Gaborone",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      25.908611111,
+      -24.656944444
+     ]
+    }
+   ],
+   "borders": [
+    "NA",
+    "ZA",
+    "ZM",
+    "ZW"
+   ],
+   "flag": "bw.svg",
+   "wikidata": "Q963",
+   "facts": {}
+  },
+  {
+   "id": "BR",
+   "iso3": "BRA",
+   "kind": "country",
+   "name": "Brazil",
+   "aliases": [
+    "Federative Republic of Brazil",
+    "Brasil",
+    "República Federativa do Brasil"
+   ],
+   "region": "south-america",
+   "capitals": [
+    {
+     "name": "Brasília",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -47.882777777,
+      -15.793888888
+     ]
+    }
+   ],
+   "borders": [
+    "AR",
+    "BO",
+    "CO",
+    "GF",
+    "GY",
+    "PE",
+    "PY",
+    "SR",
+    "UY",
+    "VE"
+   ],
+   "flag": "br.svg",
+   "wikidata": "Q155",
+   "facts": {}
+  },
+  {
+   "id": "VG",
+   "iso3": "VGB",
+   "kind": "territory",
+   "name": "British Virgin Islands",
+   "aliases": [
+    "Virgin Islands, British"
+   ],
+   "region": "caribbean",
+   "capitals": [
+    {
+     "name": "Road Town",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -64.616666666,
+      18.433333333
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "vg.svg",
+   "wikidata": "Q25305",
+   "sovereign": "GB",
+   "statusLabel": "territory of the United Kingdom",
+   "facts": {}
+  },
+  {
+   "id": "BN",
+   "iso3": "BRN",
+   "kind": "country",
+   "name": "Brunei",
+   "aliases": [
+    "Nation of Brunei, Abode of Peace",
+    "Brunei Darussalam",
+    "Nation of Brunei",
+    "the Abode of Peace"
+   ],
+   "region": "southeast-asia",
+   "capitals": [
+    {
+     "name": "Bandar Seri Begawan",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      114.916666666,
+      4.916666666
+     ]
+    }
+   ],
+   "borders": [
+    "MY"
+   ],
+   "flag": "bn.svg",
+   "wikidata": "Q921",
+   "facts": {}
+  },
+  {
+   "id": "BG",
+   "iso3": "BGR",
+   "kind": "country",
+   "name": "Bulgaria",
+   "aliases": [
+    "Republic of Bulgaria"
+   ],
+   "region": "balkans",
+   "capitals": [
+    {
+     "name": "Sofia",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      23.321726,
+      42.697886
+     ]
+    }
+   ],
+   "borders": [
+    "GR",
+    "MK",
+    "RO",
+    "RS",
+    "TR"
+   ],
+   "flag": "bg.svg",
+   "wikidata": "Q219",
+   "facts": {}
+  },
+  {
+   "id": "BF",
+   "iso3": "BFA",
+   "kind": "country",
+   "name": "Burkina Faso",
+   "aliases": [],
+   "region": "west-africa",
+   "capitals": [
+    {
+     "name": "Ouagadougou",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -1.5275,
+      12.368611111
+     ]
+    }
+   ],
+   "borders": [
+    "BJ",
+    "CI",
+    "GH",
+    "ML",
+    "NE",
+    "TG"
+   ],
+   "flag": "bf.svg",
+   "wikidata": "Q965",
+   "facts": {}
+  },
+  {
+   "id": "BI",
+   "iso3": "BDI",
+   "kind": "country",
+   "name": "Burundi",
+   "aliases": [
+    "Republic of Burundi",
+    "Republika y'Uburundi",
+    "République du Burundi"
+   ],
+   "region": "east-africa",
+   "capitals": [
+    {
+     "name": "Gitega",
+     "role": "political capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      29.925,
+      -3.428333333
+     ]
+    },
+    {
+     "name": "Bujumbura",
+     "role": "economic capital (former capital)",
+     "accepted": false,
+     "aliases": [],
+     "coord": [
+      29.361111111,
+      -3.3825
+     ]
+    }
+   ],
+   "borders": [
+    "CD",
+    "RW",
+    "TZ"
+   ],
+   "flag": "bi.svg",
+   "wikidata": "Q967",
+   "facts": {}
+  },
+  {
+   "id": "KH",
+   "iso3": "KHM",
+   "kind": "country",
+   "name": "Cambodia",
+   "aliases": [
+    "Kingdom of Cambodia"
+   ],
+   "region": "southeast-asia",
+   "capitals": [
+    {
+     "name": "Phnom Penh",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      104.921027777,
+      11.569583333
+     ]
+    }
+   ],
+   "borders": [
+    "LA",
+    "TH",
+    "VN"
+   ],
+   "flag": "kh.svg",
+   "wikidata": "Q424",
+   "facts": {}
+  },
+  {
+   "id": "CM",
+   "iso3": "CMR",
+   "kind": "country",
+   "name": "Cameroon",
+   "aliases": [
+    "Republic of Cameroon",
+    "République du Cameroun"
+   ],
+   "region": "central-africa",
+   "capitals": [
+    {
+     "name": "Yaoundé",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      11.518055555,
+      3.857777777
+     ]
+    }
+   ],
+   "borders": [
+    "CF",
+    "CG",
+    "GA",
+    "GQ",
+    "NG",
+    "TD"
+   ],
+   "flag": "cm.svg",
+   "wikidata": "Q1009",
+   "facts": {}
+  },
+  {
+   "id": "CA",
+   "iso3": "CAN",
+   "kind": "country",
+   "name": "Canada",
+   "aliases": [],
+   "region": "north-america",
+   "capitals": [
+    {
+     "name": "Ottawa",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -75.695,
+      45.424722222
+     ]
+    }
+   ],
+   "borders": [
+    "GL",
+    "US"
+   ],
+   "flag": "ca.svg",
+   "wikidata": "Q16",
+   "facts": {}
+  },
+  {
+   "id": "CV",
+   "iso3": "CPV",
+   "kind": "country",
+   "name": "Cape Verde",
+   "aliases": [
+    "Cabo Verde",
+    "Republic of Cabo Verde",
+    "República de Cabo Verde"
+   ],
+   "region": "west-africa",
+   "capitals": [
+    {
+     "name": "Praia",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -23.509155555,
+      14.917719444
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "cv.svg",
+   "wikidata": "Q1011",
+   "facts": {}
+  },
+  {
+   "id": "BQ",
+   "iso3": "BES",
+   "kind": "territory",
+   "name": "Caribbean Netherlands",
+   "aliases": [
+    "Bonaire",
+    "Bonaire, Sint Eustatius and Saba",
+    "BES islands"
+   ],
+   "region": "caribbean",
+   "capitals": [],
+   "borders": [],
+   "flag": "bq.svg",
+   "wikidata": "Q27561",
+   "sovereign": "NL",
+   "statusLabel": "special municipalities of the Netherlands",
+   "facts": {}
+  },
+  {
+   "id": "KY",
+   "iso3": "CYM",
+   "kind": "territory",
+   "name": "Cayman Islands",
+   "aliases": [],
+   "region": "caribbean",
+   "capitals": [
+    {
+     "name": "George Town",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -81.381666666,
+      19.296388888
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "ky.svg",
+   "wikidata": "Q5785",
+   "sovereign": "GB",
+   "statusLabel": "territory of the United Kingdom",
+   "facts": {}
+  },
+  {
+   "id": "CF",
+   "iso3": "CAF",
+   "kind": "country",
+   "name": "Central African Republic",
+   "aliases": [
+    "République centrafricaine"
+   ],
+   "region": "central-africa",
+   "capitals": [
+    {
+     "name": "Bangui",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      18.562833333,
+      4.37325
+     ]
+    }
+   ],
+   "borders": [
+    "CD",
+    "CG",
+    "CM",
+    "SD",
+    "SS",
+    "TD"
+   ],
+   "flag": "cf.svg",
+   "wikidata": "Q929",
+   "facts": {}
+  },
+  {
+   "id": "TD",
+   "iso3": "TCD",
+   "kind": "country",
+   "name": "Chad",
+   "aliases": [
+    "Republic of Chad",
+    "Tchad",
+    "République du Tchad"
+   ],
+   "region": "central-africa",
+   "capitals": [
+    {
+     "name": "N'Djamena",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      15.05,
+      12.11
+     ]
+    }
+   ],
+   "borders": [
+    "CF",
+    "CM",
+    "LY",
+    "NE",
+    "NG",
+    "SD"
+   ],
+   "flag": "td.svg",
+   "wikidata": "Q657",
+   "facts": {}
+  },
+  {
+   "id": "CL",
+   "iso3": "CHL",
+   "kind": "country",
+   "name": "Chile",
+   "aliases": [
+    "Republic of Chile",
+    "República de Chile"
+   ],
+   "region": "south-america",
+   "capitals": [
+    {
+     "name": "Santiago",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -70.65,
+      -33.4375
+     ]
+    },
+    {
+     "name": "Valparaíso",
+     "role": "seat of the national legislature",
+     "accepted": false,
+     "aliases": [],
+     "coord": [
+      -71.6197,
+      -33.0458
+     ]
+    }
+   ],
+   "borders": [
+    "AR",
+    "BO",
+    "PE"
+   ],
+   "flag": "cl.svg",
+   "wikidata": "Q298",
+   "facts": {}
+  },
+  {
+   "id": "CN",
+   "iso3": "CHN",
+   "kind": "country",
+   "name": "China",
+   "aliases": [
+    "People's Republic of China",
+    "Zhōngguó",
+    "Zhonghua",
+    "Zhōnghuá Rénmín Gònghéguó"
+   ],
+   "region": "east-asia",
+   "capitals": [
+    {
+     "name": "Beijing",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      116.407526,
+      39.90403
+     ]
+    }
+   ],
+   "borders": [
+    "AF",
+    "BT",
+    "HK",
+    "IN",
+    "KG",
+    "KP",
+    "KZ",
+    "LA",
+    "MM",
+    "MN",
+    "MO",
+    "NP",
+    "PK",
+    "RU",
+    "TJ",
+    "VN"
+   ],
+   "flag": "cn.svg",
+   "wikidata": "Q148",
+   "facts": {}
+  },
+  {
+   "id": "CX",
+   "iso3": "CXR",
+   "kind": "territory",
+   "name": "Christmas Island",
+   "aliases": [
+    "Territory of Christmas Island"
+   ],
+   "region": "southeast-asia",
+   "capitals": [
+    {
+     "name": "Flying Fish Cove",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [
+      "The Settlement"
+     ],
+     "coord": [
+      105.678055555,
+      -10.421666666
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "cx.svg",
+   "wikidata": "Q31063",
+   "sovereign": "AU",
+   "statusLabel": "territory of Australia",
+   "facts": {}
+  },
+  {
+   "id": "CC",
+   "iso3": "CCK",
+   "kind": "territory",
+   "name": "Cocos (Keeling) Islands",
+   "aliases": [
+    "Cocos Islands",
+    "Keeling Islands",
+    "Territory of the Cocos (Keeling) Islands",
+    "Territory of Cocos (Keeling) Islands"
+   ],
+   "region": "southeast-asia",
+   "capitals": [
+    {
+     "name": "West Island",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      96.828333333,
+      -12.186944444
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "cc.svg",
+   "wikidata": "Q36004",
+   "sovereign": "AU",
+   "statusLabel": "territory of Australia",
+   "facts": {}
+  },
+  {
+   "id": "CO",
+   "iso3": "COL",
+   "kind": "country",
+   "name": "Colombia",
+   "aliases": [
+    "Republic of Colombia",
+    "República de Colombia"
+   ],
+   "region": "south-america",
+   "capitals": [
+    {
+     "name": "Bogotá",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -74.08175,
+      4.60971
+     ]
+    }
+   ],
+   "borders": [
+    "BR",
+    "EC",
+    "PA",
+    "PE",
+    "VE"
+   ],
+   "flag": "co.svg",
+   "wikidata": "Q739",
+   "facts": {}
+  },
+  {
+   "id": "KM",
+   "iso3": "COM",
+   "kind": "country",
+   "name": "Comoros",
+   "aliases": [
+    "Union of the Comoros",
+    "Union des Comores",
+    "Udzima wa Komori",
+    "al-Ittiḥād al-Qumurī"
+   ],
+   "region": "east-africa",
+   "capitals": [
+    {
+     "name": "Moroni",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      43.253611111,
+      -11.703611111
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "km.svg",
+   "wikidata": "Q970",
+   "facts": {}
+  },
+  {
+   "id": "CK",
+   "iso3": "COK",
+   "kind": "territory",
+   "name": "Cook Islands",
+   "aliases": [
+    "Kūki 'Āirani"
+   ],
+   "region": "pacific-islands",
+   "capitals": [
+    {
+     "name": "Avarua",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -159.771,
+      -21.207
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "ck.svg",
+   "wikidata": "Q26988",
+   "sovereign": "NZ",
+   "statusLabel": "in free association with New Zealand",
+   "facts": {}
+  },
+  {
+   "id": "CR",
+   "iso3": "CRI",
+   "kind": "country",
+   "name": "Costa Rica",
+   "aliases": [
+    "Republic of Costa Rica",
+    "República de Costa Rica"
+   ],
+   "region": "central-america",
+   "capitals": [
+    {
+     "name": "San José",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -84.079613888,
+      9.932738888
+     ]
+    }
+   ],
+   "borders": [
+    "NI",
+    "PA"
+   ],
+   "flag": "cr.svg",
+   "wikidata": "Q800",
+   "facts": {}
+  },
+  {
+   "id": "HR",
+   "iso3": "HRV",
+   "kind": "country",
+   "name": "Croatia",
+   "aliases": [
+    "Republic of Croatia",
+    "Hrvatska",
+    "Republika Hrvatska"
+   ],
+   "region": "balkans",
+   "capitals": [
+    {
+     "name": "Zagreb",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      15.977222222,
+      45.813055555
+     ]
+    }
+   ],
+   "borders": [
+    "BA",
+    "HU",
+    "ME",
+    "RS",
+    "SI"
+   ],
+   "flag": "hr.svg",
+   "wikidata": "Q224",
+   "facts": {}
+  },
+  {
+   "id": "CU",
+   "iso3": "CUB",
+   "kind": "country",
+   "name": "Cuba",
+   "aliases": [
+    "Republic of Cuba",
+    "República de Cuba"
+   ],
+   "region": "caribbean",
+   "capitals": [
+    {
+     "name": "Havana",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -82.358888888,
+      23.136666666
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "cu.svg",
+   "wikidata": "Q241",
+   "facts": {}
+  },
+  {
+   "id": "CW",
+   "iso3": "CUW",
+   "kind": "territory",
+   "name": "Curaçao",
+   "aliases": [
+    "Country of Curaçao",
+    "Kòrsou",
+    "Land Curaçao",
+    "Pais Kòrsou"
+   ],
+   "region": "caribbean",
+   "capitals": [
+    {
+     "name": "Willemstad",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -68.935,
+      12.108
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "cw.svg",
+   "wikidata": "Q25279",
+   "sovereign": "NL",
+   "statusLabel": "part of the Kingdom of the Netherlands",
+   "facts": {}
+  },
+  {
+   "id": "CY",
+   "iso3": "CYP",
+   "kind": "country",
+   "name": "Cyprus",
+   "aliases": [
+    "Republic of Cyprus",
+    "Kýpros",
+    "Kıbrıs",
+    "Kıbrıs Cumhuriyeti"
+   ],
+   "region": "southern-europe",
+   "capitals": [
+    {
+     "name": "Nicosia",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      33.365,
+      35.1725
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "cy.svg",
+   "wikidata": "Q229",
+   "facts": {}
+  },
+  {
+   "id": "CZ",
+   "iso3": "CZE",
+   "kind": "country",
+   "name": "Czechia",
+   "aliases": [
+    "Czech Republic",
+    "Česká republika",
+    "Česko"
+   ],
+   "region": "eastern-europe",
+   "capitals": [
+    {
+     "name": "Prague",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      14.421388888,
+      50.0875
+     ]
+    }
+   ],
+   "borders": [
+    "AT",
+    "DE",
+    "PL",
+    "SK"
+   ],
+   "flag": "cz.svg",
+   "wikidata": "Q213",
+   "facts": {}
+  },
+  {
+   "id": "DK",
+   "iso3": "DNK",
+   "kind": "country",
+   "name": "Denmark",
+   "aliases": [
+    "Kingdom of Denmark",
+    "Danmark",
+    "Kongeriget Danmark"
+   ],
+   "region": "northern-europe",
+   "capitals": [
+    {
+     "name": "Copenhagen",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      12.568888888,
+      55.676111111
+     ]
+    }
+   ],
+   "borders": [
+    "DE"
+   ],
+   "flag": "dk.svg",
+   "wikidata": "Q35",
+   "facts": {}
+  },
+  {
+   "id": "DJ",
+   "iso3": "DJI",
+   "kind": "country",
+   "name": "Djibouti",
+   "aliases": [
+    "Republic of Djibouti",
+    "Jabuuti",
+    "Gabuuti",
+    "République de Djibouti",
+    "Gabuutih Ummuuno",
+    "Jamhuuriyadda Jabuuti"
+   ],
+   "region": "east-africa",
+   "capitals": [
+    {
+     "name": "Djibouti",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      43.148055555,
+      11.595
+     ]
+    }
+   ],
+   "borders": [
+    "ER",
+    "ET",
+    "SO"
+   ],
+   "flag": "dj.svg",
+   "wikidata": "Q977",
+   "facts": {}
+  },
+  {
+   "id": "DM",
+   "iso3": "DMA",
+   "kind": "country",
+   "name": "Dominica",
+   "aliases": [
+    "Commonwealth of Dominica",
+    "Dominique",
+    "Wai‘tu kubuli"
+   ],
+   "region": "caribbean",
+   "capitals": [
+    {
+     "name": "Roseau",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -61.383333333,
+      15.3
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "dm.svg",
+   "wikidata": "Q784",
+   "facts": {}
+  },
+  {
+   "id": "DO",
+   "iso3": "DOM",
+   "kind": "country",
+   "name": "Dominican Republic",
+   "aliases": [
+    "The Dominican"
+   ],
+   "region": "caribbean",
+   "capitals": [
+    {
+     "name": "Santo Domingo",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -69.936111111,
+      18.4625
+     ]
+    }
+   ],
+   "borders": [
+    "HT"
+   ],
+   "flag": "do.svg",
+   "wikidata": "Q786",
+   "facts": {}
+  },
+  {
+   "id": "CD",
+   "iso3": "COD",
+   "kind": "country",
+   "name": "DR Congo",
+   "aliases": [
+    "Democratic Republic of the Congo",
+    "DRC",
+    "Congo-Kinshasa",
+    "Congo, the Democratic Republic of the",
+    "Democratic Republic of Congo"
+   ],
+   "region": "central-africa",
+   "capitals": [
+    {
+     "name": "Kinshasa",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      15.311944444,
+      -4.321944444
+     ]
+    }
+   ],
+   "borders": [
+    "AO",
+    "BI",
+    "CF",
+    "CG",
+    "RW",
+    "SS",
+    "TZ",
+    "UG",
+    "ZM"
+   ],
+   "flag": "cd.svg",
+   "wikidata": "Q974",
+   "facts": {}
+  },
+  {
+   "id": "EC",
+   "iso3": "ECU",
+   "kind": "country",
+   "name": "Ecuador",
+   "aliases": [
+    "Republic of Ecuador",
+    "República del Ecuador"
+   ],
+   "region": "south-america",
+   "capitals": [
+    {
+     "name": "Quito",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -78.5125,
+      -0.22
+     ]
+    }
+   ],
+   "borders": [
+    "CO",
+    "PE"
+   ],
+   "flag": "ec.svg",
+   "wikidata": "Q736",
+   "facts": {}
+  },
+  {
+   "id": "EG",
+   "iso3": "EGY",
+   "kind": "country",
+   "name": "Egypt",
+   "aliases": [
+    "Arab Republic of Egypt"
+   ],
+   "region": "north-africa",
+   "capitals": [
+    {
+     "name": "Cairo",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      31.235833333,
+      30.044444444
+     ]
+    }
+   ],
+   "borders": [
+    "IL",
+    "LY",
+    "PS",
+    "SD"
+   ],
+   "flag": "eg.svg",
+   "wikidata": "Q79",
+   "facts": {}
+  },
+  {
+   "id": "SV",
+   "iso3": "SLV",
+   "kind": "country",
+   "name": "El Salvador",
+   "aliases": [
+    "Republic of El Salvador",
+    "República de El Salvador"
+   ],
+   "region": "central-america",
+   "capitals": [
+    {
+     "name": "San Salvador",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -89.191155555,
+      13.697597222
+     ]
+    }
+   ],
+   "borders": [
+    "GT",
+    "HN"
+   ],
+   "flag": "sv.svg",
+   "wikidata": "Q792",
+   "facts": {}
+  },
+  {
+   "id": "GQ",
+   "iso3": "GNQ",
+   "kind": "country",
+   "name": "Equatorial Guinea",
+   "aliases": [
+    "Republic of Equatorial Guinea",
+    "República de Guinea Ecuatorial",
+    "République de Guinée équatoriale",
+    "República da Guiné Equatorial"
+   ],
+   "region": "central-africa",
+   "capitals": [
+    {
+     "name": "Ciudad de la Paz",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      10.822222222,
+      1.591666666
+     ]
+    },
+    {
+     "name": "Malabo",
+     "role": "former capital (still used in many atlases and quizzes)",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      8.7737,
+      3.752063888
+     ]
+    }
+   ],
+   "borders": [
+    "CM",
+    "GA"
+   ],
+   "flag": "gq.svg",
+   "wikidata": "Q983",
+   "facts": {}
+  },
+  {
+   "id": "ER",
+   "iso3": "ERI",
+   "kind": "country",
+   "name": "Eritrea",
+   "aliases": [
+    "State of Eritrea",
+    "Dawlat Iritriyá",
+    "ʾErtrā",
+    "Iritriyā"
+   ],
+   "region": "east-africa",
+   "capitals": [
+    {
+     "name": "Asmara",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      38.916666666,
+      15.333333333
+     ]
+    }
+   ],
+   "borders": [
+    "DJ",
+    "ET",
+    "SD"
+   ],
+   "flag": "er.svg",
+   "wikidata": "Q986",
+   "facts": {}
+  },
+  {
+   "id": "EE",
+   "iso3": "EST",
+   "kind": "country",
+   "name": "Estonia",
+   "aliases": [
+    "Republic of Estonia",
+    "Eesti",
+    "Eesti Vabariik"
+   ],
+   "region": "northern-europe",
+   "capitals": [
+    {
+     "name": "Tallinn",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      24.745,
+      59.437222222
+     ]
+    }
+   ],
+   "borders": [
+    "LV",
+    "RU"
+   ],
+   "flag": "ee.svg",
+   "wikidata": "Q191",
+   "facts": {}
+  },
+  {
+   "id": "SZ",
+   "iso3": "SWZ",
+   "kind": "country",
+   "name": "Eswatini",
+   "aliases": [
+    "Swaziland",
+    "Kingdom of Eswatini",
+    "weSwatini",
+    "Swatini",
+    "Ngwane",
+    "Umbuso weSwatini"
+   ],
+   "region": "southern-africa",
+   "capitals": [
+    {
+     "name": "Mbabane",
+     "role": "administrative capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      31.133333333,
+      -26.316666666
+     ]
+    },
+    {
+     "name": "Lobamba",
+     "role": "royal and legislative capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      31.206411,
+      -26.44648
+     ]
+    }
+   ],
+   "borders": [
+    "MZ",
+    "ZA"
+   ],
+   "flag": "sz.svg",
+   "wikidata": "Q1050",
+   "facts": {}
+  },
+  {
+   "id": "ET",
+   "iso3": "ETH",
+   "kind": "country",
+   "name": "Ethiopia",
+   "aliases": [
+    "Federal Democratic Republic of Ethiopia",
+    "ʾĪtyōṗṗyā"
+   ],
+   "region": "east-africa",
+   "capitals": [
+    {
+     "name": "Addis Ababa",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      38.7525,
+      9.035833333
+     ]
+    }
+   ],
+   "borders": [
+    "DJ",
+    "ER",
+    "KE",
+    "SD",
+    "SO",
+    "SS"
+   ],
+   "flag": "et.svg",
+   "wikidata": "Q115",
+   "facts": {}
+  },
+  {
+   "id": "FK",
+   "iso3": "FLK",
+   "kind": "territory",
+   "name": "Falkland Islands",
+   "aliases": [
+    "Falklands",
+    "Malvinas",
+    "Islas Malvinas",
+    "Falkland Islands (Malvinas)",
+    "Falkland Islands (Islas Malvinas)"
+   ],
+   "region": "south-america",
+   "capitals": [
+    {
+     "name": "Stanley",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -57.849556,
+      -51.693861
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "fk.svg",
+   "wikidata": "Q9648",
+   "sovereign": "GB",
+   "statusLabel": "territory of the United Kingdom",
+   "facts": {}
+  },
+  {
+   "id": "FO",
+   "iso3": "FRO",
+   "kind": "territory",
+   "name": "Faroe Islands",
+   "aliases": [
+    "Føroyar",
+    "Færøerne",
+    "Faeroe Islands"
+   ],
+   "region": "northern-europe",
+   "capitals": [
+    {
+     "name": "Tórshavn",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -6.77135,
+      62.00981
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "fo.svg",
+   "wikidata": "Q4628",
+   "sovereign": "DK",
+   "statusLabel": "autonomous territory of Denmark",
+   "facts": {}
+  },
+  {
+   "id": "FJ",
+   "iso3": "FJI",
+   "kind": "country",
+   "name": "Fiji",
+   "aliases": [
+    "Republic of Fiji",
+    "Viti",
+    "Matanitu ko Viti",
+    "Fijī Gaṇarājya"
+   ],
+   "region": "pacific-islands",
+   "capitals": [
+    {
+     "name": "Suva",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      178.44,
+      -18.126666666
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "fj.svg",
+   "wikidata": "Q712",
+   "facts": {}
+  },
+  {
+   "id": "FI",
+   "iso3": "FIN",
+   "kind": "country",
+   "name": "Finland",
+   "aliases": [
+    "Republic of Finland",
+    "Suomi",
+    "Suomen tasavalta",
+    "Republiken Finland"
+   ],
+   "region": "northern-europe",
+   "capitals": [
+    {
+     "name": "Helsinki",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      24.9375,
+      60.170833333
+     ]
+    }
+   ],
+   "borders": [
+    "NO",
+    "RU",
+    "SE"
+   ],
+   "flag": "fi.svg",
+   "wikidata": "Q33",
+   "facts": {}
+  },
+  {
+   "id": "FR",
+   "iso3": "FRA",
+   "kind": "country",
+   "name": "France",
+   "aliases": [
+    "French Republic",
+    "République française"
+   ],
+   "region": "western-europe",
+   "capitals": [
+    {
+     "name": "Paris",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      2.352222222,
+      48.856666666
+     ]
+    }
+   ],
+   "borders": [
+    "AD",
+    "BE",
+    "CH",
+    "DE",
+    "ES",
+    "IT",
+    "LU",
+    "MC"
+   ],
+   "flag": "fr.svg",
+   "wikidata": "Q142",
+   "facts": {}
+  },
+  {
+   "id": "GF",
+   "iso3": "GUF",
+   "kind": "territory",
+   "name": "French Guiana",
+   "aliases": [
+    "Guiana",
+    "Guyane"
+   ],
+   "region": "south-america",
+   "capitals": [
+    {
+     "name": "Cayenne",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -52.335,
+      4.938611111
+     ]
+    }
+   ],
+   "borders": [
+    "BR",
+    "SR"
+   ],
+   "flag": "gf.svg",
+   "wikidata": "Q3769",
+   "sovereign": "FR",
+   "statusLabel": "overseas region of France",
+   "facts": {}
+  },
+  {
+   "id": "PF",
+   "iso3": "PYF",
+   "kind": "territory",
+   "name": "French Polynesia",
+   "aliases": [
+    "Polynésie française",
+    "Pōrīnetia Farāni",
+    "Overseas Lands of French Polynesia"
+   ],
+   "region": "pacific-islands",
+   "capitals": [
+    {
+     "name": "Papeete",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -149.568888888,
+      -17.539722222
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "pf.svg",
+   "wikidata": "Q30971",
+   "sovereign": "FR",
+   "statusLabel": "territory of France",
+   "facts": {}
+  },
+  {
+   "id": "GA",
+   "iso3": "GAB",
+   "kind": "country",
+   "name": "Gabon",
+   "aliases": [
+    "Gabonese Republic",
+    "République Gabonaise"
+   ],
+   "region": "central-africa",
+   "capitals": [
+    {
+     "name": "Libreville",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      9.440277777,
+      0.407777777
+     ]
+    }
+   ],
+   "borders": [
+    "CG",
+    "CM",
+    "GQ"
+   ],
+   "flag": "ga.svg",
+   "wikidata": "Q1000",
+   "facts": {}
+  },
+  {
+   "id": "GM",
+   "iso3": "GMB",
+   "kind": "country",
+   "name": "Gambia",
+   "aliases": [
+    "The Gambia",
+    "Republic of the Gambia"
+   ],
+   "region": "west-africa",
+   "capitals": [
+    {
+     "name": "Banjul",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -16.5775,
+      13.453055555
+     ]
+    }
+   ],
+   "borders": [
+    "SN"
+   ],
+   "flag": "gm.svg",
+   "wikidata": "Q1005",
+   "facts": {}
+  },
+  {
+   "id": "GE",
+   "iso3": "GEO",
+   "kind": "country",
+   "name": "Georgia",
+   "aliases": [
+    "Sakartvelo"
+   ],
+   "region": "caucasus-central-asia",
+   "capitals": [
+    {
+     "name": "Tbilisi",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      44.7925,
+      41.7225
+     ]
+    }
+   ],
+   "borders": [
+    "AM",
+    "AZ",
+    "RU",
+    "TR"
+   ],
+   "flag": "ge.svg",
+   "wikidata": "Q230",
+   "facts": {}
+  },
+  {
+   "id": "DE",
+   "iso3": "DEU",
+   "kind": "country",
+   "name": "Germany",
+   "aliases": [
+    "Federal Republic of Germany",
+    "Bundesrepublik Deutschland"
+   ],
+   "region": "western-europe",
+   "capitals": [
+    {
+     "name": "Berlin",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      13.383333333,
+      52.516666666
+     ]
+    }
+   ],
+   "borders": [
+    "AT",
+    "BE",
+    "CH",
+    "CZ",
+    "DK",
+    "FR",
+    "LU",
+    "NL",
+    "PL"
+   ],
+   "flag": "de.svg",
+   "wikidata": "Q183",
+   "facts": {}
+  },
+  {
+   "id": "GH",
+   "iso3": "GHA",
+   "kind": "country",
+   "name": "Ghana",
+   "aliases": [
+    "Republic of Ghana"
+   ],
+   "region": "west-africa",
+   "capitals": [
+    {
+     "name": "Accra",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -0.1969,
+      5.55602
+     ]
+    }
+   ],
+   "borders": [
+    "BF",
+    "CI",
+    "TG"
+   ],
+   "flag": "gh.svg",
+   "wikidata": "Q117",
+   "facts": {}
+  },
+  {
+   "id": "GI",
+   "iso3": "GIB",
+   "kind": "territory",
+   "name": "Gibraltar",
+   "aliases": [],
+   "region": "southern-europe",
+   "capitals": [
+    {
+     "name": "Gibraltar",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -5.35,
+      36.14
+     ]
+    }
+   ],
+   "borders": [
+    "ES"
+   ],
+   "flag": "gi.svg",
+   "wikidata": "Q1410",
+   "sovereign": "GB",
+   "statusLabel": "territory of the United Kingdom",
+   "facts": {}
+  },
+  {
+   "id": "GR",
+   "iso3": "GRC",
+   "kind": "country",
+   "name": "Greece",
+   "aliases": [
+    "Hellenic Republic",
+    "Elláda"
+   ],
+   "region": "southern-europe",
+   "capitals": [
+    {
+     "name": "Athens",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      23.728055555,
+      37.984166666
+     ]
+    }
+   ],
+   "borders": [
+    "AL",
+    "BG",
+    "MK",
+    "TR"
+   ],
+   "flag": "gr.svg",
+   "wikidata": "Q41",
+   "facts": {}
+  },
+  {
+   "id": "GL",
+   "iso3": "GRL",
+   "kind": "territory",
+   "name": "Greenland",
+   "aliases": [
+    "Grønland"
+   ],
+   "region": "north-america",
+   "capitals": [
+    {
+     "name": "Nuuk",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -51.733333333,
+      64.175
+     ]
+    }
+   ],
+   "borders": [
+    "CA"
+   ],
+   "flag": "gl.svg",
+   "wikidata": "Q223",
+   "sovereign": "DK",
+   "statusLabel": "autonomous territory of Denmark",
+   "facts": {}
+  },
+  {
+   "id": "GD",
+   "iso3": "GRD",
+   "kind": "country",
+   "name": "Grenada",
+   "aliases": [],
+   "region": "caribbean",
+   "capitals": [
+    {
+     "name": "St. George's",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [
+      "Saint George's"
+     ],
+     "coord": [
+      -61.753055555,
+      12.0525
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "gd.svg",
+   "wikidata": "Q769",
+   "facts": {}
+  },
+  {
+   "id": "GP",
+   "iso3": "GLP",
+   "kind": "territory",
+   "name": "Guadeloupe",
+   "aliases": [
+    "Gwadloup"
+   ],
+   "region": "caribbean",
+   "capitals": [
+    {
+     "name": "Basse-Terre",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -61.732777777,
+      15.996944444
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "gp.svg",
+   "wikidata": "Q17012",
+   "sovereign": "FR",
+   "statusLabel": "overseas region of France",
+   "facts": {}
+  },
+  {
+   "id": "GU",
+   "iso3": "GUM",
+   "kind": "territory",
+   "name": "Guam",
+   "aliases": [
+    "Guåhån"
+   ],
+   "region": "pacific-islands",
+   "capitals": [
+    {
+     "name": "Hagåtña",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      144.75,
+      13.483333333
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "gu.svg",
+   "wikidata": "Q16635",
+   "sovereign": "US",
+   "statusLabel": "territory of the United States",
+   "facts": {}
+  },
+  {
+   "id": "GT",
+   "iso3": "GTM",
+   "kind": "country",
+   "name": "Guatemala",
+   "aliases": [
+    "Republic of Guatemala"
+   ],
+   "region": "central-america",
+   "capitals": [
+    {
+     "name": "Guatemala City",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -90.513333333,
+      14.641666666
+     ]
+    }
+   ],
+   "borders": [
+    "BZ",
+    "HN",
+    "MX",
+    "SV"
+   ],
+   "flag": "gt.svg",
+   "wikidata": "Q774",
+   "facts": {}
+  },
+  {
+   "id": "GG",
+   "iso3": "GGY",
+   "kind": "territory",
+   "name": "Guernsey",
+   "aliases": [
+    "Bailiwick of Guernsey",
+    "Bailliage de Guernesey"
+   ],
+   "region": "western-europe",
+   "capitals": [
+    {
+     "name": "Saint Peter Port",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [
+      "St. Peter Port"
+     ],
+     "coord": [
+      -2.55194,
+      49.46
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "gg.svg",
+   "wikidata": "Q25230",
+   "sovereign": "GB",
+   "statusLabel": "British Crown dependency",
+   "facts": {}
+  },
+  {
+   "id": "GN",
+   "iso3": "GIN",
+   "kind": "country",
+   "name": "Guinea",
+   "aliases": [
+    "Republic of Guinea",
+    "République de Guinée"
+   ],
+   "region": "west-africa",
+   "capitals": [
+    {
+     "name": "Conakry",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -13.712222222,
+      9.509166666
+     ]
+    }
+   ],
+   "borders": [
+    "CI",
+    "GW",
+    "LR",
+    "ML",
+    "SL",
+    "SN"
+   ],
+   "flag": "gn.svg",
+   "wikidata": "Q1006",
+   "facts": {}
+  },
+  {
+   "id": "GW",
+   "iso3": "GNB",
+   "kind": "country",
+   "name": "Guinea-Bissau",
+   "aliases": [
+    "Republic of Guinea-Bissau",
+    "República da Guiné-Bissau"
+   ],
+   "region": "west-africa",
+   "capitals": [
+    {
+     "name": "Bissau",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -15.583333333,
+      11.86
+     ]
+    }
+   ],
+   "borders": [
+    "GN",
+    "SN"
+   ],
+   "flag": "gw.svg",
+   "wikidata": "Q1007",
+   "facts": {}
+  },
+  {
+   "id": "GY",
+   "iso3": "GUY",
+   "kind": "country",
+   "name": "Guyana",
+   "aliases": [
+    "Co-operative Republic of Guyana",
+    "Cooperative Republic of Guyana"
+   ],
+   "region": "south-america",
+   "capitals": [
+    {
+     "name": "Georgetown",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -58.150833333,
+      6.805833333
+     ]
+    }
+   ],
+   "borders": [
+    "BR",
+    "SR",
+    "VE"
+   ],
+   "flag": "gy.svg",
+   "wikidata": "Q734",
+   "facts": {}
+  },
+  {
+   "id": "HT",
+   "iso3": "HTI",
+   "kind": "country",
+   "name": "Haiti",
+   "aliases": [
+    "Republic of Haiti",
+    "République d'Haïti",
+    "Repiblik Ayiti"
+   ],
+   "region": "caribbean",
+   "capitals": [
+    {
+     "name": "Port-au-Prince",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -72.340277777,
+      18.546944444
+     ]
+    }
+   ],
+   "borders": [
+    "DO"
+   ],
+   "flag": "ht.svg",
+   "wikidata": "Q790",
+   "facts": {}
+  },
+  {
+   "id": "HN",
+   "iso3": "HND",
+   "kind": "country",
+   "name": "Honduras",
+   "aliases": [
+    "Republic of Honduras",
+    "República de Honduras"
+   ],
+   "region": "central-america",
+   "capitals": [
+    {
+     "name": "Tegucigalpa",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -87.204705555,
+      14.105783333
+     ]
+    }
+   ],
+   "borders": [
+    "GT",
+    "NI",
+    "SV"
+   ],
+   "flag": "hn.svg",
+   "wikidata": "Q783",
+   "facts": {}
+  },
+  {
+   "id": "HK",
+   "iso3": "HKG",
+   "kind": "territory",
+   "name": "Hong Kong",
+   "aliases": [
+    "Hong Kong Special Administrative Region of the People's Republic of China",
+    "Hong Kong Special Administrative Region"
+   ],
+   "region": "east-asia",
+   "capitals": [],
+   "borders": [
+    "CN"
+   ],
+   "flag": "hk.svg",
+   "wikidata": "Q8646",
+   "sovereign": "CN",
+   "statusLabel": "special administrative region of China",
+   "facts": {}
+  },
+  {
+   "id": "HU",
+   "iso3": "HUN",
+   "kind": "country",
+   "name": "Hungary",
+   "aliases": [],
+   "region": "eastern-europe",
+   "capitals": [
+    {
+     "name": "Budapest",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      19.040833333,
+      47.498333333
+     ]
+    }
+   ],
+   "borders": [
+    "AT",
+    "HR",
+    "RO",
+    "RS",
+    "SI",
+    "SK",
+    "UA"
+   ],
+   "flag": "hu.svg",
+   "wikidata": "Q28",
+   "facts": {}
+  },
+  {
+   "id": "IS",
+   "iso3": "ISL",
+   "kind": "country",
+   "name": "Iceland",
+   "aliases": [
+    "Island",
+    "Republic of Iceland",
+    "Lýðveldið Ísland"
+   ],
+   "region": "northern-europe",
+   "capitals": [
+    {
+     "name": "Reykjavík",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -21.935,
+      64.1475
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "is.svg",
+   "wikidata": "Q189",
+   "facts": {}
+  },
+  {
+   "id": "IN",
+   "iso3": "IND",
+   "kind": "country",
+   "name": "India",
+   "aliases": [
+    "Republic of India",
+    "Bhārat",
+    "Bharat Ganrajya"
+   ],
+   "region": "south-asia",
+   "capitals": [
+    {
+     "name": "New Delhi",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      77.208888888,
+      28.613888888
+     ]
+    }
+   ],
+   "borders": [
+    "BD",
+    "BT",
+    "CN",
+    "MM",
+    "NP",
+    "PK"
+   ],
+   "flag": "in.svg",
+   "wikidata": "Q668",
+   "facts": {}
+  },
+  {
+   "id": "ID",
+   "iso3": "IDN",
+   "kind": "country",
+   "name": "Indonesia",
+   "aliases": [
+    "Republic of Indonesia",
+    "Republik Indonesia"
+   ],
+   "region": "southeast-asia",
+   "capitals": [
+    {
+     "name": "Jakarta",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      106.826944444,
+      -6.175277777
+     ]
+    },
+    {
+     "name": "Nusantara",
+     "role": "designated future capital",
+     "accepted": false,
+     "aliases": [],
+     "coord": [
+      116.708833333,
+      -0.972972222
+     ]
+    }
+   ],
+   "borders": [
+    "MY",
+    "PG",
+    "TL"
+   ],
+   "flag": "id.svg",
+   "wikidata": "Q252",
+   "facts": {}
+  },
+  {
+   "id": "IR",
+   "iso3": "IRN",
+   "kind": "country",
+   "name": "Iran",
+   "aliases": [
+    "Islamic Republic of Iran",
+    "Iran, Islamic Republic of",
+    "Jomhuri-ye Eslāmi-ye Irān"
+   ],
+   "region": "middle-east",
+   "capitals": [
+    {
+     "name": "Tehran",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      51.389722222,
+      35.688888888
+     ]
+    }
+   ],
+   "borders": [
+    "AF",
+    "AM",
+    "AZ",
+    "IQ",
+    "PK",
+    "TM",
+    "TR"
+   ],
+   "flag": "ir.svg",
+   "wikidata": "Q794",
+   "facts": {}
+  },
+  {
+   "id": "IQ",
+   "iso3": "IRQ",
+   "kind": "country",
+   "name": "Iraq",
+   "aliases": [
+    "Republic of Iraq",
+    "Jumhūriyyat al-‘Irāq"
+   ],
+   "region": "middle-east",
+   "capitals": [
+    {
+     "name": "Baghdad",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      44.366111111,
+      33.315277777
+     ]
+    }
+   ],
+   "borders": [
+    "IR",
+    "JO",
+    "KW",
+    "SA",
+    "SY",
+    "TR"
+   ],
+   "flag": "iq.svg",
+   "wikidata": "Q796",
+   "facts": {}
+  },
+  {
+   "id": "IE",
+   "iso3": "IRL",
+   "kind": "country",
+   "name": "Ireland",
+   "aliases": [
+    "Republic of Ireland",
+    "Éire",
+    "Poblacht na hÉireann"
+   ],
+   "region": "western-europe",
+   "capitals": [
+    {
+     "name": "Dublin",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -6.260277777,
+      53.349722222
+     ]
+    }
+   ],
+   "borders": [
+    "GB"
+   ],
+   "flag": "ie.svg",
+   "wikidata": "Q27",
+   "facts": {}
+  },
+  {
+   "id": "IM",
+   "iso3": "IMN",
+   "kind": "territory",
+   "name": "Isle of Man",
+   "aliases": [
+    "Ellan Vannin",
+    "Mann",
+    "Mannin"
+   ],
+   "region": "western-europe",
+   "capitals": [
+    {
+     "name": "Douglas",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -4.4775,
+      54.15
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "im.svg",
+   "wikidata": "Q9676",
+   "sovereign": "GB",
+   "statusLabel": "British Crown dependency",
+   "facts": {}
+  },
+  {
+   "id": "IL",
+   "iso3": "ISR",
+   "kind": "country",
+   "name": "Israel",
+   "aliases": [
+    "State of Israel",
+    "Medīnat Yisrā'el"
+   ],
+   "region": "middle-east",
+   "capitals": [
+    {
+     "name": "Jerusalem",
+     "role": "capital (international recognition limited)",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      35.234156,
+      31.776679
+     ]
+    },
+    {
+     "name": "Tel Aviv",
+     "role": "location of most embassies",
+     "accepted": false,
+     "aliases": [],
+     "coord": [
+      34.78,
+      32.08
+     ]
+    }
+   ],
+   "borders": [
+    "EG",
+    "JO",
+    "LB",
+    "PS",
+    "SY"
+   ],
+   "flag": "il.svg",
+   "wikidata": "Q801",
+   "facts": {}
+  },
+  {
+   "id": "IT",
+   "iso3": "ITA",
+   "kind": "country",
+   "name": "Italy",
+   "aliases": [
+    "Italian Republic",
+    "Repubblica italiana"
+   ],
+   "region": "southern-europe",
+   "capitals": [
+    {
+     "name": "Rome",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      12.482777777,
+      41.893055555
+     ]
+    }
+   ],
+   "borders": [
+    "AT",
+    "CH",
+    "FR",
+    "SI",
+    "SM",
+    "VA"
+   ],
+   "flag": "it.svg",
+   "wikidata": "Q38",
+   "facts": {}
+  },
+  {
+   "id": "CI",
+   "iso3": "CIV",
+   "kind": "country",
+   "name": "Ivory Coast",
+   "aliases": [
+    "Côte d'Ivoire",
+    "Republic of Côte d'Ivoire",
+    "République de Côte d'Ivoire",
+    "Republic of Côte d’Ivoire"
+   ],
+   "region": "west-africa",
+   "capitals": [
+    {
+     "name": "Yamoussoukro",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -5.274166666,
+      6.816111111
+     ]
+    },
+    {
+     "name": "Abidjan",
+     "role": "economic capital and seat of most government offices",
+     "accepted": false,
+     "aliases": [],
+     "coord": [
+      -4.026666666,
+      5.336388888
+     ]
+    }
+   ],
+   "borders": [
+    "BF",
+    "GH",
+    "GN",
+    "LR",
+    "ML"
+   ],
+   "flag": "ci.svg",
+   "wikidata": "Q1008",
+   "facts": {}
+  },
+  {
+   "id": "JM",
+   "iso3": "JAM",
+   "kind": "country",
+   "name": "Jamaica",
+   "aliases": [],
+   "region": "caribbean",
+   "capitals": [
+    {
+     "name": "Kingston",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -76.793055555,
+      17.971388888
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "jm.svg",
+   "wikidata": "Q766",
+   "facts": {}
+  },
+  {
+   "id": "JP",
+   "iso3": "JPN",
+   "kind": "country",
+   "name": "Japan",
+   "aliases": [
+    "Nippon",
+    "Nihon"
+   ],
+   "region": "east-asia",
+   "capitals": [
+    {
+     "name": "Tokyo",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      139.691666666,
+      35.689444444
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "jp.svg",
+   "wikidata": "Q17",
+   "facts": {}
+  },
+  {
+   "id": "JE",
+   "iso3": "JEY",
+   "kind": "territory",
+   "name": "Jersey",
+   "aliases": [
+    "Bailiwick of Jersey",
+    "Bailliage de Jersey",
+    "Bailliage dé Jèrri"
+   ],
+   "region": "western-europe",
+   "capitals": [
+    {
+     "name": "Saint Helier",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [
+      "St. Helier"
+     ],
+     "coord": [
+      -2.11,
+      49.185833333
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "je.svg",
+   "wikidata": "Q785",
+   "sovereign": "GB",
+   "statusLabel": "British Crown dependency",
+   "facts": {}
+  },
+  {
+   "id": "JO",
+   "iso3": "JOR",
+   "kind": "country",
+   "name": "Jordan",
+   "aliases": [
+    "Hashemite Kingdom of Jordan",
+    "al-Mamlakah al-Urdunīyah al-Hāshimīyah"
+   ],
+   "region": "middle-east",
+   "capitals": [
+    {
+     "name": "Amman",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      35.933333333,
+      31.95
+     ]
+    }
+   ],
+   "borders": [
+    "IL",
+    "IQ",
+    "PS",
+    "SA",
+    "SY"
+   ],
+   "flag": "jo.svg",
+   "wikidata": "Q810",
+   "facts": {}
+  },
+  {
+   "id": "KZ",
+   "iso3": "KAZ",
+   "kind": "country",
+   "name": "Kazakhstan",
+   "aliases": [
+    "Republic of Kazakhstan",
+    "Qazaqstan",
+    "Qazaqstan Respublïkası",
+    "Respublika Kazakhstan"
+   ],
+   "region": "caucasus-central-asia",
+   "capitals": [
+    {
+     "name": "Astana",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      71.433333333,
+      51.133333333
+     ]
+    }
+   ],
+   "borders": [
+    "CN",
+    "KG",
+    "RU",
+    "TM",
+    "UZ"
+   ],
+   "flag": "kz.svg",
+   "wikidata": "Q232",
+   "facts": {}
+  },
+  {
+   "id": "KE",
+   "iso3": "KEN",
+   "kind": "country",
+   "name": "Kenya",
+   "aliases": [
+    "Republic of Kenya",
+    "Jamhuri ya Kenya"
+   ],
+   "region": "east-africa",
+   "capitals": [
+    {
+     "name": "Nairobi",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      36.817222222,
+      -1.286388888
+     ]
+    }
+   ],
+   "borders": [
+    "ET",
+    "SO",
+    "SS",
+    "TZ",
+    "UG"
+   ],
+   "flag": "ke.svg",
+   "wikidata": "Q114",
+   "facts": {}
+  },
+  {
+   "id": "KI",
+   "iso3": "KIR",
+   "kind": "country",
+   "name": "Kiribati",
+   "aliases": [
+    "Independent and Sovereign Republic of Kiribati",
+    "Republic of Kiribati",
+    "Ribaberiki Kiribati"
+   ],
+   "region": "pacific-islands",
+   "capitals": [
+    {
+     "name": "South Tarawa",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [
+      "Tarawa"
+     ],
+     "coord": [
+      172.966666666,
+      1.333333333
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "ki.svg",
+   "wikidata": "Q710",
+   "facts": {}
+  },
+  {
+   "id": "XK",
+   "iso3": "UNK",
+   "kind": "country",
+   "name": "Kosovo",
+   "aliases": [
+    "Republic of Kosovo"
+   ],
+   "region": "balkans",
+   "capitals": [
+    {
+     "name": "Pristina",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      21.166666666,
+      42.666666666
+     ]
+    }
+   ],
+   "borders": [
+    "AL",
+    "ME",
+    "MK",
+    "RS"
+   ],
+   "flag": "xk.svg",
+   "wikidata": "Q1246",
+   "facts": {}
+  },
+  {
+   "id": "KW",
+   "iso3": "KWT",
+   "kind": "country",
+   "name": "Kuwait",
+   "aliases": [
+    "State of Kuwait",
+    "Dawlat al-Kuwait"
+   ],
+   "region": "middle-east",
+   "capitals": [
+    {
+     "name": "Kuwait City",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      47.98,
+      29.375
+     ]
+    }
+   ],
+   "borders": [
+    "IQ",
+    "SA"
+   ],
+   "flag": "kw.svg",
+   "wikidata": "Q817",
+   "facts": {}
+  },
+  {
+   "id": "KG",
+   "iso3": "KGZ",
+   "kind": "country",
+   "name": "Kyrgyzstan",
+   "aliases": [
+    "Kyrgyz Republic",
+    "Kyrgyz Respublikasy"
+   ],
+   "region": "caucasus-central-asia",
+   "capitals": [
+    {
+     "name": "Bishkek",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      74.566666666,
+      42.866666666
+     ]
+    }
+   ],
+   "borders": [
+    "CN",
+    "KZ",
+    "TJ",
+    "UZ"
+   ],
+   "flag": "kg.svg",
+   "wikidata": "Q813",
+   "facts": {}
+  },
+  {
+   "id": "LA",
+   "iso3": "LAO",
+   "kind": "country",
+   "name": "Laos",
+   "aliases": [
+    "Lao",
+    "Lao People's Democratic Republic",
+    "Sathalanalat Paxathipatai Paxaxon Lao"
+   ],
+   "region": "southeast-asia",
+   "capitals": [
+    {
+     "name": "Vientiane",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      102.63,
+      17.98
+     ]
+    }
+   ],
+   "borders": [
+    "CN",
+    "KH",
+    "MM",
+    "TH",
+    "VN"
+   ],
+   "flag": "la.svg",
+   "wikidata": "Q819",
+   "facts": {}
+  },
+  {
+   "id": "LV",
+   "iso3": "LVA",
+   "kind": "country",
+   "name": "Latvia",
+   "aliases": [
+    "Republic of Latvia",
+    "Latvijas Republika"
+   ],
+   "region": "northern-europe",
+   "capitals": [
+    {
+     "name": "Riga",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      24.106944444,
+      56.9475
+     ]
+    }
+   ],
+   "borders": [
+    "BY",
+    "EE",
+    "LT",
+    "RU"
+   ],
+   "flag": "lv.svg",
+   "wikidata": "Q211",
+   "facts": {}
+  },
+  {
+   "id": "LB",
+   "iso3": "LBN",
+   "kind": "country",
+   "name": "Lebanon",
+   "aliases": [
+    "Lebanese Republic",
+    "Al-Jumhūrīyah Al-Libnānīyah"
+   ],
+   "region": "middle-east",
+   "capitals": [
+    {
+     "name": "Beirut",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      35.513055555,
+      33.886944444
+     ]
+    }
+   ],
+   "borders": [
+    "IL",
+    "SY"
+   ],
+   "flag": "lb.svg",
+   "wikidata": "Q822",
+   "facts": {}
+  },
+  {
+   "id": "LS",
+   "iso3": "LSO",
+   "kind": "country",
+   "name": "Lesotho",
+   "aliases": [
+    "Kingdom of Lesotho",
+    "Muso oa Lesotho"
+   ],
+   "region": "southern-africa",
+   "capitals": [
+    {
+     "name": "Maseru",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      27.48,
+      -29.31
+     ]
+    }
+   ],
+   "borders": [
+    "ZA"
+   ],
+   "flag": "ls.svg",
+   "wikidata": "Q1013",
+   "facts": {}
+  },
+  {
+   "id": "LR",
+   "iso3": "LBR",
+   "kind": "country",
+   "name": "Liberia",
+   "aliases": [
+    "Republic of Liberia"
+   ],
+   "region": "west-africa",
+   "capitals": [
+    {
+     "name": "Monrovia",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -10.804722222,
+      6.310555555
+     ]
+    }
+   ],
+   "borders": [
+    "CI",
+    "GN",
+    "SL"
+   ],
+   "flag": "lr.svg",
+   "wikidata": "Q1014",
+   "facts": {}
+  },
+  {
+   "id": "LY",
+   "iso3": "LBY",
+   "kind": "country",
+   "name": "Libya",
+   "aliases": [
+    "State of Libya",
+    "Dawlat Libya"
+   ],
+   "region": "north-africa",
+   "capitals": [
+    {
+     "name": "Tripoli",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      13.1875,
+      32.8875
+     ]
+    }
+   ],
+   "borders": [
+    "DZ",
+    "EG",
+    "NE",
+    "SD",
+    "TD",
+    "TN"
+   ],
+   "flag": "ly.svg",
+   "wikidata": "Q1016",
+   "facts": {}
+  },
+  {
+   "id": "LI",
+   "iso3": "LIE",
+   "kind": "country",
+   "name": "Liechtenstein",
+   "aliases": [
+    "Principality of Liechtenstein",
+    "Fürstentum Liechtenstein"
+   ],
+   "region": "western-europe",
+   "capitals": [
+    {
+     "name": "Vaduz",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      9.522222222,
+      47.140555555
+     ]
+    }
+   ],
+   "borders": [
+    "AT",
+    "CH"
+   ],
+   "flag": "li.svg",
+   "wikidata": "Q347",
+   "facts": {}
+  },
+  {
+   "id": "LT",
+   "iso3": "LTU",
+   "kind": "country",
+   "name": "Lithuania",
+   "aliases": [
+    "Republic of Lithuania",
+    "Lietuvos Respublika"
+   ],
+   "region": "northern-europe",
+   "capitals": [
+    {
+     "name": "Vilnius",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      25.28,
+      54.687222222
+     ]
+    }
+   ],
+   "borders": [
+    "BY",
+    "LV",
+    "PL",
+    "RU"
+   ],
+   "flag": "lt.svg",
+   "wikidata": "Q37",
+   "facts": {}
+  },
+  {
+   "id": "LU",
+   "iso3": "LUX",
+   "kind": "country",
+   "name": "Luxembourg",
+   "aliases": [
+    "Grand Duchy of Luxembourg",
+    "Grand-Duché de Luxembourg",
+    "Großherzogtum Luxemburg",
+    "Groussherzogtum Lëtzebuerg"
+   ],
+   "region": "western-europe",
+   "capitals": [
+    {
+     "name": "Luxembourg",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      6.13,
+      49.611388888
+     ]
+    }
+   ],
+   "borders": [
+    "BE",
+    "DE",
+    "FR"
+   ],
+   "flag": "lu.svg",
+   "wikidata": "Q32",
+   "facts": {}
+  },
+  {
+   "id": "MO",
+   "iso3": "MAC",
+   "kind": "territory",
+   "name": "Macau",
+   "aliases": [
+    "Macao Special Administrative Region of the People's Republic of China",
+    "Macao",
+    "Região Administrativa Especial de Macau da República Popular da China",
+    "Macau Special Administrative Region"
+   ],
+   "region": "east-asia",
+   "capitals": [],
+   "borders": [
+    "CN"
+   ],
+   "flag": "mo.svg",
+   "wikidata": "Q14773",
+   "sovereign": "CN",
+   "statusLabel": "special administrative region of China",
+   "facts": {}
+  },
+  {
+   "id": "MG",
+   "iso3": "MDG",
+   "kind": "country",
+   "name": "Madagascar",
+   "aliases": [
+    "Republic of Madagascar",
+    "Repoblikan'i Madagasikara",
+    "République de Madagascar"
+   ],
+   "region": "east-africa",
+   "capitals": [
+    {
+     "name": "Antananarivo",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      47.525,
+      -18.91
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "mg.svg",
+   "wikidata": "Q1019",
+   "facts": {}
+  },
+  {
+   "id": "MW",
+   "iso3": "MWI",
+   "kind": "country",
+   "name": "Malawi",
+   "aliases": [
+    "Republic of Malawi"
+   ],
+   "region": "southern-africa",
+   "capitals": [
+    {
+     "name": "Lilongwe",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      33.768055555,
+      -13.986388888
+     ]
+    }
+   ],
+   "borders": [
+    "MZ",
+    "TZ",
+    "ZM"
+   ],
+   "flag": "mw.svg",
+   "wikidata": "Q1020",
+   "facts": {}
+  },
+  {
+   "id": "MY",
+   "iso3": "MYS",
+   "kind": "country",
+   "name": "Malaysia",
+   "aliases": [],
+   "region": "southeast-asia",
+   "capitals": [
+    {
+     "name": "Kuala Lumpur",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      101.695277777,
+      3.147777777
+     ]
+    },
+    {
+     "name": "Putrajaya",
+     "role": "administrative centre",
+     "accepted": false,
+     "aliases": [],
+     "coord": [
+      101.69,
+      2.93
+     ]
+    }
+   ],
+   "borders": [
+    "BN",
+    "ID",
+    "TH"
+   ],
+   "flag": "my.svg",
+   "wikidata": "Q833",
+   "facts": {}
+  },
+  {
+   "id": "MV",
+   "iso3": "MDV",
+   "kind": "country",
+   "name": "Maldives",
+   "aliases": [
+    "Republic of the Maldives",
+    "Maldive Islands",
+    "Dhivehi Raajjeyge Jumhooriyya",
+    "Republic of Maldives"
+   ],
+   "region": "south-asia",
+   "capitals": [
+    {
+     "name": "Malé",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      73.508333333,
+      4.175
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "mv.svg",
+   "wikidata": "Q826",
+   "facts": {}
+  },
+  {
+   "id": "ML",
+   "iso3": "MLI",
+   "kind": "country",
+   "name": "Mali",
+   "aliases": [
+    "Republic of Mali",
+    "République du Mali"
+   ],
+   "region": "west-africa",
+   "capitals": [
+    {
+     "name": "Bamako",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -7.992222222,
+      12.645833333
+     ]
+    }
+   ],
+   "borders": [
+    "BF",
+    "CI",
+    "DZ",
+    "GN",
+    "MR",
+    "NE",
+    "SN"
+   ],
+   "flag": "ml.svg",
+   "wikidata": "Q912",
+   "facts": {}
+  },
+  {
+   "id": "MT",
+   "iso3": "MLT",
+   "kind": "country",
+   "name": "Malta",
+   "aliases": [
+    "Republic of Malta",
+    "Repubblika ta' Malta"
+   ],
+   "region": "southern-europe",
+   "capitals": [
+    {
+     "name": "Valletta",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      14.5125,
+      35.897777777
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "mt.svg",
+   "wikidata": "Q233",
+   "facts": {}
+  },
+  {
+   "id": "MH",
+   "iso3": "MHL",
+   "kind": "country",
+   "name": "Marshall Islands",
+   "aliases": [
+    "Republic of the Marshall Islands",
+    "Aolepān Aorōkin M̧ajeļ"
+   ],
+   "region": "pacific-islands",
+   "capitals": [
+    {
+     "name": "Majuro",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      171.3802,
+      7.0918
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "mh.svg",
+   "wikidata": "Q709",
+   "facts": {}
+  },
+  {
+   "id": "MQ",
+   "iso3": "MTQ",
+   "kind": "territory",
+   "name": "Martinique",
+   "aliases": [],
+   "region": "caribbean",
+   "capitals": [
+    {
+     "name": "Fort-de-France",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -61.066666666,
+      14.6
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "mq.svg",
+   "wikidata": "Q17054",
+   "sovereign": "FR",
+   "statusLabel": "overseas region of France",
+   "facts": {}
+  },
+  {
+   "id": "MR",
+   "iso3": "MRT",
+   "kind": "country",
+   "name": "Mauritania",
+   "aliases": [
+    "Islamic Republic of Mauritania",
+    "al-Jumhūriyyah al-ʾIslāmiyyah al-Mūrītāniyyah"
+   ],
+   "region": "west-africa",
+   "capitals": [
+    {
+     "name": "Nouakchott",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -15.9785,
+      18.08581
+     ]
+    }
+   ],
+   "borders": [
+    "DZ",
+    "EH",
+    "ML",
+    "SN"
+   ],
+   "flag": "mr.svg",
+   "wikidata": "Q1025",
+   "facts": {}
+  },
+  {
+   "id": "MU",
+   "iso3": "MUS",
+   "kind": "country",
+   "name": "Mauritius",
+   "aliases": [
+    "Republic of Mauritius",
+    "République de Maurice"
+   ],
+   "region": "east-africa",
+   "capitals": [
+    {
+     "name": "Port Louis",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      57.498888888,
+      -20.161944444
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "mu.svg",
+   "wikidata": "Q1027",
+   "facts": {}
+  },
+  {
+   "id": "YT",
+   "iso3": "MYT",
+   "kind": "territory",
+   "name": "Mayotte",
+   "aliases": [
+    "Department of Mayotte",
+    "Département de Mayotte"
+   ],
+   "region": "east-africa",
+   "capitals": [
+    {
+     "name": "Mamoudzou",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      45.231666666,
+      -12.781388888
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "yt.svg",
+   "wikidata": "Q17063",
+   "sovereign": "FR",
+   "statusLabel": "overseas region of France",
+   "facts": {}
+  },
+  {
+   "id": "MX",
+   "iso3": "MEX",
+   "kind": "country",
+   "name": "Mexico",
+   "aliases": [
+    "United Mexican States",
+    "Mexicanos",
+    "Estados Unidos Mexicanos"
+   ],
+   "region": "north-america",
+   "capitals": [
+    {
+     "name": "Mexico City",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -99.13589,
+      19.353773
+     ]
+    }
+   ],
+   "borders": [
+    "BZ",
+    "GT",
+    "US"
+   ],
+   "flag": "mx.svg",
+   "wikidata": "Q96",
+   "facts": {}
+  },
+  {
+   "id": "FM",
+   "iso3": "FSM",
+   "kind": "country",
+   "name": "Micronesia",
+   "aliases": [
+    "Federated States of Micronesia",
+    "Micronesia, Federated States of"
+   ],
+   "region": "pacific-islands",
+   "capitals": [
+    {
+     "name": "Palikir",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      158.185,
+      6.917777777
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "fm.svg",
+   "wikidata": "Q702",
+   "facts": {}
+  },
+  {
+   "id": "MD",
+   "iso3": "MDA",
+   "kind": "country",
+   "name": "Moldova",
+   "aliases": [
+    "Republic of Moldova",
+    "Moldova, Republic of",
+    "Republica Moldova"
+   ],
+   "region": "eastern-europe",
+   "capitals": [
+    {
+     "name": "Chișinău",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      28.835277777,
+      47.022777777
+     ]
+    }
+   ],
+   "borders": [
+    "RO",
+    "UA"
+   ],
+   "flag": "md.svg",
+   "wikidata": "Q217",
+   "facts": {}
+  },
+  {
+   "id": "MC",
+   "iso3": "MCO",
+   "kind": "country",
+   "name": "Monaco",
+   "aliases": [
+    "Principality of Monaco",
+    "Principauté de Monaco"
+   ],
+   "region": "western-europe",
+   "capitals": [
+    {
+     "name": "Monaco",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      7.42,
+      43.731111111
+     ]
+    }
+   ],
+   "borders": [
+    "FR"
+   ],
+   "flag": "mc.svg",
+   "wikidata": "Q235",
+   "facts": {}
+  },
+  {
+   "id": "MN",
+   "iso3": "MNG",
+   "kind": "country",
+   "name": "Mongolia",
+   "aliases": [],
+   "region": "east-asia",
+   "capitals": [
+    {
+     "name": "Ulaanbaatar",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [
+      "Ulan Bator"
+     ],
+     "coord": [
+      106.905515,
+      47.921357
+     ]
+    }
+   ],
+   "borders": [
+    "CN",
+    "RU"
+   ],
+   "flag": "mn.svg",
+   "wikidata": "Q711",
+   "facts": {}
+  },
+  {
+   "id": "ME",
+   "iso3": "MNE",
+   "kind": "country",
+   "name": "Montenegro",
+   "aliases": [
+    "Crna Gora"
+   ],
+   "region": "balkans",
+   "capitals": [
+    {
+     "name": "Podgorica",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      19.262777777,
+      42.441388888
+     ]
+    }
+   ],
+   "borders": [
+    "AL",
+    "BA",
+    "HR",
+    "RS",
+    "XK"
+   ],
+   "flag": "me.svg",
+   "wikidata": "Q236",
+   "facts": {}
+  },
+  {
+   "id": "MS",
+   "iso3": "MSR",
+   "kind": "territory",
+   "name": "Montserrat",
+   "aliases": [],
+   "region": "caribbean",
+   "capitals": [
+    {
+     "name": "Plymouth",
+     "role": "official capital (abandoned after 1995 eruption)",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -62.215838888,
+      16.706416666
+     ]
+    },
+    {
+     "name": "Brades",
+     "role": "de facto seat of government",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -62.210555555,
+      16.792777777
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "ms.svg",
+   "wikidata": "Q13353",
+   "sovereign": "GB",
+   "statusLabel": "territory of the United Kingdom",
+   "facts": {}
+  },
+  {
+   "id": "MA",
+   "iso3": "MAR",
+   "kind": "country",
+   "name": "Morocco",
+   "aliases": [
+    "Kingdom of Morocco",
+    "Al-Mamlakah al-Maġribiyah"
+   ],
+   "region": "north-africa",
+   "capitals": [
+    {
+     "name": "Rabat",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -6.841388888,
+      34.021111111
+     ]
+    }
+   ],
+   "borders": [
+    "DZ",
+    "EH",
+    "ES"
+   ],
+   "flag": "ma.svg",
+   "wikidata": "Q1028",
+   "facts": {}
+  },
+  {
+   "id": "MZ",
+   "iso3": "MOZ",
+   "kind": "country",
+   "name": "Mozambique",
+   "aliases": [
+    "Republic of Mozambique",
+    "República de Moçambique"
+   ],
+   "region": "southern-africa",
+   "capitals": [
+    {
+     "name": "Maputo",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      32.573333333,
+      -25.968888888
+     ]
+    }
+   ],
+   "borders": [
+    "MW",
+    "SZ",
+    "TZ",
+    "ZA",
+    "ZM",
+    "ZW"
+   ],
+   "flag": "mz.svg",
+   "wikidata": "Q1029",
+   "facts": {}
+  },
+  {
+   "id": "MM",
+   "iso3": "MMR",
+   "kind": "country",
+   "name": "Myanmar",
+   "aliases": [
+    "Burma",
+    "Republic of the Union of Myanmar",
+    "Pyidaunzu Thanmăda Myăma Nainngandaw",
+    "Socialist Republic of the Union of Burma",
+    "Union of Burma",
+    "Union of Myanmar"
+   ],
+   "region": "southeast-asia",
+   "capitals": [
+    {
+     "name": "Naypyidaw",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [
+      "Nay Pyi Taw",
+      "Naypyitaw"
+     ],
+     "coord": [
+      96.115,
+      19.7475
+     ]
+    },
+    {
+     "name": "Yangon",
+     "role": "former capital",
+     "accepted": false,
+     "aliases": [
+      "Rangoon"
+     ],
+     "coord": [
+      96.15611,
+      16.80528
+     ]
+    }
+   ],
+   "borders": [
+    "BD",
+    "CN",
+    "IN",
+    "LA",
+    "TH"
+   ],
+   "flag": "mm.svg",
+   "wikidata": "Q836",
+   "facts": {}
+  },
+  {
+   "id": "NA",
+   "iso3": "NAM",
+   "kind": "country",
+   "name": "Namibia",
+   "aliases": [
+    "Republic of Namibia",
+    "Namibië"
+   ],
+   "region": "southern-africa",
+   "capitals": [
+    {
+     "name": "Windhoek",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      17.083611111,
+      -22.57
+     ]
+    }
+   ],
+   "borders": [
+    "AO",
+    "BW",
+    "ZA",
+    "ZM"
+   ],
+   "flag": "na.svg",
+   "wikidata": "Q1030",
+   "facts": {}
+  },
+  {
+   "id": "NR",
+   "iso3": "NRU",
+   "kind": "country",
+   "name": "Nauru",
+   "aliases": [
+    "Republic of Nauru",
+    "Naoero",
+    "Pleasant Island",
+    "Ripublik Naoero",
+    "Republic of Naoero"
+   ],
+   "region": "pacific-islands",
+   "capitals": [
+    {
+     "name": "Yaren",
+     "role": "de facto capital (no official capital)",
+     "accepted": true,
+     "aliases": [
+      "Yaren District"
+     ],
+     "coord": [
+      166.920867,
+      -0.5477
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "nr.svg",
+   "wikidata": "Q697",
+   "facts": {}
+  },
+  {
+   "id": "NP",
+   "iso3": "NPL",
+   "kind": "country",
+   "name": "Nepal",
+   "aliases": [
+    "Federal Democratic Republic of Nepal",
+    "Loktāntrik Ganatantra Nepāl"
+   ],
+   "region": "south-asia",
+   "capitals": [
+    {
+     "name": "Kathmandu",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      85.32,
+      27.71
+     ]
+    }
+   ],
+   "borders": [
+    "CN",
+    "IN"
+   ],
+   "flag": "np.svg",
+   "wikidata": "Q837",
+   "facts": {}
+  },
+  {
+   "id": "NL",
+   "iso3": "NLD",
+   "kind": "country",
+   "name": "Netherlands",
+   "aliases": [
+    "Holland",
+    "Kingdom of the Netherlands",
+    "Nederland",
+    "The Netherlands"
+   ],
+   "region": "western-europe",
+   "capitals": [
+    {
+     "name": "Amsterdam",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      4.883333333,
+      52.366666666
+     ]
+    },
+    {
+     "name": "The Hague",
+     "role": "seat of government",
+     "accepted": false,
+     "aliases": [],
+     "coord": [
+      4.31,
+      52.08
+     ]
+    }
+   ],
+   "borders": [
+    "BE",
+    "DE"
+   ],
+   "flag": "nl.svg",
+   "wikidata": "Q55",
+   "facts": {}
+  },
+  {
+   "id": "NC",
+   "iso3": "NCL",
+   "kind": "territory",
+   "name": "New Caledonia",
+   "aliases": [
+    "Territory of New Caledonia and Dependencies"
+   ],
+   "region": "pacific-islands",
+   "capitals": [
+    {
+     "name": "Nouméa",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      166.45,
+      -22.266666666
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "nc.svg",
+   "wikidata": "Q33788",
+   "sovereign": "FR",
+   "statusLabel": "territory of France",
+   "facts": {}
+  },
+  {
+   "id": "NZ",
+   "iso3": "NZL",
+   "kind": "country",
+   "name": "New Zealand",
+   "aliases": [
+    "Aotearoa"
+   ],
+   "region": "australia-new-zealand",
+   "capitals": [
+    {
+     "name": "Wellington",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      174.777222222,
+      -41.288888888
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "nz.svg",
+   "wikidata": "Q664",
+   "facts": {}
+  },
+  {
+   "id": "NI",
+   "iso3": "NIC",
+   "kind": "country",
+   "name": "Nicaragua",
+   "aliases": [
+    "Republic of Nicaragua",
+    "República de Nicaragua"
+   ],
+   "region": "central-america",
+   "capitals": [
+    {
+     "name": "Managua",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -86.273725,
+      12.154680555
+     ]
+    }
+   ],
+   "borders": [
+    "CR",
+    "HN"
+   ],
+   "flag": "ni.svg",
+   "wikidata": "Q811",
+   "facts": {}
+  },
+  {
+   "id": "NE",
+   "iso3": "NER",
+   "kind": "country",
+   "name": "Niger",
+   "aliases": [
+    "Republic of Niger",
+    "Nijar"
+   ],
+   "region": "west-africa",
+   "capitals": [
+    {
+     "name": "Niamey",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      2.1175,
+      13.515
+     ]
+    }
+   ],
+   "borders": [
+    "BF",
+    "BJ",
+    "DZ",
+    "LY",
+    "ML",
+    "NG",
+    "TD"
+   ],
+   "flag": "ne.svg",
+   "wikidata": "Q1032",
+   "facts": {}
+  },
+  {
+   "id": "NG",
+   "iso3": "NGA",
+   "kind": "country",
+   "name": "Nigeria",
+   "aliases": [
+    "Federal Republic of Nigeria",
+    "Nijeriya",
+    "Naíjíríà"
+   ],
+   "region": "west-africa",
+   "capitals": [
+    {
+     "name": "Abuja",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      7.491388888,
+      9.055555555
+     ]
+    }
+   ],
+   "borders": [
+    "BJ",
+    "CM",
+    "NE",
+    "TD"
+   ],
+   "flag": "ng.svg",
+   "wikidata": "Q1033",
+   "facts": {}
+  },
+  {
+   "id": "NU",
+   "iso3": "NIU",
+   "kind": "territory",
+   "name": "Niue",
+   "aliases": [],
+   "region": "pacific-islands",
+   "capitals": [
+    {
+     "name": "Alofi",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -169.921,
+      -19.056
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "nu.svg",
+   "wikidata": "Q34020",
+   "sovereign": "NZ",
+   "statusLabel": "in free association with New Zealand",
+   "facts": {}
+  },
+  {
+   "id": "NF",
+   "iso3": "NFK",
+   "kind": "territory",
+   "name": "Norfolk Island",
+   "aliases": [
+    "Territory of Norfolk Island",
+    "Teratri of Norf'k Ailen"
+   ],
+   "region": "australia-new-zealand",
+   "capitals": [
+    {
+     "name": "Kingston",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      167.966666666,
+      -29.05
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "nf.svg",
+   "wikidata": "Q31057",
+   "sovereign": "AU",
+   "statusLabel": "territory of Australia",
+   "facts": {}
+  },
+  {
+   "id": "KP",
+   "iso3": "PRK",
+   "kind": "country",
+   "name": "North Korea",
+   "aliases": [
+    "DPRK",
+    "Democratic People's Republic of Korea",
+    "Chosŏn Minjujuŭi Inmin Konghwaguk",
+    "Korea, Democratic People's Republic of"
+   ],
+   "region": "east-asia",
+   "capitals": [
+    {
+     "name": "Pyongyang",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      125.7475,
+      39.016666666
+     ]
+    }
+   ],
+   "borders": [
+    "CN",
+    "KR",
+    "RU"
+   ],
+   "flag": "kp.svg",
+   "wikidata": "Q423",
+   "facts": {}
+  },
+  {
+   "id": "MK",
+   "iso3": "MKD",
+   "kind": "country",
+   "name": "North Macedonia",
+   "aliases": [
+    "Macedonia",
+    "Republic of North Macedonia",
+    "The former Yugoslav Republic of Macedonia",
+    "Macedonia, The Former Yugoslav Republic of"
+   ],
+   "region": "balkans",
+   "capitals": [
+    {
+     "name": "Skopje",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      21.431666666,
+      41.996111111
+     ]
+    }
+   ],
+   "borders": [
+    "AL",
+    "BG",
+    "GR",
+    "RS",
+    "XK"
+   ],
+   "flag": "mk.svg",
+   "wikidata": "Q221",
+   "facts": {}
+  },
+  {
+   "id": "MP",
+   "iso3": "MNP",
+   "kind": "territory",
+   "name": "Northern Mariana Islands",
+   "aliases": [
+    "Commonwealth of the Northern Mariana Islands",
+    "Sankattan Siha Na Islas Mariånas"
+   ],
+   "region": "pacific-islands",
+   "capitals": [
+    {
+     "name": "Saipan",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      145.7545,
+      15.21233
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "mp.svg",
+   "wikidata": "Q16644",
+   "sovereign": "US",
+   "statusLabel": "territory of the United States",
+   "facts": {}
+  },
+  {
+   "id": "NO",
+   "iso3": "NOR",
+   "kind": "country",
+   "name": "Norway",
+   "aliases": [
+    "Kingdom of Norway",
+    "Norge",
+    "Noreg",
+    "Kongeriket Norge",
+    "Kongeriket Noreg"
+   ],
+   "region": "northern-europe",
+   "capitals": [
+    {
+     "name": "Oslo",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      10.738888888,
+      59.913333333
+     ]
+    }
+   ],
+   "borders": [
+    "FI",
+    "RU",
+    "SE"
+   ],
+   "flag": "no.svg",
+   "wikidata": "Q20",
+   "facts": {}
+  },
+  {
+   "id": "OM",
+   "iso3": "OMN",
+   "kind": "country",
+   "name": "Oman",
+   "aliases": [
+    "Sultanate of Oman",
+    "Salṭanat ʻUmān"
+   ],
+   "region": "middle-east",
+   "capitals": [
+    {
+     "name": "Muscat",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      58.592222222,
+      23.613888888
+     ]
+    }
+   ],
+   "borders": [
+    "AE",
+    "SA",
+    "YE"
+   ],
+   "flag": "om.svg",
+   "wikidata": "Q842",
+   "facts": {}
+  },
+  {
+   "id": "PK",
+   "iso3": "PAK",
+   "kind": "country",
+   "name": "Pakistan",
+   "aliases": [
+    "Islamic Republic of Pakistan",
+    "Islāmī Jumhūriya'eh Pākistān"
+   ],
+   "region": "south-asia",
+   "capitals": [
+    {
+     "name": "Islamabad",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      73.036944444,
+      33.698888888
+     ]
+    }
+   ],
+   "borders": [
+    "AF",
+    "CN",
+    "IN",
+    "IR"
+   ],
+   "flag": "pk.svg",
+   "wikidata": "Q843",
+   "facts": {}
+  },
+  {
+   "id": "PW",
+   "iso3": "PLW",
+   "kind": "country",
+   "name": "Palau",
+   "aliases": [
+    "Republic of Palau",
+    "Beluu er a Belau"
+   ],
+   "region": "pacific-islands",
+   "capitals": [
+    {
+     "name": "Ngerulmud",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      134.624167,
+      7.500556
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "pw.svg",
+   "wikidata": "Q695",
+   "facts": {}
+  },
+  {
+   "id": "PS",
+   "iso3": "PSE",
+   "kind": "country",
+   "name": "Palestine",
+   "aliases": [
+    "State of Palestine",
+    "Palestine, State of",
+    "Dawlat Filasṭin",
+    "West Bank",
+    "Gaza, Gaza Strip"
+   ],
+   "region": "middle-east",
+   "capitals": [
+    {
+     "name": "East Jerusalem",
+     "role": "proclaimed capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      35.23388,
+      31.78336
+     ]
+    },
+    {
+     "name": "Ramallah",
+     "role": "administrative centre",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      35.201666666,
+      31.896944444
+     ]
+    }
+   ],
+   "borders": [
+    "EG",
+    "IL",
+    "JO"
+   ],
+   "flag": "ps.svg",
+   "wikidata": "Q219060",
+   "facts": {}
+  },
+  {
+   "id": "PA",
+   "iso3": "PAN",
+   "kind": "country",
+   "name": "Panama",
+   "aliases": [
+    "Republic of Panama",
+    "República de Panamá"
+   ],
+   "region": "central-america",
+   "capitals": [
+    {
+     "name": "Panama City",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -79.534722222,
+      8.971111111
+     ]
+    }
+   ],
+   "borders": [
+    "CO",
+    "CR"
+   ],
+   "flag": "pa.svg",
+   "wikidata": "Q804",
+   "facts": {}
+  },
+  {
+   "id": "PG",
+   "iso3": "PNG",
+   "kind": "country",
+   "name": "Papua New Guinea",
+   "aliases": [
+    "Independent State of Papua New Guinea",
+    "Independen Stet bilong Papua Niugini"
+   ],
+   "region": "pacific-islands",
+   "capitals": [
+    {
+     "name": "Port Moresby",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      147.149444444,
+      -9.478888888
+     ]
+    }
+   ],
+   "borders": [
+    "ID"
+   ],
+   "flag": "pg.svg",
+   "wikidata": "Q691",
+   "facts": {}
+  },
+  {
+   "id": "PY",
+   "iso3": "PRY",
+   "kind": "country",
+   "name": "Paraguay",
+   "aliases": [
+    "Republic of Paraguay",
+    "República del Paraguay",
+    "Tetã Paraguái"
+   ],
+   "region": "south-america",
+   "capitals": [
+    {
+     "name": "Asunción",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -57.634444444,
+      -25.28
+     ]
+    }
+   ],
+   "borders": [
+    "AR",
+    "BO",
+    "BR"
+   ],
+   "flag": "py.svg",
+   "wikidata": "Q733",
+   "facts": {}
+  },
+  {
+   "id": "PE",
+   "iso3": "PER",
+   "kind": "country",
+   "name": "Peru",
+   "aliases": [
+    "Republic of Peru",
+    "República del Perú"
+   ],
+   "region": "south-america",
+   "capitals": [
+    {
+     "name": "Lima",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -77.0375,
+      -12.06
+     ]
+    }
+   ],
+   "borders": [
+    "BO",
+    "BR",
+    "CL",
+    "CO",
+    "EC"
+   ],
+   "flag": "pe.svg",
+   "wikidata": "Q419",
+   "facts": {}
+  },
+  {
+   "id": "PH",
+   "iso3": "PHL",
+   "kind": "country",
+   "name": "Philippines",
+   "aliases": [
+    "Republic of the Philippines",
+    "Repúblika ng Pilipinas"
+   ],
+   "region": "southeast-asia",
+   "capitals": [
+    {
+     "name": "Manila",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      120.977222222,
+      14.595833333
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "ph.svg",
+   "wikidata": "Q928",
+   "facts": {}
+  },
+  {
+   "id": "PN",
+   "iso3": "PCN",
+   "kind": "territory",
+   "name": "Pitcairn Islands",
+   "aliases": [
+    "Pitcairn",
+    "Pitcairn Group of Islands",
+    "Pitcairn Henderson Ducie and Oeno Islands"
+   ],
+   "region": "pacific-islands",
+   "capitals": [
+    {
+     "name": "Adamstown",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -130.1,
+      -25.066666666
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "pn.svg",
+   "wikidata": "Q35672",
+   "sovereign": "GB",
+   "statusLabel": "territory of the United Kingdom",
+   "facts": {}
+  },
+  {
+   "id": "PL",
+   "iso3": "POL",
+   "kind": "country",
+   "name": "Poland",
+   "aliases": [
+    "Republic of Poland",
+    "Rzeczpospolita Polska"
+   ],
+   "region": "eastern-europe",
+   "capitals": [
+    {
+     "name": "Warsaw",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      21.011111111,
+      52.23
+     ]
+    }
+   ],
+   "borders": [
+    "BY",
+    "CZ",
+    "DE",
+    "LT",
+    "RU",
+    "SK",
+    "UA"
+   ],
+   "flag": "pl.svg",
+   "wikidata": "Q36",
+   "facts": {}
+  },
+  {
+   "id": "PT",
+   "iso3": "PRT",
+   "kind": "country",
+   "name": "Portugal",
+   "aliases": [
+    "Portuguese Republic",
+    "Portuguesa",
+    "República Portuguesa"
+   ],
+   "region": "southern-europe",
+   "capitals": [
+    {
+     "name": "Lisbon",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -9.139016,
+      38.708042
+     ]
+    }
+   ],
+   "borders": [
+    "ES"
+   ],
+   "flag": "pt.svg",
+   "wikidata": "Q45",
+   "facts": {}
+  },
+  {
+   "id": "PR",
+   "iso3": "PRI",
+   "kind": "territory",
+   "name": "Puerto Rico",
+   "aliases": [
+    "Commonwealth of Puerto Rico",
+    "Estado Libre Asociado de Puerto Rico"
+   ],
+   "region": "caribbean",
+   "capitals": [
+    {
+     "name": "San Juan",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -66.116666666,
+      18.465277777
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "pr.svg",
+   "wikidata": "Q1183",
+   "sovereign": "US",
+   "statusLabel": "territory of the United States",
+   "facts": {}
+  },
+  {
+   "id": "QA",
+   "iso3": "QAT",
+   "kind": "country",
+   "name": "Qatar",
+   "aliases": [
+    "State of Qatar",
+    "Dawlat Qaṭar"
+   ],
+   "region": "middle-east",
+   "capitals": [
+    {
+     "name": "Doha",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      51.529444444,
+      25.286111111
+     ]
+    }
+   ],
+   "borders": [
+    "SA"
+   ],
+   "flag": "qa.svg",
+   "wikidata": "Q846",
+   "facts": {}
+  },
+  {
+   "id": "CG",
+   "iso3": "COG",
+   "kind": "country",
+   "name": "Republic of the Congo",
+   "aliases": [
+    "Congo-Brazzaville"
+   ],
+   "region": "central-africa",
+   "capitals": [
+    {
+     "name": "Brazzaville",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      15.271111111,
+      -4.269444444
+     ]
+    }
+   ],
+   "borders": [
+    "AO",
+    "CD",
+    "CF",
+    "CM",
+    "GA"
+   ],
+   "flag": "cg.svg",
+   "wikidata": "Q971",
+   "facts": {}
+  },
+  {
+   "id": "RE",
+   "iso3": "REU",
+   "kind": "territory",
+   "name": "Réunion",
+   "aliases": [
+    "Réunion Island"
+   ],
+   "region": "east-africa",
+   "capitals": [
+    {
+     "name": "Saint-Denis",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      55.448055555,
+      -20.878888888
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "re.svg",
+   "wikidata": "Q17070",
+   "sovereign": "FR",
+   "statusLabel": "overseas region of France",
+   "facts": {}
+  },
+  {
+   "id": "RO",
+   "iso3": "ROU",
+   "kind": "country",
+   "name": "Romania",
+   "aliases": [
+    "Rumania",
+    "Roumania"
+   ],
+   "region": "eastern-europe",
+   "capitals": [
+    {
+     "name": "Bucharest",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      26.097777777,
+      44.413361111
+     ]
+    }
+   ],
+   "borders": [
+    "BG",
+    "HU",
+    "MD",
+    "RS",
+    "UA"
+   ],
+   "flag": "ro.svg",
+   "wikidata": "Q218",
+   "facts": {}
+  },
+  {
+   "id": "RU",
+   "iso3": "RUS",
+   "kind": "country",
+   "name": "Russia",
+   "aliases": [
+    "Russian Federation"
+   ],
+   "region": "eastern-europe",
+   "capitals": [
+    {
+     "name": "Moscow",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      37.6175,
+      55.750555555
+     ]
+    }
+   ],
+   "borders": [
+    "AZ",
+    "BY",
+    "CN",
+    "EE",
+    "FI",
+    "GE",
+    "KP",
+    "KZ",
+    "LT",
+    "LV",
+    "MN",
+    "NO",
+    "PL",
+    "UA"
+   ],
+   "flag": "ru.svg",
+   "wikidata": "Q159",
+   "facts": {}
+  },
+  {
+   "id": "RW",
+   "iso3": "RWA",
+   "kind": "country",
+   "name": "Rwanda",
+   "aliases": [
+    "Republic of Rwanda",
+    "Repubulika y'u Rwanda",
+    "République du Rwanda"
+   ],
+   "region": "east-africa",
+   "capitals": [
+    {
+     "name": "Kigali",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      30.115,
+      -1.9525
+     ]
+    }
+   ],
+   "borders": [
+    "BI",
+    "CD",
+    "TZ",
+    "UG"
+   ],
+   "flag": "rw.svg",
+   "wikidata": "Q1037",
+   "facts": {}
+  },
+  {
+   "id": "BL",
+   "iso3": "BLM",
+   "kind": "territory",
+   "name": "Saint Barthélemy",
+   "aliases": [
+    "Collectivity of Saint Barthélemy",
+    "St. Barthelemy",
+    "Collectivité de Saint-Barthélemy",
+    "Overseas Collectivity of Saint Barthelemy"
+   ],
+   "region": "caribbean",
+   "capitals": [
+    {
+     "name": "Gustavia",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -62.849166666,
+      17.898611111
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "bl.svg",
+   "wikidata": "Q25362",
+   "sovereign": "FR",
+   "statusLabel": "territory of France",
+   "facts": {}
+  },
+  {
+   "id": "SH",
+   "iso3": "SHN",
+   "kind": "territory",
+   "name": "Saint Helena",
+   "aliases": [
+    "St Helena",
+    "Saint Helena, Ascension and Tristan da Cunha",
+    "St. Helena, Ascension and Tristan da Cunha"
+   ],
+   "region": "west-africa",
+   "capitals": [
+    {
+     "name": "Jamestown",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -5.717916666,
+      -15.925138888
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "sh.svg",
+   "wikidata": "Q192184",
+   "sovereign": "GB",
+   "statusLabel": "territory of the United Kingdom",
+   "facts": {}
+  },
+  {
+   "id": "KN",
+   "iso3": "KNA",
+   "kind": "country",
+   "name": "Saint Kitts and Nevis",
+   "aliases": [
+    "Saint Kitts",
+    "St Kitts and Nevis",
+    "Federation of Saint Christopher and Nevis",
+    "Federation of Saint Kitts and Nevis"
+   ],
+   "region": "caribbean",
+   "capitals": [
+    {
+     "name": "Basseterre",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -62.734166666,
+      17.298333333
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "kn.svg",
+   "wikidata": "Q763",
+   "facts": {}
+  },
+  {
+   "id": "LC",
+   "iso3": "LCA",
+   "kind": "country",
+   "name": "Saint Lucia",
+   "aliases": [],
+   "region": "caribbean",
+   "capitals": [
+    {
+     "name": "Castries",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -60.989444444,
+      14.010833333
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "lc.svg",
+   "wikidata": "Q760",
+   "facts": {}
+  },
+  {
+   "id": "MF",
+   "iso3": "MAF",
+   "kind": "territory",
+   "name": "Saint Martin",
+   "aliases": [
+    "Collectivity of Saint Martin",
+    "Collectivité de Saint-Martin",
+    "Saint Martin (French part)",
+    "Overseas Collectivity of Saint Martin"
+   ],
+   "region": "caribbean",
+   "capitals": [
+    {
+     "name": "Marigot",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -63.084722222,
+      18.066666666
+     ]
+    }
+   ],
+   "borders": [
+    "SX"
+   ],
+   "flag": "mf.svg",
+   "wikidata": "Q126125",
+   "sovereign": "FR",
+   "statusLabel": "territory of France",
+   "facts": {}
+  },
+  {
+   "id": "PM",
+   "iso3": "SPM",
+   "kind": "territory",
+   "name": "Saint Pierre and Miquelon",
+   "aliases": [
+    "Collectivité territoriale de Saint-Pierre-et-Miquelon",
+    "Territorial Collectivity of Saint Pierre and Miquelon"
+   ],
+   "region": "north-america",
+   "capitals": [
+    {
+     "name": "Saint-Pierre",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -56.177777777,
+      46.777777777
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "pm.svg",
+   "wikidata": "Q34617",
+   "sovereign": "FR",
+   "statusLabel": "territory of France",
+   "facts": {}
+  },
+  {
+   "id": "VC",
+   "iso3": "VCT",
+   "kind": "country",
+   "name": "Saint Vincent and the Grenadines",
+   "aliases": [
+    "Saint Vincent"
+   ],
+   "region": "caribbean",
+   "capitals": [
+    {
+     "name": "Kingstown",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -61.22742,
+      13.15527
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "vc.svg",
+   "wikidata": "Q757",
+   "facts": {}
+  },
+  {
+   "id": "WS",
+   "iso3": "WSM",
+   "kind": "country",
+   "name": "Samoa",
+   "aliases": [
+    "Independent State of Samoa",
+    "Malo Saʻoloto Tutoʻatasi o Sāmoa",
+    "Western Samoa"
+   ],
+   "region": "pacific-islands",
+   "capitals": [
+    {
+     "name": "Apia",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -171.833333333,
+      -13.833333333
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "ws.svg",
+   "wikidata": "Q683",
+   "facts": {}
+  },
+  {
+   "id": "SM",
+   "iso3": "SMR",
+   "kind": "country",
+   "name": "San Marino",
+   "aliases": [
+    "Most Serene Republic of San Marino",
+    "Republic of San Marino",
+    "Repubblica di San Marino"
+   ],
+   "region": "southern-europe",
+   "capitals": [
+    {
+     "name": "City of San Marino",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [
+      "San Marino"
+     ],
+     "coord": [
+      12.44845,
+      43.932011111
+     ]
+    }
+   ],
+   "borders": [
+    "IT"
+   ],
+   "flag": "sm.svg",
+   "wikidata": "Q238",
+   "facts": {}
+  },
+  {
+   "id": "ST",
+   "iso3": "STP",
+   "kind": "country",
+   "name": "São Tomé and Príncipe",
+   "aliases": [
+    "Sao Tome",
+    "Democratic Republic of São Tomé and Príncipe",
+    "República Democrática de São Tomé e Príncipe"
+   ],
+   "region": "central-africa",
+   "capitals": [
+    {
+     "name": "São Tomé",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      6.728333333,
+      0.3375
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "st.svg",
+   "wikidata": "Q1039",
+   "facts": {}
+  },
+  {
+   "id": "SA",
+   "iso3": "SAU",
+   "kind": "country",
+   "name": "Saudi Arabia",
+   "aliases": [
+    "Kingdom of Saudi Arabia",
+    "Saudi",
+    "Al-Mamlakah al-‘Arabiyyah as-Su‘ūdiyyah"
+   ],
+   "region": "middle-east",
+   "capitals": [
+    {
+     "name": "Riyadh",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      46.715,
+      24.638333333
+     ]
+    }
+   ],
+   "borders": [
+    "AE",
+    "IQ",
+    "JO",
+    "KW",
+    "OM",
+    "QA",
+    "YE"
+   ],
+   "flag": "sa.svg",
+   "wikidata": "Q851",
+   "facts": {}
+  },
+  {
+   "id": "SN",
+   "iso3": "SEN",
+   "kind": "country",
+   "name": "Senegal",
+   "aliases": [
+    "Republic of Senegal",
+    "République du Sénégal"
+   ],
+   "region": "west-africa",
+   "capitals": [
+    {
+     "name": "Dakar",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -17.432,
+      14.672555555
+     ]
+    }
+   ],
+   "borders": [
+    "GM",
+    "GN",
+    "GW",
+    "ML",
+    "MR"
+   ],
+   "flag": "sn.svg",
+   "wikidata": "Q1041",
+   "facts": {}
+  },
+  {
+   "id": "RS",
+   "iso3": "SRB",
+   "kind": "country",
+   "name": "Serbia",
+   "aliases": [
+    "Republic of Serbia",
+    "Srbija",
+    "Republika Srbija"
+   ],
+   "region": "balkans",
+   "capitals": [
+    {
+     "name": "Belgrade",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      20.456944444,
+      44.817777777
+     ]
+    }
+   ],
+   "borders": [
+    "BA",
+    "BG",
+    "HR",
+    "HU",
+    "ME",
+    "MK",
+    "RO",
+    "XK"
+   ],
+   "flag": "rs.svg",
+   "wikidata": "Q403",
+   "facts": {}
+  },
+  {
+   "id": "SC",
+   "iso3": "SYC",
+   "kind": "country",
+   "name": "Seychelles",
+   "aliases": [
+    "Republic of Seychelles",
+    "Repiblik Sesel",
+    "République des Seychelles"
+   ],
+   "region": "east-africa",
+   "capitals": [
+    {
+     "name": "Victoria",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      55.454444444,
+      -4.623611111
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "sc.svg",
+   "wikidata": "Q1042",
+   "facts": {}
+  },
+  {
+   "id": "SL",
+   "iso3": "SLE",
+   "kind": "country",
+   "name": "Sierra Leone",
+   "aliases": [
+    "Republic of Sierra Leone"
+   ],
+   "region": "west-africa",
+   "capitals": [
+    {
+     "name": "Freetown",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -13.235555555,
+      8.487222222
+     ]
+    }
+   ],
+   "borders": [
+    "GN",
+    "LR"
+   ],
+   "flag": "sl.svg",
+   "wikidata": "Q1044",
+   "facts": {}
+  },
+  {
+   "id": "SG",
+   "iso3": "SGP",
+   "kind": "country",
+   "name": "Singapore",
+   "aliases": [
+    "Republic of Singapore",
+    "Singapura",
+    "Republik Singapura"
+   ],
+   "region": "southeast-asia",
+   "capitals": [
+    {
+     "name": "Singapore",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      103.8,
+      1.3
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "sg.svg",
+   "wikidata": "Q334",
+   "facts": {}
+  },
+  {
+   "id": "SX",
+   "iso3": "SXM",
+   "kind": "territory",
+   "name": "Sint Maarten",
+   "aliases": [
+    "Sint Maarten (Dutch part)",
+    "Country of Sint Maarten"
+   ],
+   "region": "caribbean",
+   "capitals": [
+    {
+     "name": "Philipsburg",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -63.043333333,
+      18.024166666
+     ]
+    }
+   ],
+   "borders": [
+    "MF"
+   ],
+   "flag": "sx.svg",
+   "wikidata": "Q26273",
+   "sovereign": "NL",
+   "statusLabel": "part of the Kingdom of the Netherlands",
+   "facts": {}
+  },
+  {
+   "id": "SK",
+   "iso3": "SVK",
+   "kind": "country",
+   "name": "Slovakia",
+   "aliases": [
+    "Slovak Republic",
+    "Slovenská republika"
+   ],
+   "region": "eastern-europe",
+   "capitals": [
+    {
+     "name": "Bratislava",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      17.1093063,
+      48.1516988
+     ]
+    }
+   ],
+   "borders": [
+    "AT",
+    "CZ",
+    "HU",
+    "PL",
+    "UA"
+   ],
+   "flag": "sk.svg",
+   "wikidata": "Q214",
+   "facts": {}
+  },
+  {
+   "id": "SI",
+   "iso3": "SVN",
+   "kind": "country",
+   "name": "Slovenia",
+   "aliases": [
+    "Republic of Slovenia",
+    "Republika Slovenija"
+   ],
+   "region": "balkans",
+   "capitals": [
+    {
+     "name": "Ljubljana",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      14.506111111,
+      46.051388888
+     ]
+    }
+   ],
+   "borders": [
+    "AT",
+    "HR",
+    "HU",
+    "IT"
+   ],
+   "flag": "si.svg",
+   "wikidata": "Q215",
+   "facts": {}
+  },
+  {
+   "id": "SB",
+   "iso3": "SLB",
+   "kind": "country",
+   "name": "Solomon Islands",
+   "aliases": [],
+   "region": "pacific-islands",
+   "capitals": [
+    {
+     "name": "Honiara",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      159.95,
+      -9.433333
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "sb.svg",
+   "wikidata": "Q685",
+   "facts": {}
+  },
+  {
+   "id": "SO",
+   "iso3": "SOM",
+   "kind": "country",
+   "name": "Somalia",
+   "aliases": [
+    "Federal Republic of Somalia",
+    "aṣ-Ṣūmāl",
+    "Jamhuuriyadda Federaalka Soomaaliya",
+    "Jumhūriyyat aṣ-Ṣūmāl al-Fiderāliyya"
+   ],
+   "region": "east-africa",
+   "capitals": [
+    {
+     "name": "Mogadishu",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      45.341944444,
+      2.039166666
+     ]
+    }
+   ],
+   "borders": [
+    "DJ",
+    "ET",
+    "KE"
+   ],
+   "flag": "so.svg",
+   "wikidata": "Q1045",
+   "facts": {}
+  },
+  {
+   "id": "ZA",
+   "iso3": "ZAF",
+   "kind": "country",
+   "name": "South Africa",
+   "aliases": [
+    "Republic of South Africa",
+    "Suid-Afrika"
+   ],
+   "region": "southern-africa",
+   "capitals": [
+    {
+     "name": "Pretoria",
+     "role": "administrative capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      28.188055555,
+      -25.746388888
+     ]
+    },
+    {
+     "name": "Cape Town",
+     "role": "legislative capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      18.423888888,
+      -33.925277777
+     ]
+    },
+    {
+     "name": "Bloemfontein",
+     "role": "judicial capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      26.216666666,
+      -29.1
+     ]
+    }
+   ],
+   "borders": [
+    "BW",
+    "LS",
+    "MZ",
+    "NA",
+    "SZ",
+    "ZW"
+   ],
+   "flag": "za.svg",
+   "wikidata": "Q258",
+   "facts": {}
+  },
+  {
+   "id": "KR",
+   "iso3": "KOR",
+   "kind": "country",
+   "name": "South Korea",
+   "aliases": [
+    "Republic of Korea",
+    "Korea, Republic of"
+   ],
+   "region": "east-asia",
+   "capitals": [
+    {
+     "name": "Seoul",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      126.99,
+      37.56
+     ]
+    }
+   ],
+   "borders": [
+    "KP"
+   ],
+   "flag": "kr.svg",
+   "wikidata": "Q884",
+   "facts": {}
+  },
+  {
+   "id": "SS",
+   "iso3": "SSD",
+   "kind": "country",
+   "name": "South Sudan",
+   "aliases": [
+    "Republic of South Sudan"
+   ],
+   "region": "east-africa",
+   "capitals": [
+    {
+     "name": "Juba",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      31.5825,
+      4.853888888
+     ]
+    }
+   ],
+   "borders": [
+    "CD",
+    "CF",
+    "ET",
+    "KE",
+    "SD",
+    "UG"
+   ],
+   "flag": "ss.svg",
+   "wikidata": "Q958",
+   "facts": {}
+  },
+  {
+   "id": "ES",
+   "iso3": "ESP",
+   "kind": "country",
+   "name": "Spain",
+   "aliases": [
+    "Kingdom of Spain",
+    "Reino de España"
+   ],
+   "region": "southern-europe",
+   "capitals": [
+    {
+     "name": "Madrid",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -3.703333333,
+      40.416944444
+     ]
+    }
+   ],
+   "borders": [
+    "AD",
+    "FR",
+    "GI",
+    "MA",
+    "PT"
+   ],
+   "flag": "es.svg",
+   "wikidata": "Q29",
+   "facts": {}
+  },
+  {
+   "id": "LK",
+   "iso3": "LKA",
+   "kind": "country",
+   "name": "Sri Lanka",
+   "aliases": [
+    "Democratic Socialist Republic of Sri Lanka",
+    "ilaṅkai"
+   ],
+   "region": "south-asia",
+   "capitals": [
+    {
+     "name": "Sri Jayawardenepura Kotte",
+     "role": "legislative capital",
+     "accepted": true,
+     "aliases": [
+      "Sri Jayewardenepura Kotte",
+      "Kotte"
+     ],
+     "coord": [
+      79.916388888,
+      6.9
+     ]
+    },
+    {
+     "name": "Colombo",
+     "role": "executive and commercial capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      79.860555555,
+      6.926666666
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "lk.svg",
+   "wikidata": "Q854",
+   "facts": {}
+  },
+  {
+   "id": "SD",
+   "iso3": "SDN",
+   "kind": "country",
+   "name": "Sudan",
+   "aliases": [
+    "Republic of the Sudan",
+    "Jumhūrīyat as-Sūdān"
+   ],
+   "region": "north-africa",
+   "capitals": [
+    {
+     "name": "Khartoum",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      32.52654,
+      15.60308
+     ]
+    }
+   ],
+   "borders": [
+    "CF",
+    "EG",
+    "ER",
+    "ET",
+    "LY",
+    "SS",
+    "TD"
+   ],
+   "flag": "sd.svg",
+   "wikidata": "Q1049",
+   "facts": {}
+  },
+  {
+   "id": "SR",
+   "iso3": "SUR",
+   "kind": "country",
+   "name": "Suriname",
+   "aliases": [
+    "Republic of Suriname",
+    "Sarnam",
+    "Sranangron",
+    "Republiek Suriname"
+   ],
+   "region": "south-america",
+   "capitals": [
+    {
+     "name": "Paramaribo",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -55.166666666,
+      5.866666666
+     ]
+    }
+   ],
+   "borders": [
+    "BR",
+    "GF",
+    "GY"
+   ],
+   "flag": "sr.svg",
+   "wikidata": "Q730",
+   "facts": {}
+  },
+  {
+   "id": "SJ",
+   "iso3": "SJM",
+   "kind": "territory",
+   "name": "Svalbard",
+   "aliases": [
+    "Svalbard and Jan Mayen",
+    "Spitsbergen",
+    "Svalbard og Jan Mayen",
+    "Svalbard and Jan Mayen Islands",
+    "Svalbard (sometimes referred to as Spitsbergen, the largest island in the archipelago)",
+    "Jan Mayen"
+   ],
+   "region": "northern-europe",
+   "capitals": [
+    {
+     "name": "Longyearbyen",
+     "role": "administrative centre",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      15.6356,
+      78.2232
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "sj.svg",
+   "wikidata": "Q842829",
+   "sovereign": "NO",
+   "statusLabel": "territory of Norway",
+   "facts": {}
+  },
+  {
+   "id": "SE",
+   "iso3": "SWE",
+   "kind": "country",
+   "name": "Sweden",
+   "aliases": [
+    "Kingdom of Sweden",
+    "Konungariket Sverige"
+   ],
+   "region": "northern-europe",
+   "capitals": [
+    {
+     "name": "Stockholm",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      18.068611111,
+      59.329444444
+     ]
+    }
+   ],
+   "borders": [
+    "FI",
+    "NO"
+   ],
+   "flag": "se.svg",
+   "wikidata": "Q34",
+   "facts": {}
+  },
+  {
+   "id": "CH",
+   "iso3": "CHE",
+   "kind": "country",
+   "name": "Switzerland",
+   "aliases": [
+    "Swiss Confederation",
+    "Schweiz",
+    "Suisse",
+    "Svizzera",
+    "Svizra"
+   ],
+   "region": "western-europe",
+   "capitals": [
+    {
+     "name": "Bern",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      7.44743,
+      46.94798
+     ]
+    }
+   ],
+   "borders": [
+    "AT",
+    "DE",
+    "FR",
+    "IT",
+    "LI"
+   ],
+   "flag": "ch.svg",
+   "wikidata": "Q39",
+   "facts": {}
+  },
+  {
+   "id": "SY",
+   "iso3": "SYR",
+   "kind": "country",
+   "name": "Syria",
+   "aliases": [
+    "Syrian Arab Republic",
+    "Al-Jumhūrīyah Al-ʻArabīyah As-Sūrīyah"
+   ],
+   "region": "middle-east",
+   "capitals": [
+    {
+     "name": "Damascus",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      36.291944444,
+      33.513055555
+     ]
+    }
+   ],
+   "borders": [
+    "IL",
+    "IQ",
+    "JO",
+    "LB",
+    "TR"
+   ],
+   "flag": "sy.svg",
+   "wikidata": "Q858",
+   "facts": {}
+  },
+  {
+   "id": "TW",
+   "iso3": "TWN",
+   "kind": "country",
+   "name": "Taiwan",
+   "aliases": [
+    "Republic of China",
+    "Republic of China (Taiwan)",
+    "Zhōnghuá Mínguó",
+    "Chinese Taipei"
+   ],
+   "region": "east-asia",
+   "capitals": [
+    {
+     "name": "Taipei",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      121.5625,
+      25.0375
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "tw.svg",
+   "wikidata": "Q865",
+   "facts": {}
+  },
+  {
+   "id": "TJ",
+   "iso3": "TJK",
+   "kind": "country",
+   "name": "Tajikistan",
+   "aliases": [
+    "Republic of Tajikistan",
+    "Toçikiston",
+    "Çumhuriyi Toçikiston"
+   ],
+   "region": "caucasus-central-asia",
+   "capitals": [
+    {
+     "name": "Dushanbe",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      68.786388888,
+      38.573055555
+     ]
+    }
+   ],
+   "borders": [
+    "AF",
+    "CN",
+    "KG",
+    "UZ"
+   ],
+   "flag": "tj.svg",
+   "wikidata": "Q863",
+   "facts": {}
+  },
+  {
+   "id": "TZ",
+   "iso3": "TZA",
+   "kind": "country",
+   "name": "Tanzania",
+   "aliases": [
+    "United Republic of Tanzania",
+    "Tanzania, United Republic of",
+    "Jamhuri ya Muungano wa Tanzania"
+   ],
+   "region": "east-africa",
+   "capitals": [
+    {
+     "name": "Dodoma",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      35.746,
+      -6.1835
+     ]
+    }
+   ],
+   "borders": [
+    "BI",
+    "CD",
+    "KE",
+    "MW",
+    "MZ",
+    "RW",
+    "UG",
+    "ZM"
+   ],
+   "flag": "tz.svg",
+   "wikidata": "Q924",
+   "facts": {}
+  },
+  {
+   "id": "TH",
+   "iso3": "THA",
+   "kind": "country",
+   "name": "Thailand",
+   "aliases": [
+    "Kingdom of Thailand",
+    "Prathet",
+    "Thai",
+    "Ratcha Anachak Thai"
+   ],
+   "region": "southeast-asia",
+   "capitals": [
+    {
+     "name": "Bangkok",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      100.516666666,
+      13.75
+     ]
+    }
+   ],
+   "borders": [
+    "KH",
+    "LA",
+    "MM",
+    "MY"
+   ],
+   "flag": "th.svg",
+   "wikidata": "Q869",
+   "facts": {}
+  },
+  {
+   "id": "TL",
+   "iso3": "TLS",
+   "kind": "country",
+   "name": "Timor-Leste",
+   "aliases": [
+    "East Timor",
+    "Democratic Republic of Timor-Leste",
+    "Timor",
+    "República Democrática de Timor-Leste",
+    "Repúblika Demokrátika Timór-Leste",
+    "Timór Lorosa'e"
+   ],
+   "region": "southeast-asia",
+   "capitals": [
+    {
+     "name": "Dili",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      125.578333333,
+      -8.553611111
+     ]
+    }
+   ],
+   "borders": [
+    "ID"
+   ],
+   "flag": "tl.svg",
+   "wikidata": "Q574",
+   "facts": {}
+  },
+  {
+   "id": "TG",
+   "iso3": "TGO",
+   "kind": "country",
+   "name": "Togo",
+   "aliases": [
+    "Togolese Republic",
+    "Togolese",
+    "République Togolaise"
+   ],
+   "region": "west-africa",
+   "capitals": [
+    {
+     "name": "Lomé",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      1.215833333,
+      6.13
+     ]
+    }
+   ],
+   "borders": [
+    "BF",
+    "BJ",
+    "GH"
+   ],
+   "flag": "tg.svg",
+   "wikidata": "Q945",
+   "facts": {}
+  },
+  {
+   "id": "TK",
+   "iso3": "TKL",
+   "kind": "territory",
+   "name": "Tokelau",
+   "aliases": [],
+   "region": "pacific-islands",
+   "capitals": [],
+   "borders": [],
+   "flag": "tk.svg",
+   "wikidata": "Q36823",
+   "sovereign": "NZ",
+   "statusLabel": "territory of New Zealand",
+   "facts": {}
+  },
+  {
+   "id": "TO",
+   "iso3": "TON",
+   "kind": "country",
+   "name": "Tonga",
+   "aliases": [
+    "Kingdom of Tonga"
+   ],
+   "region": "pacific-islands",
+   "capitals": [
+    {
+     "name": "Nukuʻalofa",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [
+      "Nuku'alofa"
+     ],
+     "coord": [
+      -175.201808,
+      -21.1343401
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "to.svg",
+   "wikidata": "Q678",
+   "facts": {}
+  },
+  {
+   "id": "TT",
+   "iso3": "TTO",
+   "kind": "country",
+   "name": "Trinidad and Tobago",
+   "aliases": [
+    "Trinidad",
+    "Republic of Trinidad and Tobago"
+   ],
+   "region": "caribbean",
+   "capitals": [
+    {
+     "name": "Port of Spain",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -61.516666666,
+      10.666666666
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "tt.svg",
+   "wikidata": "Q754",
+   "facts": {}
+  },
+  {
+   "id": "TN",
+   "iso3": "TUN",
+   "kind": "country",
+   "name": "Tunisia",
+   "aliases": [
+    "Tunisian Republic",
+    "Republic of Tunisia",
+    "al-Jumhūriyyah at-Tūnisiyyah"
+   ],
+   "region": "north-africa",
+   "capitals": [
+    {
+     "name": "Tunis",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      10.18,
+      36.800833333
+     ]
+    }
+   ],
+   "borders": [
+    "DZ",
+    "LY"
+   ],
+   "flag": "tn.svg",
+   "wikidata": "Q948",
+   "facts": {}
+  },
+  {
+   "id": "TR",
+   "iso3": "TUR",
+   "kind": "country",
+   "name": "Turkey",
+   "aliases": [
+    "Türkiye",
+    "Republic of Türkiye",
+    "Republic of Turkey",
+    "Türkiye Cumhuriyeti"
+   ],
+   "region": "middle-east",
+   "capitals": [
+    {
+     "name": "Ankara",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      32.83869,
+      39.93576
+     ]
+    }
+   ],
+   "borders": [
+    "AM",
+    "AZ",
+    "BG",
+    "GE",
+    "GR",
+    "IQ",
+    "IR",
+    "SY"
+   ],
+   "flag": "tr.svg",
+   "wikidata": "Q43",
+   "facts": {}
+  },
+  {
+   "id": "TM",
+   "iso3": "TKM",
+   "kind": "country",
+   "name": "Turkmenistan",
+   "aliases": [],
+   "region": "caucasus-central-asia",
+   "capitals": [
+    {
+     "name": "Ashgabat",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      58.383333333,
+      37.95
+     ]
+    }
+   ],
+   "borders": [
+    "AF",
+    "IR",
+    "KZ",
+    "UZ"
+   ],
+   "flag": "tm.svg",
+   "wikidata": "Q874",
+   "facts": {}
+  },
+  {
+   "id": "TC",
+   "iso3": "TCA",
+   "kind": "territory",
+   "name": "Turks and Caicos Islands",
+   "aliases": [],
+   "region": "caribbean",
+   "capitals": [
+    {
+     "name": "Cockburn Town",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [
+      "Grand Turk"
+     ],
+     "coord": [
+      -71.141388888,
+      21.460277777
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "tc.svg",
+   "wikidata": "Q18221",
+   "sovereign": "GB",
+   "statusLabel": "territory of the United Kingdom",
+   "facts": {}
+  },
+  {
+   "id": "TV",
+   "iso3": "TUV",
+   "kind": "country",
+   "name": "Tuvalu",
+   "aliases": [],
+   "region": "pacific-islands",
+   "capitals": [
+    {
+     "name": "Funafuti",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      179.117361111,
+      -8.504777777
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "tv.svg",
+   "wikidata": "Q672",
+   "facts": {}
+  },
+  {
+   "id": "UG",
+   "iso3": "UGA",
+   "kind": "country",
+   "name": "Uganda",
+   "aliases": [
+    "Republic of Uganda",
+    "Jamhuri ya Uganda"
+   ],
+   "region": "east-africa",
+   "capitals": [
+    {
+     "name": "Kampala",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      32.581111111,
+      0.313611111
+     ]
+    }
+   ],
+   "borders": [
+    "CD",
+    "KE",
+    "RW",
+    "SS",
+    "TZ"
+   ],
+   "flag": "ug.svg",
+   "wikidata": "Q1036",
+   "facts": {}
+  },
+  {
+   "id": "UA",
+   "iso3": "UKR",
+   "kind": "country",
+   "name": "Ukraine",
+   "aliases": [
+    "Ukrayina"
+   ],
+   "region": "eastern-europe",
+   "capitals": [
+    {
+     "name": "Kyiv",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      30.523611111,
+      50.45
+     ]
+    }
+   ],
+   "borders": [
+    "BY",
+    "HU",
+    "MD",
+    "PL",
+    "RO",
+    "RU",
+    "SK"
+   ],
+   "flag": "ua.svg",
+   "wikidata": "Q212",
+   "facts": {}
+  },
+  {
+   "id": "AE",
+   "iso3": "ARE",
+   "kind": "country",
+   "name": "United Arab Emirates",
+   "aliases": [
+    "UAE",
+    "Emirates"
+   ],
+   "region": "middle-east",
+   "capitals": [
+    {
+     "name": "Abu Dhabi",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      54.396944444,
+      24.451111111
+     ]
+    }
+   ],
+   "borders": [
+    "OM",
+    "SA"
+   ],
+   "flag": "ae.svg",
+   "wikidata": "Q878",
+   "facts": {}
+  },
+  {
+   "id": "GB",
+   "iso3": "GBR",
+   "kind": "country",
+   "name": "United Kingdom",
+   "aliases": [
+    "UK",
+    "Great Britain",
+    "Britain",
+    "United Kingdom of Great Britain and Northern Ireland"
+   ],
+   "region": "western-europe",
+   "capitals": [
+    {
+     "name": "London",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -0.1275,
+      51.507222222
+     ]
+    }
+   ],
+   "borders": [
+    "IE"
+   ],
+   "flag": "gb.svg",
+   "wikidata": "Q145",
+   "facts": {}
+  },
+  {
+   "id": "US",
+   "iso3": "USA",
+   "kind": "country",
+   "name": "United States",
+   "aliases": [
+    "USA",
+    "United States of America",
+    "America",
+    "the United States of America"
+   ],
+   "region": "north-america",
+   "capitals": [
+    {
+     "name": "Washington, D.C.",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -77.036666666,
+      38.895
+     ]
+    }
+   ],
+   "borders": [
+    "CA",
+    "MX"
+   ],
+   "flag": "us.svg",
+   "wikidata": "Q30",
+   "facts": {}
+  },
+  {
+   "id": "UY",
+   "iso3": "URY",
+   "kind": "country",
+   "name": "Uruguay",
+   "aliases": [
+    "Oriental Republic of Uruguay",
+    "República Oriental del Uruguay"
+   ],
+   "region": "south-america",
+   "capitals": [
+    {
+     "name": "Montevideo",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -56.191311111,
+      -34.905916666
+     ]
+    }
+   ],
+   "borders": [
+    "AR",
+    "BR"
+   ],
+   "flag": "uy.svg",
+   "wikidata": "Q77",
+   "facts": {}
+  },
+  {
+   "id": "VI",
+   "iso3": "VIR",
+   "kind": "territory",
+   "name": "US Virgin Islands",
+   "aliases": [
+    "United States Virgin Islands",
+    "Virgin Islands of the United States",
+    "Virgin Islands, U.S."
+   ],
+   "region": "caribbean",
+   "capitals": [
+    {
+     "name": "Charlotte Amalie",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -64.95,
+      18.35
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "vi.svg",
+   "wikidata": "Q11703",
+   "sovereign": "US",
+   "statusLabel": "territory of the United States",
+   "facts": {}
+  },
+  {
+   "id": "UZ",
+   "iso3": "UZB",
+   "kind": "country",
+   "name": "Uzbekistan",
+   "aliases": [
+    "Republic of Uzbekistan",
+    "O‘zbekiston Respublikasi"
+   ],
+   "region": "caucasus-central-asia",
+   "capitals": [
+    {
+     "name": "Tashkent",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      69.279722222,
+      41.311111111
+     ]
+    }
+   ],
+   "borders": [
+    "AF",
+    "KG",
+    "KZ",
+    "TJ",
+    "TM"
+   ],
+   "flag": "uz.svg",
+   "wikidata": "Q265",
+   "facts": {}
+  },
+  {
+   "id": "VU",
+   "iso3": "VUT",
+   "kind": "country",
+   "name": "Vanuatu",
+   "aliases": [
+    "Republic of Vanuatu",
+    "Ripablik blong Vanuatu",
+    "République de Vanuatu"
+   ],
+   "region": "pacific-islands",
+   "capitals": [
+    {
+     "name": "Port Vila",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      168.316667,
+      -17.73333
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "vu.svg",
+   "wikidata": "Q686",
+   "facts": {}
+  },
+  {
+   "id": "VA",
+   "iso3": "VAT",
+   "kind": "country",
+   "name": "Vatican City",
+   "aliases": [
+    "Holy See",
+    "Vatican",
+    "Vatican City State",
+    "Holy See (Vatican City State)",
+    "Stato della Città del Vaticano",
+    "Holy See (Vatican City)",
+    "The Holy See (Vatican City State)"
+   ],
+   "region": "southern-europe",
+   "capitals": [
+    {
+     "name": "Vatican City",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      12.453,
+      41.904
+     ]
+    }
+   ],
+   "borders": [
+    "IT"
+   ],
+   "flag": "va.svg",
+   "wikidata": "Q237",
+   "facts": {}
+  },
+  {
+   "id": "VE",
+   "iso3": "VEN",
+   "kind": "country",
+   "name": "Venezuela",
+   "aliases": [
+    "Bolivarian Republic of Venezuela",
+    "Venezuela, Bolivarian Republic of",
+    "República Bolivariana de Venezuela"
+   ],
+   "region": "south-america",
+   "capitals": [
+    {
+     "name": "Caracas",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -66.914444444,
+      10.506111111
+     ]
+    }
+   ],
+   "borders": [
+    "BR",
+    "CO",
+    "GY"
+   ],
+   "flag": "ve.svg",
+   "wikidata": "Q717",
+   "facts": {}
+  },
+  {
+   "id": "VN",
+   "iso3": "VNM",
+   "kind": "country",
+   "name": "Vietnam",
+   "aliases": [
+    "Socialist Republic of Vietnam",
+    "Cộng hòa Xã hội chủ nghĩa Việt Nam",
+    "Viet Nam"
+   ],
+   "region": "southeast-asia",
+   "capitals": [
+    {
+     "name": "Hanoi",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      105.84117,
+      21.0245
+     ]
+    }
+   ],
+   "borders": [
+    "CN",
+    "KH",
+    "LA"
+   ],
+   "flag": "vn.svg",
+   "wikidata": "Q881",
+   "facts": {}
+  },
+  {
+   "id": "WF",
+   "iso3": "WLF",
+   "kind": "territory",
+   "name": "Wallis and Futuna",
+   "aliases": [
+    "Territory of the Wallis and Futuna Islands",
+    "Territoire des îles Wallis et Futuna"
+   ],
+   "region": "pacific-islands",
+   "capitals": [
+    {
+     "name": "Mata-Utu",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      -176.1737,
+      -13.2827
+     ]
+    }
+   ],
+   "borders": [],
+   "flag": "wf.svg",
+   "wikidata": "Q35555",
+   "sovereign": "FR",
+   "statusLabel": "territory of France",
+   "facts": {}
+  },
+  {
+   "id": "EH",
+   "iso3": "ESH",
+   "kind": "territory",
+   "name": "Western Sahara",
+   "aliases": [
+    "Sahrawi Arab Democratic Republic",
+    "Taneẓroft Tutrimt"
+   ],
+   "region": "north-africa",
+   "capitals": [
+    {
+     "name": "Laayoune",
+     "role": "largest city (administered by Morocco)",
+     "accepted": false,
+     "aliases": [
+      "El Aaiún",
+      "El Aaiun"
+     ],
+     "coord": [
+      -13.2028,
+      27.1536
+     ]
+    }
+   ],
+   "borders": [
+    "DZ",
+    "MA",
+    "MR"
+   ],
+   "flag": "eh.svg",
+   "wikidata": "Q6250",
+   "statusLabel": "disputed territory",
+   "facts": {}
+  },
+  {
+   "id": "YE",
+   "iso3": "YEM",
+   "kind": "country",
+   "name": "Yemen",
+   "aliases": [
+    "Republic of Yemen",
+    "Yemeni Republic",
+    "al-Jumhūriyyah al-Yamaniyyah"
+   ],
+   "region": "middle-east",
+   "capitals": [
+    {
+     "name": "Sanaa",
+     "role": "constitutional capital",
+     "accepted": true,
+     "aliases": [
+      "Sana"
+     ],
+     "coord": [
+      44.2,
+      15.35
+     ]
+    },
+    {
+     "name": "Aden",
+     "role": "temporary seat of government",
+     "accepted": false,
+     "aliases": [],
+     "coord": [
+      45.033333333,
+      12.8
+     ]
+    }
+   ],
+   "borders": [
+    "OM",
+    "SA"
+   ],
+   "flag": "ye.svg",
+   "wikidata": "Q805",
+   "facts": {}
+  },
+  {
+   "id": "ZM",
+   "iso3": "ZMB",
+   "kind": "country",
+   "name": "Zambia",
+   "aliases": [
+    "Republic of Zambia"
+   ],
+   "region": "southern-africa",
+   "capitals": [
+    {
+     "name": "Lusaka",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      28.283333333,
+      -15.416666666
+     ]
+    }
+   ],
+   "borders": [
+    "AO",
+    "BW",
+    "CD",
+    "MW",
+    "MZ",
+    "NA",
+    "TZ",
+    "ZW"
+   ],
+   "flag": "zm.svg",
+   "wikidata": "Q953",
+   "facts": {}
+  },
+  {
+   "id": "ZW",
+   "iso3": "ZWE",
+   "kind": "country",
+   "name": "Zimbabwe",
+   "aliases": [
+    "Republic of Zimbabwe",
+    "Rhodesia"
+   ],
+   "region": "southern-africa",
+   "capitals": [
+    {
+     "name": "Harare",
+     "role": "capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      31.052222222,
+      -17.829166666
+     ]
+    }
+   ],
+   "borders": [
+    "BW",
+    "MZ",
+    "ZA",
+    "ZM"
+   ],
+   "flag": "zw.svg",
+   "wikidata": "Q954",
+   "facts": {}
+  }
+ ]
+}
