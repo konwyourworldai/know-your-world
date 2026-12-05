@@ -11,6 +11,8 @@ import { useSize } from './useSize';
 
 export interface WorldMapHandle {
   zoomTo(id: string): void;
+  /** Zoom to a lon/lat box: [west, south, east, north]. */
+  zoomToBox(box: [number, number, number, number], bottomInset?: number): void;
   reset(): void;
 }
 
@@ -20,13 +22,19 @@ interface Props {
   related?: string[];
   onSelect(id: string | null): void;
   handle?: Ref<WorldMapHandle>;
+  /** Ids drawn in gold (in addition to `selected`). */
+  highlight?: Set<string>;
+  /** Custom fill per id (e.g. a shade per region); undefined = default land colour. */
+  fillOf?(id: string): string | undefined;
+  /** Show dots for countries too small to see (default true). */
+  showDots?: boolean;
 }
 
 const SMALL_PX = 7; // shapes smaller than this on screen get a dot
 const HIT_PX = 22; // tap radius for dots (44px diameter)
 const MAX_ZOOM = 80;
 
-export function WorldMap({ world, selected, related = [], onSelect, handle }: Props) {
+export function WorldMap({ world, selected, related = [], onSelect, handle, highlight, fillOf, showDots = true }: Props) {
   const [ref, { width, height }] = useSize<HTMLDivElement>();
   const svgRef = useRef<SVGSVGElement>(null);
   const zoomRef = useRef<ZoomBehavior<SVGSVGElement, unknown> | null>(null);
@@ -51,7 +59,7 @@ export function WorldMap({ world, selected, related = [], onSelect, handle }: Pr
       return { id, d: path(s) ?? '', size, anchor, bounds: b };
     });
     const extent = path.bounds({ type: 'Sphere' });
-    return { sphere: path({ type: 'Sphere' }) ?? '', items, byId: new Map(items.map((i) => [i.id, i])), extent };
+    return { sphere: path({ type: 'Sphere' }) ?? '', items, byId: new Map(items.map((i) => [i.id, i])), extent, projection };
   }, [world, width, height]);
 
   useEffect(() => {
@@ -84,13 +92,31 @@ export function WorldMap({ world, selected, related = [], onSelect, handle }: Pr
       const next = zoomIdentity.translate(width / 2, height / 2).scale(Math.max(1, k)).translate(-cx, -cy);
       select(svg).transition().duration(600).call(zoomRef.current.transform, next);
     },
+    zoomToBox([w, south, e, north], bottomInset = 0) {
+      const svg = svgRef.current;
+      if (!geo || !svg || !zoomRef.current) return;
+      const pts: [number, number][] = [];
+      for (let i = 0; i <= 10; i++) {
+        const lon = w + ((e - w) * i) / 10;
+        const lat = south + ((north - south) * i) / 10;
+        pts.push([lon, south], [lon, north], [w, lat], [e, lat]);
+      }
+      const xy = pts.map((p) => geo.projection(p)!).filter(Boolean);
+      const xs = xy.map((p) => p[0]);
+      const ys = xy.map((p) => p[1]);
+      const [x0, x1, y0, y1] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
+      const visH = height - bottomInset; // area not covered by a bottom sheet
+      const k = Math.min(MAX_ZOOM, 0.95 / Math.max((x1 - x0) / width, (y1 - y0) / visH));
+      const next = zoomIdentity.translate(width / 2, visH / 2).scale(Math.max(1, k)).translate(-(x0 + x1) / 2, -(y0 + y1) / 2);
+      select(svg).transition().duration(700).call(zoomRef.current.transform, next);
+    },
     reset() {
       if (svgRef.current && zoomRef.current) select(svgRef.current).transition().duration(500).call(zoomRef.current.transform, zoomIdentity);
     },
   }));
 
   const rel = useMemo(() => new Set(related), [related]);
-  const dots = geo ? geo.items.filter((i) => i.size * t.k < SMALL_PX) : [];
+  const dots = geo && showDots ? geo.items.filter((i) => i.size * t.k < SMALL_PX) : [];
 
   function handleClick(e: React.MouseEvent<SVGSVGElement>) {
     if (!geo) return;
@@ -125,7 +151,8 @@ export function WorldMap({ world, selected, related = [], onSelect, handle }: Pr
                 key={i.id}
                 d={i.d}
                 data-id={i.id}
-                className={`land ${i.id === selected ? 'focus' : rel.has(i.id) ? 'related' : ''}`}
+                className={`land ${i.id === selected || highlight?.has(i.id) ? 'focus' : rel.has(i.id) ? 'related' : ''}`}
+                style={fillOf && !(i.id === selected || highlight?.has(i.id)) ? { fill: fillOf(i.id) } : undefined}
               />
             ))}
             {dots.map((d) => (
@@ -134,7 +161,7 @@ export function WorldMap({ world, selected, related = [], onSelect, handle }: Pr
                 cx={d.anchor[0]}
                 cy={d.anchor[1]}
                 r={(d.id === selected ? 5 : 3) / t.k}
-                className={`dot ${d.id === selected ? 'focus' : ''}`}
+                className={`dot ${d.id === selected || highlight?.has(d.id) ? 'focus' : ''}`}
               />
             ))}
           </g>

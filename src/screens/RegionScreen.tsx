@@ -7,7 +7,7 @@ export function RegionScreen({ id }: { id: string }) {
   return (
     <div className="screen stack">
       <div className="topbar">
-        <a className="back" href={href()} aria-label="Back">‹</a>
+        <a className="back" href={href('continent', region.continent)} aria-label="Back">‹</a>
         <span className="chip">{region.continent} · {region.name}</span>
       </div>
       <h1>{region.name}</h1>

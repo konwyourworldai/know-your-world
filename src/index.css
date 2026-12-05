@@ -146,3 +146,10 @@ button.pill { border: 0; color: var(--text); font: inherit; cursor: pointer; min
 .study-card { flex: 0 0 100%; min-width: 0; scroll-snap-align: start; padding: 0 16px; }
 .card-nav { display: flex; justify-content: space-between; gap: 12px; margin-top: 16px; }
 .card-nav .btn { flex: 1; }
+.sheet.compact { max-height: 45%; gap: 10px; }
+.pill.big { min-height: 44px; padding: 8px 16px; border: 0; color: var(--text); font: inherit; font-weight: 600; cursor: pointer; }
+.map-back {
+  position: absolute; top: calc(12px + env(safe-area-inset-top, 0px)); left: 12px; min-height: 44px; padding: 0 16px;
+  display: inline-flex; align-items: center; border-radius: 999px; background: var(--card); color: var(--gold);
+  font-family: Oswald, sans-serif; text-transform: uppercase; text-decoration: none; letter-spacing: 0.05em;
+}

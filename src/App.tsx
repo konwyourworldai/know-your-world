@@ -1,5 +1,5 @@
 import { useRoute } from './lib/router';
-import { Home } from './screens/Home';
+import { MapHome } from './screens/MapHome';
 import { RegionScreen } from './screens/RegionScreen';
 import { CountryScreen } from './screens/CountryScreen';
 import { CardsScreen } from './screens/CardsScreen';
@@ -16,7 +16,8 @@ export default function App() {
   else if (page === 'explore') {
     screen = <ExploreScreen />;
     tab = 'explore';
-  } else screen = <Home />;
+  } else if (page === 'continent' && id) screen = <MapHome continent={id} />;
+  else screen = <MapHome />;
   return (
     <>
       <main className="app-main">{screen}</main>
