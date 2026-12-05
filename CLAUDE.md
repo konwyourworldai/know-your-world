@@ -26,7 +26,7 @@
 
 ## Phases
 1. ✅ Setup, data, content check, decisions approved
-2. Map + study (cards, explore)
+2. ✅ Map + study: cards (src/screens/CardsScreen.tsx, globe src/map/GlobeView.tsx) and Explore (src/map/WorldMap.tsx: dots + nearest-tap for small countries)
 3. Quiz + FSRS spaced repetition + region tests
 4. Streak, XP, progress, backup/restore
 5. PWA offline + install + sharing
