@@ -166,7 +166,10 @@ button.pill { border: 0; color: var(--text); font: inherit; cursor: pointer; min
 .learn-screen .card-scroller .study-card { display: flex; flex-direction: column; }
 .learn-screen .card-nav { margin-top: 12px; }
 .app-main.fixed { min-height: 0; padding-bottom: 0; }
-.map-label { fill: var(--text); stroke: rgba(30, 42, 34, 0.85); paint-order: stroke; font-family: Inter, sans-serif; font-weight: 600; pointer-events: none; dominant-baseline: middle; }
+.map-label { fill: var(--text); stroke: rgba(30, 42, 34, 0.9); stroke-width: 3px; stroke-linejoin: round; paint-order: stroke; font-family: Inter, sans-serif; font-weight: 700; font-size: 13px; pointer-events: none; dominant-baseline: middle; }
+.capital-label { fill: var(--gold); stroke: rgba(30, 42, 34, 0.9); stroke-width: 3px; stroke-linejoin: round; paint-order: stroke; font-family: Inter, sans-serif; font-weight: 500; font-size: 12px; pointer-events: none; dominant-baseline: middle; }
+.capital-dot { fill: var(--gold); stroke: var(--bg); stroke-width: 0.8; vector-effect: non-scaling-stroke; pointer-events: none; }
+.small-ring { fill: none; stroke: var(--text); stroke-opacity: 0.55; stroke-width: 1.2; vector-effect: non-scaling-stroke; pointer-events: none; }
 .capital circle { fill: var(--gold); stroke: var(--bg); stroke-width: 0.5; vector-effect: non-scaling-stroke; pointer-events: none; }
 .capital text { fill: var(--gold); stroke: rgba(30, 42, 34, 0.85); paint-order: stroke; font-family: Inter, sans-serif; pointer-events: none; }
 .worldmap .land.mastered { fill: #a5843f; }

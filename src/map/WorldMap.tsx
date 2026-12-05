@@ -48,15 +48,20 @@ interface Props {
   labels?: MapLabel[];
   /** Capitals drawn as gold dots, with their name when zoomed in far enough. */
   capitals?: CapitalMark[];
+  /** A tiny country: taps close to it select it (the country being asked in a quiz). */
+  preferId?: string | null;
+  /** Tiny countries that get a ring around them so they can be found. */
+  ringIds?: Set<string>;
 }
 
-const SMALL_PX = 7; // shapes smaller than this on screen get a dot
+const SMALL_PX = 8; // shapes smaller than this on screen get a dot
 const HIT_PX = 22; // tap radius for dots (44px diameter)
 const MAX_ZOOM = 80;
 const LABEL_PX = 26; // a country needs this many pixels before its name is written on it
-const CAPITAL_LABEL_PX = 70;
+const CAPITAL_LABEL_PX = 45;
+const TINY_HIT_PX = 26;
 
-export function WorldMap({ world, selected, related = [], onSelect, handle, highlight, fillOf, showDots = true, classOf, labels, capitals }: Props) {
+export function WorldMap({ world, selected, related = [], onSelect, handle, highlight, fillOf, showDots = true, classOf, labels, capitals, preferId, ringIds }: Props) {
   const [ref, { width, height }] = useSize<HTMLDivElement>();
   const svgRef = useRef<SVGSVGElement>(null);
   const zoomRef = useRef<ZoomBehavior<SVGSVGElement, unknown> | null>(null);
@@ -158,6 +163,53 @@ export function WorldMap({ world, selected, related = [], onSelect, handle, high
   }));
 
   const rel = useMemo(() => new Set(related), [related]);
+
+  // Labels are placed on screen, biggest countries first; a label that would overlap one already
+  // placed is left out (zoom in to see it). Capital names come after all country names.
+  const placed = useMemo(() => {
+    if (!geo) return [];
+    const boxes: [number, number, number, number][] = [];
+    const out: { key: string; text: string; x: number; y: number; anchor: 'start' | 'middle'; capital: boolean }[] = [];
+    const fits = (x0: number, y0: number, x1: number, y1: number) =>
+      x1 > 0 && x0 < width && y1 > 0 && y0 < height && !boxes.some((b) => x0 < b[2] && x1 > b[0] && y0 < b[3] && y1 > b[1]);
+    const textW = (s: string, px: number) => s.length * px * 0.56 + 4;
+    const country = [...(labels ?? [])]
+      .map((l) => ({ l, it: geo.byId.get(l.id) }))
+      .filter((x) => x.it)
+      .sort((a, b) => Number(!!b.l.always) - Number(!!a.l.always) || b.it!.size - a.it!.size);
+    for (const { l, it } of country) {
+      const px = it!.size * t.k;
+      const small = px < SMALL_PX * 2;
+      if (!l.always && px < LABEL_PX && !(small && t.k >= 2.5)) continue;
+      const [ax, ay] = t.apply(it!.anchor);
+      const w = textW(l.text, 13);
+      const x = small ? ax + 8 : ax;
+      const x0 = small ? x - 2 : x - w / 2;
+      if (!l.always && !fits(x0, ay - 9, x0 + w, ay + 9)) continue;
+      boxes.push([x0, ay - 9, x0 + w, ay + 9]);
+      out.push({ key: 'l' + l.id, text: l.text, x, y: ay, anchor: small ? 'start' : 'middle', capital: false });
+    }
+    const caps = [...(capitals ?? [])]
+      .filter((c) => c.name)
+      .map((c) => ({ c, it: geo.byId.get(c.id), pt: geo.projection(c.coord) }))
+      .filter((x) => x.it && x.pt)
+      .sort((a, b) => b.it!.size - a.it!.size);
+    for (const { c, it, pt } of caps) {
+      if (it!.size * t.k < CAPITAL_LABEL_PX && t.k < 4) continue;
+      const [cx, cy] = t.apply(pt!);
+      const w = textW(c.name, 12);
+      // try right of the dot, then left, above and below
+      const spots: [number, number][] = [[cx + 5, cy], [cx - 5 - w, cy], [cx - w / 2, cy - 13], [cx - w / 2, cy + 13]];
+      const spot = spots.find(([x, y]) => fits(x - 2, y - 8, x + w, y + 8));
+      if (!spot) continue;
+      boxes.push([spot[0] - 2, spot[1] - 8, spot[0] + w, spot[1] + 8]);
+      out.push({ key: 'c' + c.id + c.name, text: c.name, x: spot[0], y: spot[1], anchor: 'start', capital: true });
+    }
+    return out;
+  }, [geo, labels, capitals, t, width, height]);
+
+  // Rings around tiny countries in play (like Liechtenstein), so you can see where to tap.
+  const rings = geo && ringIds ? [...ringIds].map((id) => geo.byId.get(id)).filter((i) => i && i.size * t.k < SMALL_PX * 1.5) as NonNullable<ReturnType<typeof geo.byId.get>>[] : [];
   const dots = geo && showDots ? geo.items.filter((i) => i.size * t.k < SMALL_PX) : [];
 
   function handleClick(e: React.MouseEvent<SVGSVGElement>) {
@@ -179,6 +231,15 @@ export function WorldMap({ world, selected, related = [], onSelect, handle, high
       }
     }
     if (!best) best = landId;
+    // A tap close to a tiny country counts as that country: Liechtenstein or Monaco is only a few
+    // pixels wide, and the quiz should test knowing where it is, not finger precision.
+    if (preferId && best !== preferId) {
+      const it = geo.byId.get(preferId);
+      if (it && it.size * t.k < SMALL_PX * 2) {
+        const [x, y] = t.apply(it.anchor);
+        if (Math.hypot(x - sx, y - sy) <= TINY_HIT_PX) best = preferId;
+      }
+    }
     onSelect(best);
   }
 
@@ -207,41 +268,18 @@ export function WorldMap({ world, selected, related = [], onSelect, handle, high
               />
             ))}
             {capitals?.map((c) => {
-              const it = geo.byId.get(c.id);
               const pt = geo.projection(c.coord);
-              if (!it || !pt) return null;
-              const showName = it.size * t.k >= CAPITAL_LABEL_PX;
-              return (
-                <g key={c.id + c.name} className="capital">
-                  <circle cx={pt[0]} cy={pt[1]} r={2.6 / t.k} />
-                  {showName && (
-                    <text x={pt[0] + 4 / t.k} y={pt[1] + 3.5 / t.k} fontSize={10 / t.k} strokeWidth={3 / t.k}>{c.name}</text>
-                  )}
-                </g>
-              );
+              return pt ? <circle key={'c' + c.id + c.name} className="capital-dot" cx={pt[0]} cy={pt[1]} r={2.6 / t.k} /> : null;
             })}
-            {labels?.map((l) => {
-              const it = geo.byId.get(l.id);
-              if (!it) return null;
-              const px = it.size * t.k;
-              const small = px < SMALL_PX;
-              // big enough to hold its name, or a tiny country drawn as a dot once zoomed in a little
-              if (!l.always && px < LABEL_PX && !(small && t.k >= 3)) return null;
-              return (
-                <text
-                  key={l.id}
-                  className="map-label"
-                  x={it.anchor[0] + (small ? 5 / t.k : 0)}
-                  y={it.anchor[1] - (small ? 4 / t.k : 0)}
-                  textAnchor={small ? 'start' : 'middle'}
-                  fontSize={11.5 / t.k}
-                  strokeWidth={3 / t.k}
-                >
-                  {l.text}
-                </text>
-              );
-            })}
+            {rings.map((r) => (
+              <circle key={"r" + r.id} data-ring={r.id} className="small-ring" cx={r.anchor[0]} cy={r.anchor[1]} r={9 / t.k} />
+            ))}
           </g>
+          {placed.map((l) => (
+            <text key={l.key} className={l.capital ? 'capital-label' : 'map-label'} x={l.x} y={l.y} textAnchor={l.anchor}>
+              {l.text}
+            </text>
+          ))}
         </svg>
       )}
     </div>

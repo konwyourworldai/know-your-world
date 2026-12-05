@@ -198,6 +198,8 @@ export function QuizScreen({ scope, topic: initialTopic }: { scope: Scope; topic
           classOf={classOf}
           labels={labels}
           capitals={capitals}
+          preferId={running ? target : null}
+          ringIds={idSet}
         />
       )}
 
