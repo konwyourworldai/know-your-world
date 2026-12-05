@@ -2,6 +2,7 @@
 
 ## Owner
 - A beginner (no coding experience). Talk to them in **Dutch**, in simple words; tell them exactly what to click/type.
+- **One action per message.** Keep messages short: no long lists, no several tasks at once. Ask for the next step only after they confirm the previous one.
 - The app itself is in **English**. They use an **Android phone (Oppo) with Chrome**.
 - GitHub user: `konwyourworldai` (spelled "konw" on purpose/kept). Pages URL: https://konwyourworldai.github.io/know-your-world/
 - Cloud environment "know-your-world" allows query.wikidata.org / www.wikidata.org (restcountries.com redirects to a blocked host; not needed).
