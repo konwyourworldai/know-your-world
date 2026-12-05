@@ -7,13 +7,13 @@ import { REGIONS, regionEntities } from '../data';
 import { href } from '../lib/router';
 import { useProgress } from '../storage/ProgressContext';
 import { scopeEntityIds, type Scope } from '../learn/scope';
-import { isMastered } from '../learn/tapQuiz';
+import { isMastered } from '../learn/mapQuiz';
 
 const CONTINENTS = ['Europe', 'Asia', 'Africa', 'Americas', 'Oceania'] as const;
 type Continent = (typeof CONTINENTS)[number];
 
 /** Lon/lat box [west, south, east, north] each continent zooms to. */
-const BOXES: Record<Continent, [number, number, number, number]> = {
+export const BOXES: Record<Continent, [number, number, number, number]> = {
   Europe: [-25, 34, 45, 71],
   Asia: [25, -11, 150, 56],
   Africa: [-20, -36, 55, 38],

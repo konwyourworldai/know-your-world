@@ -12,7 +12,7 @@ import { useSize } from './useSize';
 export interface WorldMapHandle {
   zoomTo(id: string): void;
   /** Zoom to a lon/lat box: [west, south, east, north]. */
-  zoomToBox(box: [number, number, number, number], bottomInset?: number): void;
+  zoomToBox(box: [number, number, number, number], bottomInset?: number, topInset?: number, fill?: number): void;
   /** Zoom to fit a set of countries (space reserved top/bottom for overlays). */
   zoomToIds(ids: string[], insets?: { top?: number; bottom?: number }): void;
   reset(): void;
@@ -114,7 +114,7 @@ export function WorldMap({ world, selected, related = [], onSelect, handle, high
       const next = zoomIdentity.translate(width / 2, height / 2).scale(Math.max(1, k)).translate(-cx, -cy);
       select(svg).transition().duration(600).call(zoomRef.current.transform, next);
     },
-    zoomToBox([w, south, e, north], bottomInset = 0) {
+    zoomToBox([w, south, e, north], bottomInset = 0, topInset = 0, fill = 0.95) {
       const svg = svgRef.current;
       if (!geo || !svg || !zoomRef.current) return;
       const pts: [number, number][] = [];
@@ -127,9 +127,9 @@ export function WorldMap({ world, selected, related = [], onSelect, handle, high
       const xs = xy.map((p) => p[0]);
       const ys = xy.map((p) => p[1]);
       const [x0, x1, y0, y1] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
-      const visH = height - bottomInset; // area not covered by a bottom sheet
-      const k = Math.min(MAX_ZOOM, 0.95 / Math.max((x1 - x0) / width, (y1 - y0) / visH));
-      const next = zoomIdentity.translate(width / 2, visH / 2).scale(Math.max(1, k)).translate(-(x0 + x1) / 2, -(y0 + y1) / 2);
+      const visH = height - bottomInset - topInset; // area not covered by a bottom sheet / top card
+      const k = Math.min(MAX_ZOOM, fill / Math.max((x1 - x0) / width, (y1 - y0) / visH));
+      const next = zoomIdentity.translate(width / 2, topInset + visH / 2).scale(Math.max(1, k)).translate(-(x0 + x1) / 2, -(y0 + y1) / 2);
       select(svg).transition().duration(700).call(zoomRef.current.transform, next);
     },
     zoomToIds(ids, { top = 0, bottom = 0 } = {}) {
