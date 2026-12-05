@@ -2209,6 +2209,16 @@
    "region": "southern-africa",
    "capitals": [
     {
+     "name": "Mbabane",
+     "role": "administrative capital",
+     "accepted": true,
+     "aliases": [],
+     "coord": [
+      31.133333333,
+      -26.316666666
+     ]
+    },
+    {
      "name": "Lobamba",
      "role": "royal and legislative capital",
      "accepted": true,
@@ -2216,16 +2226,6 @@
      "coord": [
       31.206411,
       -26.44648
-     ]
-    },
-    {
-     "name": "Mbabane",
-     "role": "administrative capital",
-     "accepted": false,
-     "aliases": [],
-     "coord": [
-      31.133333333,
-      -26.316666666
      ]
     }
    ],

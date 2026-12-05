@@ -13,7 +13,7 @@
 - Answers: English only, plus alternative names (aliases) and small typos.
 - Daily goal: ~10–15 min = 2 new lessons/day, max ~60 reviews/day (configurable later). Lessons of ~5 countries.
 - Region split approved (data/regions.json): Greece/Cyprus in Southern Europe, Turkey in Middle East, Afghanistan in South Asia, Egypt/Sudan in North Africa.
-- Fact decisions (all 18 approved 2026-12-05, see data/review/decisions.json): e.g. only official capital accepted for multi-capital countries (Sucre, Lobamba, Kotte, Pretoria); capital questions also for HK (City of Victoria), TK, BQ, EH; 'Congo'/'Virgin Islands' accepted for either (sharedAliases). Owner: disputed facts make good pub-quiz trivia → facts.trivia, shown as "Did you know?".
+- Fact decisions (all 18 approved 2026-12-05, see data/review/decisions.json): e.g. only official capital accepted for multi-capital countries (Sucre, Kotte, Pretoria; Eswatini: both Mbabane and Lobamba); capital questions also for HK (City of Victoria), TK, BQ, EH; 'Congo'/'Virgin Islands' accepted for either (sharedAliases). Owner: disputed facts make good pub-quiz trivia → facts.trivia, shown as "Did you know?".
 - Fact disputes: every difference with a source must be in `data/review/decisions.json`; never guess — ask the owner.
 
 ## Tech

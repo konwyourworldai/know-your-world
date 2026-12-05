@@ -96,7 +96,7 @@ const CAPITALS = {
   BJ: [['Porto-Novo', 'capital'], ['Cotonou', 'seat of government', false]],
   CI: [['Yamoussoukro', 'capital'], ['Abidjan', 'economic capital and seat of most government offices', false]],
   MY: [['Kuala Lumpur', 'capital'], ['Putrajaya', 'administrative centre', false]],
-  SZ: [['Lobamba', 'royal and legislative capital'], ['Mbabane', 'administrative capital', false]],
+  SZ: [['Mbabane', 'administrative capital'], ['Lobamba', 'royal and legislative capital']], // owner: accept both
   BI: [['Gitega', 'political capital'], ['Bujumbura', 'economic capital (former capital)', false]],
   MM: [['Naypyidaw', 'capital', true, ['Nay Pyi Taw', 'Naypyitaw']], ['Yangon', 'former capital', false, ['Rangoon']]],
   ID: [['Jakarta', 'capital'], ['Nusantara', 'designated future capital', false]],
